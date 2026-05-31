@@ -1,0 +1,266 @@
+{
+  "matiere": "Économie",
+  "filiere": "SES/SVT/SMP/LLA",
+  "corpus": {
+    "annee_debut": 2015,
+    "annee_fin": 2022,
+    "nb_annees": 8
+  },
+  "themes": [
+    {
+      "id": "eco-pib-aggregats",
+      "nom": "Le Produit Intérieur Brut (PIB) et ses Agrégats",
+      "description": "Calcul du PIB par l'approche demande/dépenses, la valeur ajoutée ou le revenu, et distinction PIB nominal vs réel.",
+      "nb_apparitions": 4,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2016", "2021", "2022"],
+      "formats": ["Calculs", "Questions de cours"],
+      "conseil_solon": "Fòk ou konn fòmil pou kalkile PIB la trè byen: PIB = C + I + G + X - M. Pratikman chak ane fòmil sa a parèt nan pati kalkil yo. Pa bliye tou diferans ant PIB Nominal (pri kouran) ak PIB Réel (pri konstant) gras ak déflateur a!",
+      "summaryPoints": [
+        "Détermination du PIB par l'approche demande/dépenses : PIB = C + I + G + X - M",
+        "Calcul de la balance commerciale : (X - M)",
+        "Calcul du Revenu National Brut (RNB) et approche revenu du PIB",
+        "Déflation du PIB nominal pour obtenir le PIB réel à l'aide d'un indice des prix",
+        "Approche par la valeur ajoutée : ∑ Valeurs Ajoutées + Impôts - Subventions"
+      ],
+      "sujets_passes": [
+        { "annee": "2022", "format": "Calcul", "enonce": "Calcul du PIB par l'approche revenu (Salaires + Excédent Brut d'Exploitation + Impôts sur la production).", "sous_themes": ["PIB", "approche revenu"] },
+        { "annee": "2016", "format": "Calcul", "enonce": "Calcul du taux de croissance du PIB nominal et conversion en PIB réel à l'aide d'un indice des prix (déflateur).", "sous_themes": ["PIB", "déflateur"] },
+        { "annee": "2015", "format": "Calcul", "enonce": "Calcul du PIB par l'approche demande/dépenses et de la balance commerciale à partir de données chiffrées.", "sous_themes": ["PIB", "balance commerciale"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "PIB demande (C+I+G+X-M)", "nb": 2 },
+        { "nom": "PIB Réel vs PIB Nominal", "nb": 2 },
+        { "nom": "PIB Valeur Ajoutée & Revenu", "nb": 2 }
+      ]
+    },
+    {
+      "id": "eco-fonction-production",
+      "nom": "La Fonction de Production Globale et les Facteurs K et N",
+      "description": "Modélisation de la production Y = F(K, N), loi des rendements décroissants et productivités moyenne/marginale.",
+      "nb_apparitions": 3,
+      "frequence": "très fréquent",
+      "tendance": "en_hausse",
+      "difficulty": "difficile",
+      "annees": ["2015", "2021", "2022"],
+      "formats": ["Analyse Graphique", "Cours"],
+      "conseil_solon": "Lè w gen grafik Fonksyon Pwodiksyon an (Y = F(K, N)), toujou sonje ke pant koub la montre pwodiktivite majinal la. Lwa rannman dekrwasan yo vle di ke lè w ap ajoute faktè varyab (N), pwodiksyon an ap monte mwens vit!",
+      "summaryPoints": [
+        "Signification des variables : Y (Production totale), K (Facteur Capital), N (Facteur Travail)",
+        "Loi des rendements décroissants : évolution de la productivité marginale et moyenne d'un facteur variable",
+        "Impact du progrès technique ou de la qualification déplaçant graphiquement la courbe vers le haut",
+        "Détermination graphique de la pente de la tangente (ΔY / ΔN) représentant la productivité marginale"
+      ],
+      "sujets_passes": [
+        { "annee": "2022", "format": "Graphique", "enonce": "Analyse d'un graphique illustrant les effets d'un choc technologique ou d'une hausse de qualification sur la fonction globale de production.", "sous_themes": ["choc technologique", "production"] },
+        { "annee": "2021", "format": "Graphique", "enonce": "Analyse de l'évolution de la productivité marginale et moyenne avec mise en évidence de la loi des rendements décroissants.", "sous_themes": ["productivité", "rendements"] },
+        { "annee": "2015", "format": "Graphique", "enonce": "Analyse graphique de la fonction de production globale Y = F(K_bar, N) et calcul de la pente (ΔY / ΔN).", "sous_themes": ["pente", "facteur travail"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Loi des rendements décroissants", "nb": 2 },
+        { "nom": "Choc technologique / Progrès", "nb": 2 }
+      ]
+    },
+    {
+      "id": "eco-croissance-haiti",
+      "nom": "Croissance, Développement et Réalité d'Haïti",
+      "description": "Analyse du document sur l'économie d'Haïti, imperfections du PIB, et la distinction croissance vs développement.",
+      "nb_apparitions": 4,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2016", "2021", "2022"],
+      "formats": ["Étude de texte", "Questions de cours"],
+      "conseil_solon": "Lè y ap poze kesyon sou ekonomi peyi Ayiti, pa bliye montre ke PIB a gen anpil limit: li pa mezire sektè enfòmèl la ak travay lakay. Kontrèman ak kwasans ki se jis chif, devlopman chanje estrikti sosyal ak nivo lavi moun!",
+      "summaryPoints": [
+        "Indicateurs de croissance économique (taux de variation du PIB réel en volume)",
+        "Limites fondamentales de la comptabilité nationale (omission du secteur informel, externalités, bénévolat)",
+        "Distinction conceptuelle entre croissance économique (quantitatif) et progrès social ou développement (qualitatif)",
+        "Analyse conjoncturelle et structurelle de la récession et des difficultés économiques en Haïti"
+      ],
+      "sujets_passes": [
+        { "annee": "2022", "format": "Texte", "enonce": "Analyse de la récession économique d'Haïti (données Banque Mondiale/IHSI) : indicateurs de croissance, imperfections du PIB et progrès social.", "sous_themes": ["Haïti", "limites du PIB", "développement"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Limites et imperfections du PIB", "nb": 3 },
+        { "nom": "Croissance vs Développement/IDH", "nb": 2 },
+        { "nom": "Analyse de l'économie haïtienne", "nb": 2 }
+      ]
+    },
+    {
+      "id": "eco-marche-travail",
+      "nom": "Le Marché du Travail, les Salaires et le Chômage",
+      "description": "Modélisation de l'équilibre du marché de l'emploi (offre/demande), salaire minimum et types de chômage.",
+      "nb_apparitions": 2,
+      "frequence": "fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2016"],
+      "formats": ["Analyse Graphique", "Cours"],
+      "conseil_solon": "Atansyon pou w pa konfonn: sou mache travay la, se travayè yo ki bay Offre (yo ofri bra yo), epi se antrepriz yo ki fè Demande. Si salè a pi wo pase nivo ekilib la, sa ap kreye 'chômage involontaire' selon klasik yo!",
+      "summaryPoints": [
+        "Courbes d'offre (rationnelle croissante) et de demande (décroissante) de travail selon le salaire réel (W/P)",
+        "Effet néfaste de la fixation d'un salaire minimum supérieur au salaire d'équilibre (chômage classique)",
+        "Distinction conceptuelle entre le chômage de type classique (salaire trop rigide, coût) et conjoncturel keynésien (faiblesse de la demande globale)",
+        "Définition du chômage frictionnel (chômage de transition naturelle entre deux emplois)"
+      ],
+      "sujets_passes": [
+        { "annee": "2016", "format": "Graphique", "enonce": "Graphique croisant l'offre et la demande de travail selon le salaire réel. Impact du salaire minimum sur l'apparition du chômage classique vs keynésien.", "sous_themes": ["salaire minimum", "chômage classique"] },
+        { "annee": "2015", "format": "Cours", "enonce": "Identifier parmi des exemples concrets le chômage frictionnel et d'autres catégories de chômage.", "sous_themes": ["chômage frictionnel", "chômage"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Offre/Demande & Salaire Minimum", "nb": 1 },
+        { "nom": "Typologies de Chômage", "nb": 2 }
+      ]
+    },
+    {
+      "id": "eco-courants-pensee",
+      "nom": "L'Opposition Doctrinale : Keynésiens vs Classiques",
+      "description": "Désaccords majeurs sur le rôle régulateur du marché, la flexibilité des prix et les politiques macroéconomiques de relance ou d'offre.",
+      "nb_apparitions": 2,
+      "frequence": "fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2016", "2022"],
+      "formats": ["Cours", "QCM"],
+      "conseil_solon": "Lide a trè klè: Moun Lekòl Klasik yo (Néoclassiques) vle mache a regle pou kont li san leta pa foure bouch li (laissez-faire). Okontrè, Keynes di fòk Leta depanse (relance par la demande) pou ankouraje travay ak biznis lè gen kriz!",
+      "summaryPoints": [
+        "Postulat Classique/Néoclassique : flexibilité parfaite des prix et salaires, autorégulation par les lois du marché, neutralité de la monnaie",
+        "Modèle Keynésien : rigidités nominales, chômage involontaire, équilibre de sous-emploi, monnaie active, efficacité de la politique budgétaire de relance par la demande"
+      ],
+      "sujets_passes": [
+        { "annee": "2016", "format": "Association/QCM", "enonce": "Tableau d'association opposant la pensée Néoclassique à la pensée Keynésienne face aux interventions de l'État.", "sous_themes": ["Keynésiens", "Néoclassiques"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Régulation par le marché vs État", "nb": 1 },
+        { "nom": "Politiques budgétaires de relance", "nb": 1 }
+      ]
+    },
+    {
+      "id": "eco-commerce-international",
+      "nom": "Commerces Extérieurs et Mondialisation",
+      "description": "Balance commerciale, gains ou pertes du libre-échange et arguments en faveur d'un protectionnisme intelligent.",
+      "nb_apparitions": 2,
+      "frequence": "fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2022"],
+      "formats": ["Calculs", "Étude de texte"],
+      "conseil_solon": "Lè y ap pale de komès, Libre-échange retire baryè taks yo pou machandiz ka sikile fasil, men Protectionnisme monte taks yo pou pwoteje pwodiksyon nasyonal la. Konn byen kijan pou kalkile balans komèsyal la tou (Mawonaj = X - M)!",
+      "summaryPoints": [
+        "Définition du Libre-échange (suppression des tarifs et barrières douanières, division internationale du travail)",
+        "Fonctionnement du Protectionnisme (barrières tarifaires et non tarifaires : quotas, normes techniques de sécurité)",
+        "Calcul du solde de la balance commerciale (Exportations X - Importations M) et impact de l'asymétrie d'information"
+      ],
+      "sujets_passes": [
+        { "annee": "2015", "format": "Texte/Calcul", "enonce": "Analyse d'un texte portant sur les gains du libre-échange, la mondialisation et l'émergence du protectionnisme. Calcul de la balance commerciale.", "sous_themes": ["libre-échange", "protectionnisme", "balance"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Libre-échange vs Protectionnisme", "nb": 2 },
+        { "nom": "Baryères tarifaires & non-tarifaires", "nb": 1 }
+      ]
+    }
+  ],
+  "angles_morts": [
+    {
+      "id": "eco-am-monnaie",
+      "nom": "La Monnaie et ses Fonctions",
+      "risque": "moyen",
+      "difficulty": "facile",
+      "derniere_apparition": "2021",
+      "summaryPoints": [
+        "Les trois fonctions économiques de la monnaie : intermédiaire des échanges (moyen de paiement), unité de compte (mesure de valeur), réserve de valeur (épargne temporelle)",
+        "Les différentes formes historiques de la monnaie (marchandise, métallique, fiduciaire, scripturale)"
+      ],
+      "conseil_solon": "La monnaie se lwil ki fè machin ekonomi an mache! Li gen 3 wòl kle: li pèmèt moun peye byen ak sèvis, li sèvi pou mezire pri yo, epi w ka sere li pou pita (épargne).",
+      "justification": "Thème fondamental du programme macroéconomique général, abordé périodiquement sous forme de questions de cours courtes.",
+      "sujets_passes": [
+        { "annee": "2021", "format": "Cours", "enonce": "Énumérer les trois fonctions économiques traditionnelles de la monnaie." }
+      ]
+    },
+    {
+      "id": "eco-am-inflation",
+      "nom": "L'Inflation et ses Typologies",
+      "risque": "moyen",
+      "difficulty": "moyen",
+      "derniere_apparition": "2021",
+      "summaryPoints": [
+        "Définition générale de l'inflation (hausse générale, auto-entretenue et durable du niveau des prix)",
+        "Les sources d'inflation : inflation par la demande (excès de demande de consommation ou monnaie), par les coûts (hausse des matières premières, énergie ou salaires)"
+      ],
+      "conseil_solon": "Lè gen enflasyon, lajan an pèdi valè l (pouvwa d'achat). Distenge byen enflasyon ki soti nan gwo demann (moun gen twòp lajan nan men yo) ak sa k soti nan pri materyèl yo (gaz, transpò) k ap monte!",
+      "justification": "Notion complémentaire de la monnaie, apparaissant de manière isolée pour évaluer la compréhension des concepts de déviation des prix.",
+      "sujets_passes": [
+        { "annee": "2021", "format": "Cours", "enonce": "Définir l'inflation et expliquer la différence entre inflation par la demande et par les coûts." }
+      ]
+    },
+    {
+      "id": "eco-am-financement",
+      "nom": "Le Financement de l'Économie",
+      "risque": "moyen",
+      "difficulty": "moyen",
+      "derniere_apparition": "2016",
+      "summaryPoints": [
+        "Circuit de financement interne (autofinancement de l'entreprise grâce à l'épargne ou bénéfices non distribués)",
+        "Circuits de financement externe : intermédiaire (crédits accordés de manière indirecte par les banques) et direct (marchés financiers, émission d'actions ou obligations)"
+      ],
+      "conseil_solon": "Pou yon biznis jwenn lajan l ap bezwen, li gen de fason: swa li pran nan benefis li te sere (autofinancement), swa li prete nan bank ak sou mache finansye (financement externe). Tou de wout sa yo trè enpòtan pou kwasans lan!",
+      "justification": "Éléments indispensables de micro/macroéconomie sur l'investissement, absent des libellés de problèmes depuis 2016.",
+      "sujets_passes": [
+        { "annee": "2016", "format": "Texte/Cours", "enonce": "Différencier l'autofinancement d'une entreprise face au financement externe direct ou indirect." }
+      ]
+    },
+    {
+      "id": "eco-am-asymetrie",
+      "nom": "L'Asymétrie d'Information",
+      "risque": "faible",
+      "difficulty": "difficile",
+      "derniere_apparition": "2015",
+      "summaryPoints": [
+        "Définition théorique : situation de marché imparfaite où un acteur dispose de plus d'informations que l'autre lors de la transaction",
+        "Typologies de défaillance : sélection adverse (le marché des 'lemons' d'Akerlof avec risque de baisse de qualité) et aléa moral (comportements risqués une fois le contrat signé)"
+      ],
+      "conseil_solon": "Lè gen asymétrie d'information, sa vle di yon pati konn plis bagay pase lòt la nan yon kontra (pa egzanp, yon moun k ap vann machin pratikman konn defo machin nan pase achtè a). Sa ka kraze konfyans sou mache a!",
+      "justification": "Concept clé d'économie de l'information ou microéconomie des défaillances du marché, sorti ponctuellement en 2015.",
+      "sujets_passes": [
+        { "annee": "2015", "format": "Cours", "enonce": "Expliquer le concept théorique d'asymétrie d'information sur un marché de concurrence pure et parfaite défaillant." }
+      ]
+    }
+  ],
+  "archive_complete": [
+    {
+      "annee": "2022",
+      "sujets": [
+        { "enonce": "Calculer le PIB par l'approche Revenu (Salaires + Excédent Brut d'Exploitation + Impôts sur la production).", "format": "Calcul", "theme_id": "eco-pib-aggregats" },
+        { "enonce": "Analyse d'un texte décrivant la récession économique d'Haïti (croissance, limites du PIB, différence croissance et développement économique).", "format": "Texte", "theme_id": "eco-croissance-haiti" },
+        { "enonce": "Analyse graphique de l'effet d'un choc technologique ou d'une hausse de qualification sur la fonction de production globale.", "format": "Graphique", "theme_id": "eco-fonction-production" }
+      ]
+    },
+    {
+      "annee": "2021",
+      "sujets": [
+        { "enonce": "Analyse graphique de l'évolution de la productivité moyenne et marginale d'un facteur modélisant la loi des rendements décroissants.", "format": "Graphique", "theme_id": "eco-fonction-production" },
+        { "enonce": "Énumérer les trois fonctions fondamentales de la monnaie et définir les types d'inflation.", "format": "Cours", "theme_id": "eco-am-monnaie" },
+        { "enonce": "Calcul et équilibre macroéconomique de l'Identité Épargne-Investissement à partir d'agrégats de comptabilité nationale.", "format": "Calcul", "theme_id": "eco-pib-aggregats" }
+      ]
+    },
+    {
+      "annee": "2016",
+      "sujets": [
+        { "enonce": "Graphique d'équilibre offre-demande sur le marché du travail selon le salaire réel. Chômage classique vs keynésien.", "format": "Graphique", "theme_id": "eco-marche-travail" },
+        { "enonce": "Calculer la croissance du PIB nominal et le convertir en PIB réel à l'aide d'un indice des prix ou déflateur du PIB.", "format": "Calcul", "theme_id": "eco-pib-aggregats" },
+        { "enonce": "Tableau d'association opposant la pensée Néoclassique et keynésienne concernant la rigidité ou flexibilité de l'économie.", "format": "QCM", "theme_id": "eco-courants-pensee" }
+      ]
+    },
+    {
+      "annee": "2015",
+      "sujets": [
+        { "enonce": "Analyse graphique de la courbe de production macroéconomique Y = F(K, N) et forme de la courbe face aux tangentes de pente.", "format": "Graphique", "theme_id": "eco-fonction-production" },
+        { "enonce": "Calculer le PIB par l'approche demande/dépenses, la balance commerciale et le revenu national brut (RNB) d'une économie.", "format": "Calcul", "theme_id": "eco-pib-aggregats" },
+        { "enonce": "Définir les barrières tarifaires et non tarifaires, le chômage frictionnel ainsi que l'asymétrie d'information.", "format": "Cours", "theme_id": "eco-marche-travail" }
+      ]
+    }
+  ]
+}

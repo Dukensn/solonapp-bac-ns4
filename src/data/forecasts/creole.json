@@ -1,0 +1,230 @@
+{
+  "matiere": "Créole",
+  "filiere": "SVT/SMP/SES/LLA",
+  "corpus": {
+    "annee_debut": 2015,
+    "annee_fin": 2021,
+    "nb_annees": 7
+  },
+  "themes": [
+    {
+      "id": "creole-lotograf-deteminan",
+      "nom": "Règ Lòtograf ak Atikal (Règles d'orthographe et Déterminants)",
+      "description": "L'accord parfait du déterminant défini (a, an, lan, nan, yo) dépendant exclusivement du dernier phonème prononcé, le découpage syllabique et l'identification des voyelles orales et nasales.",
+      "nb_apparitions": 4,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "facile",
+      "annees": ["2015", "2016", "2021"],
+      "formats": ["Lòtograf", "Fonetik", "Sintaks", "Mòfoloji", "Koupe mo an silab"],
+      "conseil_solon": "Atansyon pou w pa konfonn lèt (grafèm) ak vwa (fonèm). Lè w ap chwazi bon atik la (tankou *panier nan* oswa *liv la*), se koute dènye son an pou w koute, pa gade dènye lèt la sèlman ! Toujou pran tan pou kontwole si son an se yon son nen (nasal) oubyen son bouch (oral).",
+      "summaryPoints": [
+        "Règ pou akòde detèminan defini yo tankou a, an, lan, nan, yo daprè dènye son nan mo a (vwayèl bouch, vwayèl nen, konsòn bouch oubyen konsòn nen)",
+        "Metòd rasyonèl pou koupe mo yo an silab ak detèmination kantite vwayèl nan yon segman tèks",
+        "Distenksyon total ant lèt ki ekri (grafèm) ak pwononsyasyon reyèl (fonèm) pou evite pyèj nasyonalizasyon yo",
+        "Sèvi ak prefiks ak sifiks kòm zouti pou dérivation ak fòmasyon nouvo mo nan lang kreyòl la"
+      ],
+      "sujets_passes": [
+        {
+          "annee": "2021",
+          "format": "Questions",
+          "enonce": "Idantifye vwayèl oryal / vwayèl nasal, koupe mo an silab, epi repere kòrèkteman detèminan (atik defini tankou a, an, lan, nan, yo) ki mache ak yon seri mo yo tire nan tèks 'Se kreyòl nou ye : Vwayaj'.",
+          "sous_themes": ["lòtograf", "atik", "fonetik"]
+        },
+        {
+          "annee": "2016",
+          "format": "Exercices",
+          "enonce": "Sèvi ak prefiks ak sifiks pou dérive kèk silab mo nan lang kreyòl la, ak distenksyon ant on/on-n ak en/en-m.",
+          "sous_themes": ["mòfoloji", "prefiks", "dérisasyon"]
+        }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Akò Atikal yo (lan, nan, a, an, yo)", "nb": 3 },
+        { "nom": "Koupe Silab & Fonetik (Son nen ak bouch)", "nb": 3 }
+      ]
+    },
+    {
+      "id": "creole-model-aktansyel",
+      "nom": "Modèl Aktansyèl (Le Modèle Actuanciel)",
+      "description": "Théorie littéraire et analyse narrative. Définition et rôles des composantes du modèle actuanciel : l'Objet, l'Adjuvant, le Destinateur, le Bénéficiaire, et le rôle du narrateur.",
+      "nb_apparitions": 3,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2016", "2021"],
+      "formats": ["Teyori Literè", "Questions de cours", "Analyse narrative"],
+      "conseil_solon": "Règ jeneral pou estrikti aktansyèl la trè senp, pa gen okenn gwo mistè ladan l: Objè a se sa ewo a ap chèche a; Adjivan an se sa k ap ede l; Destinatè a se faktè ki pouse l; epi Benefisyè a se moun oswa gwoup k ap pwofite rezilta a. Pa melanje rol sa yo nan tèt ou !",
+      "summaryPoints": [
+        "Definisyon klè wòl Objè a : sa personaj ewo a ap chèche a oubyen objektif kèt li a",
+        "Wòl Adjivan an : moun, lide oswa antite k ap ede ewo a reyalize kèt li a",
+        "Fonksyon Destinatè a : sa oswa moun ki deklanche aksyon pou kòmanse rechèch la",
+        "Konpreyansyon wòl Benefisyè a (oswa Destinatolitè) : moun oswa antite ki pral resevwa benefis final la nan siksè ewo a",
+        "Distenksyon ant divès kalite naratè nan yon istwa (naratè omnisyan vs naratè-personaj)"
+      ],
+      "sujets_passes": [
+        {
+          "annee": "2021",
+          "format": "Définition",
+          "enonce": "Bay definisyon nèt pou konpòzan estrikti aktansyèl sa yo : Objè, Adjivan, Destinatè ak Benefisyè daprè konesans teyorik ou sou modèl analiz naratif la.",
+          "sous_themes": ["estrikti aktansyèl", "rol teyorik"]
+        },
+        {
+          "annee": "2016",
+          "format": "Questions",
+          "enonce": "Eksplike diferans ant yon naratè omnisyan ki wè tout bagay nan lespri personaj yo ak yon naratè k ap rakonte kòm yon senp personaj de la vi.",
+          "sous_themes": ["naratè", "resi"]
+        }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Konpòzan Modèl Aktansyèl la", "nb": 3 },
+        { "nom": "Naratoloji & Wòl Naratè a", "nb": 2 }
+      ]
+    },
+    {
+      "id": "creole-figi-estil",
+      "nom": "Figi Estil ak Pwodiksyon Literè (Figures de Style)",
+      "description": "Repérage et analyse textuelle des figures de style (métaphore, comparaison, personnification, hyperbole) au sein des énoncés littéraires créoles.",
+      "nb_apparitions": 3,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2016", "2021"],
+      "formats": ["Stylistique", "Analyse de texte", "Questions directes"],
+      "conseil_solon": "Gade fraz la byen: si li di yon bagay se yon lòt san yo pa mete mo konparezon tankou 'tankou', se yon **metafò** (ex : *Ti gason tant Elsi a se yon sèvo*). Si li ba lavi ak yon bagay ki pa yon moun tankou lanati, se yon **pèsonifikasyon**. Avèk ti sekrè sa yo, w ap gen tout pwen w !",
+      "summaryPoints": [
+        "Idantifikasyon ak analiz metafò a (metafò kreyòl se yon transpò sans san sèvis mo konparatif)",
+        "Konpreyansyon konparizon an ak mo rekonesans tankou 'kou', 'tankou', 'menm jan ak'",
+        "Repérage personnifikasyon an kote yo bay nati oswa objè san lavi kèk kapasite moun",
+        "Detèminasyon ipèbòl la ki se yon gwo egzajerasyon pou mete fòs sou yon lide"
+      ],
+      "sujets_passes": [
+        {
+          "annee": "2021",
+          "format": "Questions",
+          "enonce": "Apre w fin li fraz sa a: 'Ti gason tant Elsi a se yon sèvo', di ki figi de stil ki ladan l epi jistifye repons ou kòrèkteman.",
+          "sous_themes": ["metafò", "figi de stil"]
+        },
+        {
+          "annee": "2016",
+          "format": "Questions",
+          "enonce": "Dekri ki jan ekriven yo sèvi ak pèsonifikasyon lanati nan tèks pwezi kreyòl kontanporen yo pou remete an valè kilti peyi a.",
+          "sous_themes": ["pèsonifikasyon", "pwezi"]
+        }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Idantifikasyon Figi de stil (Metafò, Ipebol, elatriye)", "nb": 3 }
+      ]
+    }
+  ],
+  "angles_morts": [
+    {
+      "id": "creole-am-nouvel-fantastik",
+      "nom": "Karakteristik Nouvèl Fantastik",
+      "risque": "moyen",
+      "difficulty": "difficile",
+      "derniere_apparition": "2021",
+      "summaryPoints": [
+        "Structure narrative spécifique où le quotidien réaliste est brusquement rompu par un événement irréel ou mystérieux",
+        "Création d'une atmosphère d'incertitude et d'angoisse pour le lecteur"
+      ],
+      "conseil_solon": "Pou nouvèl fantastik la, sonje byen ke se yon istwa kote tout bagay kòmanse trè nòmalman, nan yon anbyans reyalis, kote toudenkou yon fenomèn mistik oswa iryèl vin parèt san pa gen eksplikasyon lojik. Se dout sa a k ap rete nan tèt lektè a ki kreye eleman fantastik la !",
+      "justification": "Bien qu'étant au programme officiel du Nouveau Secondaire, les caractéristiques esthétiques de l'écriture fantastique en créole n'ont fait l'objet d'une évaluation spécifique qu'en 2021.",
+      "sujets_passes": [
+        {
+          "annee": "2021",
+          "format": "Questions",
+          "enonce": "Di de karakteristik fondamantal ki pèmèt nou rekonèt yon nouvèl fantastik nan yon kout istwa.",
+          "sous_themes": ["istwa fantastik", "iryèl"]
+        }
+      ]
+    },
+    {
+      "id": "creole-am-literati-grann-ote",
+      "nom": "Konesans Otè, Zèv ak Istwa Literati",
+      "risque": "moyen",
+      "difficulty": "facile",
+      "derniere_apparition": "2021",
+      "summaryPoints": [
+        "Mémorisation des associations directes entre les écrivains créophiles (Frankétienne, Raymond Philoctète, Félix Morisseau-Leroy) et leurs œuvres emblématiques",
+        "Connaissance des repères historiques de la floraison littéraire créolophone moderne"
+      ],
+      "conseil_solon": "Pou istwa literati kreyòl la, sonje fòmasyon kèk gwo zèv kreyolofòn: *Nannan solèy*, *Nan karès Lawouze*, *Zig lavi*, ak *Sèt powèm ki sot nan mòn*. Aprann asosye non ekriven yo ak zèv sa yo, correcteurs yo renmen sa nan nivo LLA !",
+      "justification": "L'identification des grands recueils littéraires en créole et de leurs créateurs est parfois négligée au profit de la grammaire pure, ce qui en fait un piège.",
+      "sujets_passes": [
+        {
+          "annee": "2021",
+          "format": "Association",
+          "enonce": "Relier chaque œuvre à son auteur respectif parmi les propositions suivantes : Nannan solèy, Nan karès Lawouze, Zig lavi, Sèt powèm ki sot nan mòn.",
+          "sous_themes": ["literati kreyòl", "zèv", "otè"]
+        }
+      ]
+    }
+  ],
+  "archive_complete": [
+    {
+      "annee": "2021",
+      "sujets": [
+        {
+          "theme_id": "creole-lotograf-deteminan",
+          "format": "Questions",
+          "enonce": "Analiz tèks 'Se kreyòl nou ye : Vwayaj'. Idantifye vwayèl bouch ak vwayèl nasaj, separe mo sa yo an silab, epi bay bon detèminan defini pou chak mo."
+        },
+        {
+          "theme_id": "creole-figi-estil",
+          "format": "Questions",
+          "enonce": "Ki figi de stil ki kache dèyè ekspresyon sa a : 'Ti gason tant Elsi a se yon sèvo' ? Jistifye repons ou."
+        },
+        {
+          "theme_id": "creole-model-aktansyel",
+          "format": "Définition",
+          "enonce": "Bay definisyon nèt pou kat gwo pati modèl aktansyèl la : sa yo rele Objè, Adjivan, Destinatè ak Benefisyè."
+        },
+        {
+          "theme_id": "creole-am-nouvel-fantastik",
+          "format": "Questions",
+          "enonce": "Bay de karakteristik fondamantal ki detèmine fòmasyon ak lekti yon nouvèl fantastik."
+        },
+        {
+          "theme_id": "creole-am-literati-grann-ote",
+          "format": "Association",
+          "enonce": "Kolekte epi asosye otè lye ak zèv sa yo : Nannan solèy, Nan karès Lawouze, Zig lavi, Sèt powèm ki sot nan mòn."
+        }
+      ]
+    },
+    {
+      "annee": "2016",
+      "sujets": [
+        {
+          "theme_id": "creole-lotograf-deteminan",
+          "format": "Exercices",
+          "enonce": "Sèvi ak prefiks oswa sifiks pou dérive kèk fraz mo nan lang kreyòl la, epi idantifye diferans ant grafèm on/on-n ak en/en-m."
+        },
+        {
+          "theme_id": "creole-model-aktansyel",
+          "format": "Questions",
+          "enonce": "Montre diferans nèt ant yon naratè omnisyan ki wè tout bagay ak yon naratè personaj ki patisipe nan aksyon yo."
+        },
+        {
+          "theme_id": "creole-figi-estil",
+          "format": "Questions",
+          "enonce": "Dekri fenomèn personnifikasyon lanati jan ekriven yo sèvi avè l nan pwezi kontanporen yo."
+        }
+      ]
+    },
+    {
+      "annee": "2015",
+      "sujets": [
+        {
+          "theme_id": "creole-lotograf-deteminan",
+          "format": "Nomenclature",
+          "enonce": "Detèmine kòrèk detèminan defini yo daprè son final chak mo."
+        },
+        {
+          "theme_id": "creole-figi-estil",
+          "format": "Repérage",
+          "enonce": "Soti nan tèks 'Kilti', idantifye de fraz kote otè a sèvi ak metafò oubyen konparizon."
+        }
+      ]
+    }
+  ]
+}

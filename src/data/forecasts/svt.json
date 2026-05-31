@@ -1,0 +1,320 @@
+{
+  "matiere": "SVT",
+  "filiere": "SVT/SMP/SMP/LLA",
+  "corpus": {
+    "annee_debut": 2014,
+    "annee_fin": 2022,
+    "nb_annees": 9
+  },
+  "themes": [
+    {
+      "id": "svt-genetique-complete",
+      "nom": "La Génétique sous toutes ses formes",
+      "description": "Définition des allèles, brassages lors de la méiose (crossing-over), réplication semi-conservative de l'ADN, transcription, traduction au niveau des ribosomes, caryotypes anormaux, maladies héréditaires et lois de Mendel (monohybridisme, dihybridisme).",
+      "nb_apparitions": 5,
+      "frequence": "très fréquent",
+      "tendance": "en_hausse",
+      "difficulty": "difficile",
+      "annees": ["2014", "2015", "2016", "2021", "2022"],
+      "formats": ["Exercices", "Caryotypes", "Arbres généalogiques", "Questions de cours", "Schémas"],
+      "conseil_solon": "Pran tan w pou w konprann diferans ant genetik molekilè (ADN, ARNm, transkripsyon, tradiksyon) ak genetik klasik (Lwa Mendel ak pyebwa jenealojik). Pou pyebwa jenealojik yo, toujou gade si gason ak fi gen menm chans malad, epi si maladi a sote jenerasyon pou w konn si li lye ak X oubyen si li dominan.",
+      "summaryPoints": [
+        "Différence entre gène (portion d'ADN codante) et allèle (version d'un gène)",
+        "Mécanismes cellulaires : crossing-over (enjambement) en méiose, réplication de l'ADN qualifiée de semi-conservative et rôle de l'ADN polymérase",
+        "Le dogme central : Transcription (ADN -> ARNm) dans le noyau et Traduction (ARNm -> Protéine) dans le cytoplasme au niveau des ribosomes",
+        "Génétique classique : échiquiers de croisement (Lois de Mendel), monohybridisme et dihybridisme, ratios phénotypiques standards en F2 (3:1, 9:3:3:1)",
+        "Génétique humaine et anomalies chromosomiques : Syndrome de Down/Trisomie 21 (2n=47, XX+21 ou XY+21), Syndrome de Klinefelter (47, XXY) et Syndrome de Turner (45, X0)",
+        "Arbres généalogiques : hérédité récessive ou dominante, autosomale ou liée au chromosome sexuel X (ex : daltonisme, hémophilie, drépanocytose)"
+      ],
+      "sujets_passes": [
+        { "annee": "2022", "format": "Généalogie", "enonce": "Étudier un arbre généalogique pour déterminer si une maladie héréditaire (daltonisme, drépanocytose) est récessive/dominante, et autosomale/liée au chromosome X.", "sous_themes": ["arbre généalogique", "daltonisme"] },
+        { "annee": "2022", "format": "Caryotype", "enonce": "Analyser un caryotype anormal pour diagnostiquer une aberration (Syndromes de Down, Klinefelter, Turner).", "sous_themes": ["caryotype", "chromosome"] },
+        { "annee": "2021", "format": "Schéma", "enonce": "Schématiser le dogme central de la biologie moléculaire : Transcription (ADN -> ARNm) dans le noyau et Traduction en protéine.", "sous_themes": ["transcription", "traduction"] },
+        { "annee": "2016", "format": "Exercice", "enonce": "Exercice complet de monohybridisme et de dihybridisme (croisement de drosophiles ou de plantes). Calculer les proportions phénotypiques en F2.", "sous_themes": ["Mendel", "drosophile"] },
+        { "annee": "2015", "format": "Questions", "enonce": "Expliquer pourquoi la réplication de l'ADN est qualifiée de semi-conservative, rôle de l'ADN polymérase et bases azotées complémentaires.", "sous_themes": ["réplication", "ADN"] },
+        { "annee": "2014", "format": "Questions", "enonce": "Définition du terme allèle, chromosomes sexuels du caryotype humain (XX/XY), et explication du crossing-over.", "sous_themes": ["allèles", "crossing-over"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Génétique classique & Lois de Mendel", "nb": 3 },
+        { "nom": "Génétique moléculaire (Réplication, Dogme)", "nb": 2 },
+        { "nom": "Anomalies chromosomiques & Caryotypes", "nb": 2 }
+      ]
+    },
+    {
+      "id": "svt-paleontologie-faciis",
+      "nom": "La Paléontologie (Fossiles et Datation)",
+      "description": "Distinction entre fossiles stratigraphiques et fossiles de faciès, processus de fossilisation, et datation absolue face à la datation relative.",
+      "nb_apparitions": 4,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2014", "2015", "2021", "2022"],
+      "formats": ["Questions de cours", "Définitions", "Exercices"],
+      "conseil_solon": "Sonje byen diferans lan: yon 'fossile stratigraphique' gen yon lavi ki kout men li gaye toupatou sou tè a, li sèvi pou datation relative. Men yon 'fossile de faciès' viv byen lontan nan yon sèl tip anviwonman, li sèvi pou retwouve klima ak peyizaj ansyen yo.",
+      "summaryPoints": [
+        "Fossiles stratigraphiques (courte durée de vie, grande extension géographique -> bons repères de datation relative)",
+        "Fossiles de faciès (longue durée de vie géologique, restriction écologique -> bons indicateurs pour reconstituer les paléoenvironnements)",
+        "Processus complet de fossilisation et conditions écologiques optimales pour la conservation des organismes",
+        "Définition d'un microfossile et donner deux exemples",
+        "Datation relative (stratigraphie, superposition, continuité, identité paléontologique) vs Datation absolue par radioactivité (carbone 14, uranium-plomb)"
+      ],
+      "sujets_passes": [
+        { "annee": "2022", "format": "Calcul/Appliqué", "enonce": "Énoncer et appliquer le principe d'identité paléontologique (deux couches contenant les mêmes fossiles stratigraphiques ont le même âge).", "sous_themes": ["identité paléontologique", "stratigraphie"] },
+        { "annee": "2021", "format": "Cours", "enonce": "Expliquer l'utilité des fossiles de faciès pour reconstituer les paléoenvironnements (climats et paysages anciens).", "sous_themes": ["fossiles de faciès", "paléoenvironnement"] },
+        { "annee": "2015", "format": "Cours", "enonce": "Expliquer la méthode de datation absolue par la radioactivité (carbone 14 ou uranium-plomb) par rapport à la datation relative.", "sous_themes": ["datation absolue", "carbone 14"] },
+        { "annee": "2014", "format": "Définition", "enonce": "Définition d'un microfossile (avec deux exemples), distinction entre fossile stratigraphique et fossile de faciès.", "sous_themes": ["microfossile", "faciès"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Fossiles stratigraphiques vs de faciès", "nb": 3 },
+        { "nom": "Principes de datation (Relative vs Absolue)", "nb": 2 }
+      ]
+    },
+    {
+      "id": "svt-crises-evolution",
+      "nom": "Les Crises Biologiques et l'Évolution",
+      "description": "Analyse des extinctions majeures (Permien-Trias, Crétacé-Tertiaire), théories de l'évolution de Charles Darwin (sélection naturelle), et critères de la lignée humaine.",
+      "nb_apparitions": 3,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2014", "2016", "2022"],
+      "formats": ["Dissertation / Synthèse rédigée", "Questions de cours"],
+      "conseil_solon": "Nan disètasyon géologie yo, toujou respekte plan fòmèl la: Entwodiksyon (defini kriz la), Devlopman (separe agiman yo klèman tankou enpak meteyorik ak gwo vòlkan Deccan yo pou disparisyon dinozò yo), ak Konklizyon ki rezime epi louvri sijè a.",
+      "summaryPoints": [
+        "Définition d'une crise biologique majeure (extinction d'un grand nombre de taxons à l'échelle planétaire)",
+        "La Crise Permien-Trias : la plus destructrice de l'Histoire de la Terre (96% des espèces marines éliminées)",
+        "La Crise Crétacé-Tertiaire (KT) et la disparition des dinosaures : impact météoritique (météorite de Chicxulub) et volcanisme intensif (trapps du Deccan)",
+        "Mécanismes évolutionnaires de Darwin : variation individuelle héréditaire, sélection naturelle par lutte pour la survie, adaptation",
+        "Critères d'hominisation / Lignée humaine : bipédie permanente, modification crânienne (augmentation de volume), fabrication d'outils"
+      ],
+      "sujets_passes": [
+        { "annee": "2022", "format": "Analyse", "enonce": "Analyser le concept de crise biologique majeure et discuter de la crise Permien-Trias en la comparant à la crise Crétacée.", "sous_themes": ["crise Permien-Trias", "crise Crétacée"] },
+        { "annee": "2014", "format": "Dissertation", "enonce": "Synthèse rédigée expliquant la disparition des dinosaures lors de la crise Crétacé-Tertiaire (KT) (Structure : Intro, Dével, Conclusion).", "sous_themes": ["disparition dinosaures", "trapps du Deccan"] },
+        { "annee": "2014", "format": "Cours", "enonce": "Présenter les arguments majeurs proposés par Charles Darwin au sujet de l'évolution et deux critères de la lignée humaine.", "sous_themes": ["Darwin", "lignée humaine"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Crises biologiques (KT & Permien)", "nb": 2 },
+        { "nom": "Darwinisme & Hominisation", "nb": 1 }
+      ]
+    },
+    {
+      "id": "svt-tectonique-dynamique",
+      "nom": "Tectonique des Plaques et Dynamique Interne",
+      "description": "Géodynamique externe et interne : zones de subduction, dorsales océaniques (divergence), courants de convection thermique dans le manteau et sismologie (hypocentre, épicentre, ondes P, S, L).",
+      "nb_apparitions": 2,
+      "frequence": "fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2021"],
+      "formats": ["Questions de cours", "Définitions", "Sismogrammes"],
+      "conseil_solon": "Pou sèism, aprann byen diferans ant onden yo: P (pi rapid, kòmanse anvan), S (transvesal, pa pase nan likid) ak L (sa yo k fè plis dega sou sifas la). Pou tekttonik, se kouran konveksyon yo k ap pouse plak yo!",
+      "summaryPoints": [
+        "Zone de subduction (plaque plus dense plongeant sous la plaque continentale) face aux zones de divergence (dorsales océaniques créant du manteau)",
+        "Courants de convection thermique du manteau asthénosphérique comme moteur du déplacement des plaques lithosphériques",
+        "Sismologie : Épicentre (sifas) vs Hypocentre (foyer de rupture en profondeur)",
+        "Ondes sismiques : P (primaires, longitudinales, compressives, traversent tout milieu), S (secondaires, transversales, de cisaillement, bloquées par les liquides) et L (ondes de surface à grande amplitude, destructrices)"
+      ],
+      "sujets_passes": [
+        { "annee": "2021", "format": "Cours/Définitions", "enonce": "Définir l'épicentre et l'hypocentre (foyer) d'un séisme. Différencier les ondes sismiques P, S et L. Expliquer le sismographe.", "sous_themes": ["ondes sismiques", "séisme"] },
+        { "annee": "2015", "format": "Cours/Définitions", "enonce": "Définir une zone de subduction et une zone de divergence (dorsale océanique). Expliquer le moteur du déplacement des plaques.", "sous_themes": ["subduction", "divergence"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Subduction & Dorsales", "nb": 1 },
+        { "nom": "Sismologie & Ondes", "nb": 1 }
+      ]
+    },
+    {
+      "id": "svt-cytologie-divisions",
+      "nom": "Cytologie Fondamentale & divisions",
+      "description": "Comparaisons structurales (Procaryotes vs Eucaryotes) et analyses fonctionnelles des cycles cellulaires (étapes, résultats de la mitose et de la méiose).",
+      "nb_apparitions": 2,
+      "frequence": "fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2014", "2021"],
+      "formats": ["Tableaux de comparaison", "Questions de cours"],
+      "conseil_solon": "Li fasil anpil: Mitose lan se repwodiksyon kote 1 selil bay 2 selil pitit ki menm jan ak manman an (diploïde, 2n). Méiose lan li menm fèt pou bay gamèt, kote 1 selil bay 4 selil haploïde (n) ki gen mwatye krómózòm yo.",
+      "summaryPoints": [
+        "Procaryotes (cellules simples, sans noyau individualisé ni organites comme les bactéries) face aux Eucaryotes (cellules évoluées avec noyau clos et organites)",
+        "Mitose (reproduction cellulaire conforme produisant 2 cellules filles diploïdes et identiques)",
+        "Méiose (processus de réduction chromatique formant 4 gamètes haploïdes distincts contenant n chromosomes)",
+        "Tableau complet opposant les étapes, mécanismes et résultats des divisions mitotiques et méiotiques"
+      ],
+      "sujets_passes": [
+        { "annee": "2021", "format": "Tableau", "enonce": "Comparer de façon exhaustive, sous forme de tableau, les étapes et les résultats de la mitose et de la méiose.", "sous_themes": ["mitose", "méiose"] },
+        { "annee": "2014", "format": "Tableau", "enonce": "Différencier une cellule procaryote d'une cellule eucaryote sous forme de caractéristiques structurales.", "sous_themes": ["procaryote", "eucaryote"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Mitose vs Méiose", "nb": 1 },
+        { "nom": "Structure Procaryote vs Eucaryote", "nb": 1 }
+      ]
+    },
+    {
+      "id": "svt-stratigraphie-echelles",
+      "nom": "La Stratigraphie et Échelles de Temps",
+      "description": "Principes géologiques de la stratigraphie (superposition, continuité) et classification chronologique des ères terrestres.",
+      "nb_apparitions": 2,
+      "frequence": "fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2014", "2016", "2022"],
+      "formats": ["Énoncés de principes", "Chronologies", "Questions de cours"],
+      "conseil_solon": "Prensip superposition an senp: kouch ki anba a toujou pi vye pase kouch ki anlè li a si pa gen okenn deformation tè a te sibi. Aprann byen sekans èz géologiques yo soti nan Précambrien pou rive nan Cénozoïque.",
+      "summaryPoints": [
+        "Principe de superposition : une couche sédimentaire est plus récente que celle qu'elle recouvre",
+        "Principe de continuité : une même couche a le même âge sur toute son étendue géologique",
+        "Chronologie des quatre grandes ères de la Terre (Précambrien, Primaire/Paléozoïque, Secondaire/Mésozoïque, Tertiaire-Quaternaire/Cénozoïque)",
+        "Subdivisions importantes de l'ère primaire (Cambrien, Ordovicien, Silurien, Dévonien, Carbonifère, Permien)",
+        "Éléments chimiques abondants de la croûte terrestre"
+      ],
+      "sujets_passes": [
+        { "annee": "2016", "format": "Chronologie", "enonce": "Ordonner chronologiquement les quatre grandes ères géologiques et citer un événement biologique marquant pour chacune.", "sous_themes": ["ères géologiques", "chronologie"] },
+        { "annee": "2014", "format": "Cours", "enonce": "Indiquer deux grands principes de la stratigraphie (superposition, continuité) et énumérer les subdivisions de l'ère primaire.", "sous_themes": ["stratigraphie", "ère primaire"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Principes de stratigraphie", "nb": 2 },
+        { "nom": "Évolution et ères géologiques", "nb": 2 }
+      ]
+    }
+  ],
+  "angles_morts": [
+    {
+      "id": "svt-am-avitaminose",
+      "nom": "L'Analyse de l'Avitaminose et Nutrition",
+      "risque": "moyen",
+      "difficulty": "moyen",
+      "derniere_apparition": "2014",
+      "summaryPoints": [
+        "Différenciation claire des vitamines : hydrosolubles (B, C) faciles à éliminer, et liposolubles (A, D, E, K)",
+        "Maladies de carences types : le Béribéri (manque de vitamine B1 par alimentation exclusive de riz poli)",
+        "Rôle de la vitamine A dans la synthèse des pigments visuels, sources alimentaires, et stockage hépatique"
+      ],
+      "conseil_solon": "Gade byen: vitamin B ak C se liposolubles oswa hydrosolubles? Vitamin B ak C se hydrosolubles (fasil pou elimine nan dlo), Vitamin A, D, E, K se liposolubles. Defisi nan B1 bay Béribéri (manje diri blan poli), defisi nan vit A bay pwoblèm vizyon.",
+      "justification": "Nutrition / Avitaminose. Absent depuis l'examen de décembre 2014 mais thématique clinique importante.",
+      "sujets_passes": [
+        { "annee": "2014", "format": "Questions", "enonce": "Différencier hydrosolubles et liposolubles (3 exemples chacun). Identifier la cause du Béribéri et le rôle de la vitamine A dans la vision." }
+      ]
+    },
+    {
+      "id": "svt-am-microbiologie",
+      "nom": "La Microbiologie et Virologie",
+      "risque": "moyen",
+      "difficulty": "moyen",
+      "derniere_apparition": "2015",
+      "summaryPoints": [
+        "Bactériophage : virus bactérien parasitaire détruisant la cellule hôte",
+        "Capside : structure de protection protéique contenant le matériel génétique du virus",
+        "Classification bactérienne : Staphylocoques (coques en grappes causant les furoncles), Bacille d'Eberth (Typhoïde)",
+        "Métabolismes des bactéries : aérobies stricts (exigent O2) ou anaérobies (vivent en l'absence de dioxygène)"
+      ],
+      "conseil_solon": "Sonje pwen sa yo: yon bactériophage se yon viris ki atake e detwi bakteri. Pwoteyin ki kouvri viris la rele capside. Bakteri ki ka viv san oksijèn se anaérobie.",
+      "justification": "Vocabulaire de microbiologie, d'appariement classique ou de parasitologie, sorti en juillet 2015.",
+      "sujets_passes": [
+        { "annee": "2015", "format": "Appariement", "enonce": "Associer des termes microbiologiques (Bactériophage, Capside, Bacille d'Eberth, Anaérobie) à leurs définitions exactes.", "sous_themes": ["microbiologie", "bactériophage"] }
+      ]
+    },
+    {
+      "id": "svt-am-neurologie",
+      "nom": "La Neurologie et l'Arc Réflexe",
+      "risque": "moyen",
+      "difficulty": "facile",
+      "derniere_apparition": "2015",
+      "summaryPoints": [
+        "Schéma d'un arc réflexe médullaire à deux neurones (système monosynaptique)",
+        "Régions anatomiques : substance grise centrale (en forme de papillon), substance blanche périphérique",
+        "Rôle des racines : Racine dorsale (sensible avec son ganglion spinal) et Racine ventrale (motrice effectrice)"
+      ],
+      "conseil_solon": "Pran tan w pou w desine epi byen mete non sou nè yo (récepteur, nè afférent sensitif nan rasin dorsal ak ganglion spinal, substance grise an fòm papiyon, ak nè efférent moteur ki soti nan rasin ventral).",
+      "justification": "Sujet de schématisation clé en neurologie, absent depuis juillet 2015.",
+      "sujets_passes": [
+        { "annee": "2015", "format": "Schéma", "enonce": "Dessiner et annoter précisément le schéma d'un arc réflexe médullaire à deux neurones (réflexe monosynaptique).", "sous_themes": ["arc réflexe", "moelle épinière"] }
+      ]
+    },
+    {
+      "id": "svt-am-immunologie",
+      "nom": "L'Immunologie",
+      "risque": "moyen",
+      "difficulty": "facile",
+      "derniere_apparition": "2016",
+      "summaryPoints": [
+        "Définition d'un antigène (présenté étranger déclenchant réponse) et d'un anticorps",
+        "Complexe immunitaire : liaison spécifique de neutralisation d'antigène par un anticorps",
+        "Immunité innée (non spécifique, barrières naturelles, macrophages) vs Immunité acquise (spécifique, médiation humorale par lymphocytes B, médiation cellulaire par lymphocytes T)"
+      ],
+      "conseil_solon": "Sonje byen: immunité innée (non spécifique) se baryè natirèl tòtòt ak fagositamik yo. Immunité acquise (spécifique) sèvi ak Lymphocytes B (humorale, antiko) ak Lymphocytes T (cellulaire, detwi selil enfekte).",
+      "justification": "Distinction immunologique, thématique parue en juin 2016.",
+      "sujets_passes": [
+        { "annee": "2016", "format": "Définition", "enonce": "Définir les concepts d'antigène, d'anticorps, de complexe immunitaire, et différencier l'immunité innée de l'immunité acquise.", "sous_themes": ["antigène", "anticorps"] }
+      ]
+    },
+    {
+      "id": "svt-am-petrologie",
+      "nom": "La Pétrologie (les Roches)",
+      "risque": "moyen",
+      "difficulty": "moyen",
+      "derniere_apparition": "2016",
+      "summaryPoints": [
+        "Origine tripartite des roches : Roches sédimentaires, magmatiques et métamorphiques",
+        "Roches sédimentaires (calcaire, grès) formées par accumulation de débris ou sédiments",
+        "Roches magmatiques (basalte, granite) formées par refroidissement du magma",
+        "Roches métamorphiques (schiste, marbre) formées par transformation sous haute pression/température",
+        "Élémentarisation des grandes transitions du cycle des roches"
+      ],
+      "conseil_solon": "Wòch yo gen 3 gwo orijin: sédimentaires (fòme ak debri solid tankou calcaire), magmatiques/endogènes (lazòn dife tankou basalte, granite) ak métamorphiques (wòch ki modifye anba gwo presyon ak chalè tankou schiste, marbre).",
+      "justification": "Classification pétrologique, absent depuis la session 2016.",
+      "sujets_passes": [
+        { "annee": "2016", "format": "Cours", "enonce": "Classer les roches selon leur origine (sédimentaires, magmatiques/endogènes et métamorphiques).", "sous_themes": ["roches", "pétrologie"] }
+      ]
+    }
+  ],
+  "archive_complete": [
+    {
+      "annee": "2022",
+      "sujets": [
+        { "enonce": "Analyser un caryotype anormal pour diagnostiquer une aberration (Syndromes de Down, Klinefelter, Turner) et formules associées.", "format": "Caryotype", "theme_id": "svt-genetique-complete" },
+        { "enonce": "Étudier un arbre généalogique pour déterminer si une maladie (ex : daltonisme) est récessive/dominante et autosomale/liée au chromosome X.", "format": "Généalogie", "theme_id": "svt-genetique-complete" },
+        { "enonce": "Analyser le concept de crise biologique majeure et comparer les crises Permien-Trias et Crétacée-Tertiaire.", "format": "Texte", "theme_id": "svt-crises-evolution" },
+        { "enonce": "Appliquer le principe d'identité paléontologique en stratigraphie.", "format": "Cours", "theme_id": "svt-paleontologie-faciis" }
+      ]
+    },
+    {
+      "annee": "2021",
+      "sujets": [
+        { "enonce": "Tableau comparatif détaillé des étapes et des résultats de la mitose et de la méiose.", "format": "Tableau", "theme_id": "svt-cytologie-divisions" },
+        { "enonce": "Schématiser le dogme central de la biologie moléculaire : Transcription (ADN -> ARNm) et Traduction cytoplasmique.", "format": "Schéma", "theme_id": "svt-genetique-complete" },
+        { "enonce": "Définir foyer et épicentre d'un séisme. Différencier les ondes sismiques P, S et L et fonctionnement d'un sismographe.", "format": "Cours", "theme_id": "svt-tectonique-dynamique" },
+        { "enonce": "Expliquer l'utilité des fossiles de faciès pour reconstituer les paléoenvironnements.", "format": "Cours", "theme_id": "svt-paleontologie-faciis" }
+      ]
+    },
+    {
+      "annee": "2016",
+      "sujets": [
+        { "enonce": "Exercice de monohybridisme et de dihybridisme selon Mendel sur drosophiles.", "format": "Exercice", "theme_id": "svt-genetique-complete" },
+        { "enonce": "Définir antigène, anticorps, immunité innée et acquise.", "format": "Définition", "theme_id": "svt-am-immunologie" },
+        { "enonce": "Classer les roches selon leur origine sédimentaire, magmatique et métamorphique.", "format": "Cours", "theme_id": "svt-am-petrologie" },
+        { "enonce": "Ordonner chronologiquement les quatre grandes ères géologiques et citer un événement biologique.", "format": "Chronologie", "theme_id": "svt-stratigraphie-echelles" }
+      ]
+    },
+    {
+      "annee": "2015",
+      "sujets": [
+        { "enonce": "Appariement de vocabulaire microbiologique (bactériophage, capside, bacille, anaérobie).", "format": "Appariement", "theme_id": "svt-am-microbiologie" },
+        { "enonce": "Dessiner et annoter le schéma d'un arc réflexe médullaire à deux neurones.", "format": "Schéma", "theme_id": "svt-am-neurologie" },
+        { "enonce": "Expliquer la réplication semi-conservative de l'ADN et les bases azotées complémentaires.", "format": "Questions", "theme_id": "svt-genetique-complete" },
+        { "enonce": "Décrire les méthodes de datation relative et datation absolue par radioactivité.", "format": "Cours", "theme_id": "svt-paleontologie-faciis" },
+        { "enonce": "Définir zones de subduction et divergence, et origine de la Tectonique des plaques.", "format": "Cours", "theme_id": "svt-tectonique-dynamique" }
+      ]
+    },
+    {
+      "annee": "2014",
+      "sujets": [
+        { "enonce": "Définir les allèles, les chromosomes sexuels (XX/XY), et le crossing-over en méiose.", "format": "Cours", "theme_id": "svt-genetique-complete" },
+        { "enonce": "Analyse médicale de l'avitaminose : vitamines liposolubles/hydrosolubles, maladie du Béribéri et rôle de la vitamine A.", "format": "Questions", "theme_id": "svt-am-avitaminose" },
+        { "enonce": "Définition d'un microfossile, différence fossile stratigraphique et fossile de faciès.", "format": "Définition", "theme_id": "svt-paleontologie-faciis" },
+        { "enonce": "Présenter les arguments d'évolution de Charles Darwin, et deux critères de la lignée humaine.", "format": "Cours", "theme_id": "svt-crises-evolution" },
+        { "enonce": "Énoncer les principes de superposition et continuité, et subdiviser l'ère primaire.", "format": "Cours", "theme_id": "svt-stratigraphie-echelles" },
+        { "enonce": "Dissertation rédigée sur l'extinction des dinosaures lors de la crise Crétacé-Tertiaire (KT).", "format": "Dissertation", "theme_id": "svt-crises-evolution" }
+      ]
+    }
+  ]
+}

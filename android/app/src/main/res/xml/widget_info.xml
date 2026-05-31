@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  widget_info.xml
+  ────────────────
+  Métadonnées du widget "Sujets à réviser" de Maître Solon.
+
+  Taille :
+    minWidth  = 250dp ≈ 4 cellules Android (4 × 74dp - 2)
+    minHeight = 220dp ≈ 4 cellules Android (4 × 74dp - 2)
+
+  updatePeriodMillis = 1800000 = 30 minutes
+    → Rafraîchissement automatique toutes les 30 min (minimum Android).
+    → Rafraîchissement immédiat quand l'app est ouverte (via WidgetPlugin).
+-->
+<appwidget-provider
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="250dp"
+    android:minHeight="220dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="4"
+    android:updatePeriodMillis="1800000"
+    android:initialLayout="@layout/widget_study"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen"
+    android:description="@string/widget_description" />

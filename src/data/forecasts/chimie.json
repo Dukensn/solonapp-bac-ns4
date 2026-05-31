@@ -1,0 +1,400 @@
+{
+  "matiere": "Chimie",
+  "filiere": "SVT/SMP",
+  "corpus": {
+    "annee_debut": 2015,
+    "annee_fin": 2025,
+    "nb_annees": 11
+  },
+  "themes": [
+    {
+      "id": "chim-alcools-oxydation",
+      "nom": "Les Alcools : Classes, Oxydation et Applications",
+      "description": "Nomenclature IUPAC systématique, caractérisation des alcools primaires, secondaires et tertiaires selon leur oxydation ménagée ou déshydrogénation, fermentation alcoolique et obtention de l'acide acétique.",
+      "nb_apparitions": 4,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2016", "2021"],
+      "formats": ["Définitions", "Calculs stœchiométriques", "Chaîne de réactions", "Étude de texte"],
+      "conseil_solon": "Fè atansyon ak konvèsyon mas volumik sèvi ak fòmil $m = \\rho \\times V$. Si $\\rho$ an $\\text{g/cm}^3$, fòk volim lan an $\\text{cm}^3$ (sachant ke $1\\text{ mL} = 1\\text{ cm}^3$ epi $1\\text{ L} = 1000\\text{ cm}^3$). Sonje tou ke yon alkòl primè bay aldéhyde epi asid pa oksidasyon, alkòl segondè bay cétone, epi alkòl tèsyè pa ka oksidè !",
+      "summaryPoints": [
+        "Nomenclature systématique (IUPAC) des chaînes carbonées possédant le groupement hydroxyle $-\\text{OH}$",
+        "Oxydation ménagée chimique décelant la classe d'alcool : primaire (engendre un aldéhyde puis un acide), secondaire (engendre une cétone) ou tertiaire (inerte)",
+        "Réaction de fermentation alcoolique du glucose par les levures pour synthétiser l'éthanol : $C_6H_{12}O_6 \\xrightarrow{\\text{zymase}} 2C_2H_5\\text{OH} + 2\\text{CO}_2$",
+        "Équilibres massiques stœchiométriques impliquant le degré d'un vinaigre ($6^\\circ$) et les rendements réactionnels d'oxydation"
+      ],
+      "sujets_passes": [
+        {
+          "annee": "2021",
+          "format": "Problème",
+          "enonce": "À partir d'une solution sucrée, on obtient de l'éthanol par fermentation ($\\rho = 0,8\\text{ g/cm}^3$). Calculer la masse d'éthanol, déduire la masse d'acide acétique produit par oxydation ménagée (rendement $90\\%$), et le volume de vinaigre à $6^\\circ$ obtenu ($\\rho_{\\text{acide}} = 1,05\\text{ g/cm}^3$).",
+          "sous_themes": ["fermentation", "acide acétique", " vinaigre"]
+        },
+        {
+          "annee": "2016",
+          "format": "Questions",
+          "enonce": "Décrire les propriétés d'oxydation ménagée des alcools de classe primaire et secondaire, en spécifiant les produits carbonylés ou acides obtenus.",
+          "sous_themes": ["classes d'alcools", "oxydation"]
+        },
+        {
+          "annee": "2015",
+          "format": "Questions",
+          "enonce": "Déterminer le nom systématique IUPAC de plusieurs alcools ramifiés à partir de leurs formules semi-développées complexes.",
+          "sous_themes": ["nomenclature", "IUPAC"]
+        }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Calcul de chaînes de fermentation & Vinaigre", "nb": 3 },
+        { "nom": "Oxydation ménagée sélective", "nb": 2 }
+      ]
+    },
+    {
+      "id": "chim-gaz-stoechiometrie",
+      "nom": "Stœchiométrie des Gaz à TPN et Tableaux d'Avancement",
+      "description": "Exploitation du volume molaire gazeux ($V_m = 22,4\\text{ L/mol}$) dans les conditions normales de température et de pression (TPN), calcul de volumes d'air necessaires ($V_{\\text{air}} \\approx 5 \\times V_{\\text{O}_2}$), et construction d'avancement finals.",
+      "nb_apparitions": 3,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "difficile",
+      "annees": ["2015", "2016", "2021"],
+      "formats": ["Problème de synthèse", "Tableau d'avancement", "Calculs stœchiométriques"],
+      "conseil_solon": "Sonje byen, lè yo ba ou gaz nan kondisyon TPN (Température et Pression Normales), refleks idantifye se sèvi ak $n = \\frac{V}{22,4}$ pou jwenn kantite moles yo. Pou konbistyon tou, fòmil rapid volim lè a se $V_{\\text{air}} \\approx 5 \\times V_{\\text{O}_2}$ paske lè a gen sèlman $21\\%$ dyoksijèn !",
+      "summaryPoints": [
+        "Conversion directe des volumes de corps gazeux en moles à TPN par la relation fondamentale : $n = \\frac{V}{V_m}$ avec $V_m = 22,4\\text{ L/mol}$",
+        "Calcul stœchiométrique de volume de comburant nécéssaire pour brûler un volume donné de combustible ($CH_4$, $C_3H_8$, $C_2H_2$)",
+        "Réaction d'oxydation incomplète de l'acétylène par le dichlore produisant du noir de carbone (carbone solide) et du chlorure d'hydrogène : $C_2H_2 + Cl_2 \\rightarrow 2C + 2HCl$",
+        "Identification du réactif limitant en calculant l'avancement maximal $x_{\\max}$ au sein d'un tableau d'avancement formalisé"
+      ],
+      "sujets_passes": [
+        {
+          "annee": "2021",
+          "format": "Problème",
+          "enonce": "On fait réagir de l'acétylène ($5\\text{ L}$) avec du dichlore ($20\\text{ L}$) à TPN. Écrire l'équation $C_2H_2 + Cl_2 \\rightarrow 2C + 2HCl$, construire le tableau d'avancement, déterminer l'espèce limitante et calculer la masse finale du solide noir de fumée formé.",
+          "sous_themes": ["acétylène", "tableau d'avancement", "réactif limitant"]
+        },
+        {
+          "annee": "2016",
+          "format": "Problème",
+          "enonce": "Réaction entre $5\\text{ L}$ d'acétylène ($C_2H_2$) et $20\\text{ L}$ de dichlore ($Cl_2$) à TPN : identification du réactif limitant et calcul de la masse de carbone solide obtenue.",
+          "sous_themes": ["stœchiométrie", "noir de carbone"]
+        },
+        {
+          "annee": "2015",
+          "format": "Exercice",
+          "enonce": "Combustion complète de $5\\text{ L}$ de méthane ($CH_4$) mesurés à TPN : écrire l'équation de combustion, calculer le volume d'oxygène requis et en déduire le volume d'air consommé (sachant l'air à $21\\%$ d'oxygène).",
+          "sous_themes": ["méthane", "volume d'air"]
+        }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Volume molaire et calculs gazeux à TPN", "nb": 3 },
+        { "nom": "Tableau d'avancement final & Limitants", "nb": 2 }
+      ]
+    },
+    {
+      "id": "chim-liaisons-carbone",
+      "nom": "Les Liaisons du Carbone et Géométrie Moléculaire",
+      "description": "Étude structurale tridimensionnelle du carbone. Types d'hybridation ($sp^3$, $sp^2$, $sp$), formes géométriques associées et constitution intime des liaisons covalentes simples, doubles et triples (liaisons $\\sigma$ et $\\pi$).",
+      "nb_apparitions": 3,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2016", "2021"],
+      "formats": ["Questions à compléter", "Explicatif"],
+      "conseil_solon": "Se yon keksyon trè klasik epi fasil ki pote anpil pwen pou ou ! Kenbe sa nan tèt ou: Yon liaison simple se toujou $1\\sigma$ ; double se $1\\sigma + 1\\pi$ ; triple se $1\\sigma + 2\\pi$. Pa janm bliye tou ke alcane gen hybridation $sp^3$, e carbonyl yo (tankou éthanal) gen hybridation $sp^2$ !",
+      "summaryPoints": [
+        "Liaison covalente simple : formée d'une unique liaison axiale de type $\\sigma$ (hybridation tétraédrique $sp^3$ du carbone des alcanes)",
+        "Liaison covalente double : constituée d'une liaison axiale $\\sigma$ robuste et d'une liaison latérale $\\pi$ plus faible (hybridation plane trigonale $sp^2$ des alcènes et carbonylés)",
+        "Liaison covalente triple : constituée d'une liaison axiale $\\sigma$ indéformable et de deux liaisons latérales de type $\\pi$ (hybridation linéaire $sp$ de l'acétylène)",
+        "Relations directes d'angles : $109,5^\\circ$ pour le tétraèdre ($sp^3$), $120^\\circ$ pour le plan trigonal ($sp^2$), et $180^\\circ$ pour la géométrie linéaire ($sp$)"
+      ],
+      "sujets_passes": [
+        {
+          "annee": "2021",
+          "format": "Questions à compléter",
+          "enonce": "Dans le méthanal ($CH_2O$), le carbone présente une géométrie plane trigonale d'hybridation $sp^2$. Les composés insaturés ont une ou plusieurs doubles ou triples liaisons. Une triple liaison possède $1$ liaison $\\sigma$ et $2$ liaisons $\\pi$.",
+          "sous_themes": ["méthanal", "hybridation", "liaison sigma"]
+        },
+        {
+          "annee": "2016",
+          "format": "Questions à compléter",
+          "enonce": "Description physique et géométrique d'une triple liaison covalente : constitution exacte en liaisons $\\sigma$ et $\\pi$.",
+          "sous_themes": ["triple liaison", "pi"]
+        },
+        {
+          "annee": "2015",
+          "format": "Questions à compléter",
+          "enonce": "Déterminer la géométrie moléculaire tridimensionnelle et l'état d'hybridation de l'atome de carbone tétravalent au sein de la famille des alcanes.",
+          "sous_themes": ["hybridation sp3", "tétraédrique"]
+        }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Constitution des liaisons simples, doubles et triples", "nb": 3 },
+        { "nom": "Hybridation et angles géométriques", "nb": 2 }
+      ]
+    },
+    {
+      "id": "chim-solutions-ph",
+      "nom": "Les Solutions Aqueuses : pH, ions $H_3O^+$ et $OH^-$",
+      "description": "Compréhension de l'équilibre acido-basique d'une solution aqueuse, calcul et dépendance du pH d'une solution par rapport aux ions hydronium $[H_3O^+]$ et hydroxydes $[OH^-]$.",
+      "nb_apparitions": 2,
+      "frequence": "fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2021"],
+      "formats": ["Phrases à trous", "Relations mathématiques"],
+      "conseil_solon": "Sonje byen, lè pH yon solisyon ap monte (li vin pi basique), konsantrasyon ion $OH^-$ yo ap monte tou (yo pwopòsyonèl). Men konsantrasyon ion $H_3O^+$ ap desann (relasyon envès) daprè fòmil $[H_3O^+] = 10^{-pH}$.",
+      "summaryPoints": [
+        "Définition mathématique de l'acidité d'une solution à l'aide de l'échelle logarithmique : $pH = -\\log[H_3O^+]$",
+        "Relations de complémentarité ionique via le produit d'auto-protolyse de l'eau pure : $K_e = [H_3O^+][OH^-] = 10^{-14}$ à $25^\\circ\\text{C}$",
+        "Sens absolu d'évolution : l'augmentation de la basicité se traduit par une hausse concomitante de la concentration en ions hydroxydes $[OH^-]$"
+      ],
+      "sujets_passes": [
+        {
+          "annee": "2021",
+          "format": "Questions à compléter",
+          "enonce": "Évolution du pH aqueux : quand le pH augmente, la concentration molaire des ions hydroxydes $[OH^-]$ augmente tandis que celle des ions hydronium $[H_3O^+]$ diminue.",
+          "sous_themes": ["basique", "ions hydroxydes"]
+        },
+        {
+          "annee": "2015",
+          "format": "Questions à compléter",
+          "enonce": "Relations fonctionnelles caractéristiques qui unissent le pH d'une solution et sa concentration en ions hydronium $[H_3O^+]$.",
+          "sous_themes": ["relation pH", "hydronium"]
+        }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Variation proportionnelle pH vs ions hydroxydes", "nb": 2 }
+      ]
+    },
+    {
+      "id": "chim-redox-fondamentaux",
+      "nom": "Les Réactions d'Oxydoréduction",
+      "description": "Concepts fondateurs d'agent oxydant et d'agent réducteur, demi-équations électroniques et transfert d'électrons entre couples redox.",
+      "nb_apparitions": 2,
+      "frequence": "fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2021"],
+      "formats": ["Définitions", "Questions à trous"],
+      "conseil_solon": "Pou w pa janm twonpe w: Yon OKSIDAN se yon espès ki 'kaptire' oswa resevwa elektwon (l ap sibi yon Rediksyon). Yon REDIKTÈ se yon espès ki 'bay' elektwon (l ap sibi yon Oksidasyon). Yo toujou renmen poze sa !",
+      "summaryPoints": [
+        "Un oxydant est un accepteur d'un ou plusieurs électrons",
+        "Un réducteur est un donneur d'un ou plusieurs électrons",
+        "Une réduction physique correspond au gain d'électrons par l'oxydant qui s'anime vers un état réduit : $\\text{Ox} + n e^- \\rightarrow \\text{Red}$",
+        "Une oxydation correspond à la perte d'électrons par l'agent réducteur : $\\text{Red} \\rightarrow \\text{Ox} + n e^-$"
+      ],
+      "sujets_passes": [
+        {
+          "annee": "2021",
+          "format": "Questions à compléter",
+          "enonce": "Une réduction est une transformation chimique chimique se traduisant par un gain d'électrons d'une espèce appelée de fait oxydant.",
+          "sous_themes": ["réduction", "oxydant"]
+        },
+        {
+          "annee": "2015",
+          "format": "Questions",
+          "enonce": "Définition structurelle d'un oxydant et équilibrage simple d'un transfert électronique conjugué.",
+          "sous_themes": ["transfert électronique", "oxydant"]
+        }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Définition de transfert électronique (gain/perte)", "nb": 2 }
+      ]
+    },
+    {
+      "id": "chim-hydrocarbures-nomenclature",
+      "nom": "Les Hydrocarbures et leur Nomenclature",
+      "description": "Étude systématique des composés organiques insaturés et saturés. Nomenclature IUPAC, réactions de combustion complète et d'addition (Règle de Markovnikov).",
+      "nb_apparitions": 2,
+      "frequence": "fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2016"],
+      "formats": ["Questions de structures", "Équations d'addition", "Nomenclature IUPAC"],
+      "conseil_solon": "Nan reyaksyon idratasyon yon alkèn asimetrik (tankou propèn), Règle de Markovnikov la di ke atòm idrojèn idratan la pral mare sou kabòn ki te deja gen plis idrojèn nan doub lyezon an. Aprann aplike sa pi vit posib !",
+      "summaryPoints": [
+        "Application de la nomenclature IUPAC internationale pour identifier la chaîne carbonée la plus longue et numéroter ses ramifications",
+        "Réaction de combustion complète produisant exclusivement du gaz carbonique et de la vapeur d'eau : $C_n H_{2n+2} + \\left(\\frac{3n+1}{2}\\right) O_2 \\rightarrow n CO_2 + (n+1) H_2O$",
+        "Addition du dichlore et hydrogénation de l'acétylène (éthyne), rupture successive des liaisons $\\pi$ insaturées",
+        "Régiosélectivité gouvernée par la Règle de Markovnikov au cours d'additions asymétriques"
+      ],
+      "sujets_passes": [
+        {
+          "annee": "2016",
+          "format": "Exercice",
+          "enonce": "Écrire les équations complètes représentant l'addition contrôlée du dichlore et du dihydrogène sur une molécule d'acétylène (éthyne).",
+          "sous_themes": ["éthyne", "additions"]
+        },
+        {
+          "annee": "2015",
+          "format": "Exercice",
+          "enonce": "Donner les noms IUPAC d'alcanes complexes ramifiés et écrire l'équation d'hydratation d'un alcène asymétrique en appliquant la règle de Markovnikov.",
+          "sous_themes": ["alcanes", "IUPAC", "Markovnikov"]
+        }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Nomenclature IUPAC ramifiée", "nb": 2 },
+        { "nom": "Réactions d'addition sur alcènes/alcynes", "nb": 2 }
+      ]
+    }
+  ],
+  "angles_morts": [
+    {
+      "id": "chim-am-dosages",
+      "nom": "Les Dosages Acido-Basiques (Titrage)",
+      "risque": "moyen",
+      "difficulty": "moyen",
+      "derniere_apparition": "2021",
+      "summaryPoints": [
+        "Dispositif expérimental et principe du dosage d'un acide fort par une base forte",
+        "Relation d'équivalence molaire caractéristique à l'équivalence : $C_a V_a = C_b V_b$",
+        "Détermination de la valeur de la concentration inconnue et calcul du pH final à neutralisation ($pH = 7$ à $25^\\circ\\text{C}$)"
+      ],
+      "conseil_solon": "Nan pwen d'équivalence dosage kote gen netralizasyon nèt, kantite asid ak kantite baz yo egal de a de: $n_a = n_b \\implies C_a V_a = C_b V_b$. Sonje byen ke pou asid fò ak baz fò, pH la otomatikman egal ak $7$ nan $25^\\circ\\text{C}$ !",
+      "justification": "Sujet classique d'évaluation pratique théorisé, apparu lors de la session spéciale bac permanent de mars 2021.",
+      "sujets_passes": [
+        {
+          "annee": "2021",
+          "format": "Dosage",
+          "enonce": "Dosage d'une solution d'acide chlorhydrique par de la soude chlorhydrique de concentration connue $C_b = 0,1\\text{ mol/L}$. Calcul de la concentration inconnue $C_a$ à l'équivalence.",
+          "sous_themes": ["titrage", "équivalence", "soude"]
+        }
+      ]
+    },
+    {
+      "id": "chim-am-esterification",
+      "nom": "L'Estérification et Hydrolyse d'esters",
+      "risque": "moyen",
+      "difficulty": "moyen",
+      "derniere_apparition": "2021",
+      "summaryPoints": [
+        "Nomenclature de formation des esters à partir de l'union d'un acide carboxylique et d'un alcool : $\\text{Acide} + \\text{Alcool} \\rightleftharpoons \\text{Ester} + \\text{Eau}$",
+        "Propriétés physiques de la réaction (réversible, lente, athermique)",
+        "Calcul du rendement de l'ester produit à partir de la stœchiométrie relative"
+      ],
+      "conseil_solon": "Reyaksyon estérification an gen kat gwo karakteristik pou w konnen: li lan, li limit, li tèmik (atik ki pa degaje oswa absòbe chalè) epi li revèsib. Sonje ekri doub flèch la $\\rightleftharpoons$ !",
+      "justification": "La cinétique et la synthèse organique d'esters, apparues en mars 2021 sous forme d'équation combinée.",
+      "sujets_passes": [
+        {
+          "annee": "2021",
+          "format": "Exercice",
+          "enonce": "Écrire l'écuasion de réaction entre un acide carboxylique et un alcool, donner le nom de l'ester obtenu et calculer le rendement théorique de la réaction.",
+          "sous_themes": ["ester", "équilibre chimique", "rendement"]
+        }
+      ]
+    }
+  ],
+  "archive_complete": [
+    {
+      "annee": "2025",
+      "sujets": [
+        {
+          "theme_id": "chim-alcools-oxydation",
+          "format": "Identification",
+          "enonce": "Caractériser le groupement fonctionnel des composés du cours de chimie organique carbonylée et des alcools isomères."
+        }
+      ]
+    },
+    {
+      "annee": "2021",
+      "sujets": [
+        {
+          "theme_id": "chim-alcools-oxydation",
+          "format": "Problème",
+          "enonce": "Calcul de la masse d'éthanol d'une fermentation ($\\rho = 0,8\\text{ g/cm}^3$, rendement $90\\%$) pour synthétiser de l'acide acétique et un vinaigre titrant à $6^\\circ$."
+        },
+        {
+          "theme_id": "chim-gaz-stoechiometrie",
+          "format": "Problème",
+          "enonce": "Écriture de l'équation $C_2H_2 + Cl_2 \\rightarrow 2C + 2HCl$ de destruction finale de $5\\text{ L}$ d'acétylène dans $20\\text{ L}$ de dichlore à TPN, tableau d'avancement, d'espèce limitante et masse de noir de carbone formé."
+        },
+        {
+          "theme_id": "chim-liaisons-carbone",
+          "format": "Questions à compléter",
+          "enonce": "L'atome de carbone dans le méthanal ($CH_2O$) présente une hybridation $sp^2$. Une triple liaison possède de son côté $1$ liaison $\\sigma$ et $2$ liaisons $\\pi$."
+        },
+        {
+          "theme_id": "chim-solutions-ph",
+          "format": "Questions à compléter",
+          "enonce": "Variation de la concentration molaire en ions hydroxydes $[OH^-]$ proportionnellement à la hausse de la valeur globale du pH."
+        },
+        {
+          "theme_id": "chim-redox-fondamentaux",
+          "format": "Questions à compléter",
+          "enonce": "Définition structurelle d'une réduction correspondant à la capture et le gain d'électrons par l'espèce oxydante d'un couple redox."
+        },
+        {
+          "theme_id": "chim-am-dosages",
+          "format": "Dosage",
+          "enonce": "Titrage d'un volume $V_a$ d'acide chlorhydrique par une solution de soude de titre connu $C_b = 0,1\\text{ mol/L}$."
+        },
+        {
+          "theme_id": "chim-am-esterification",
+          "format": "Estérification",
+          "enonce": "Recherche d'ester produit par mélange stœchiométrique d'un acide carboxylique de formule connue et d'un alcool."
+        }
+      ]
+    },
+    {
+      "annee": "2016",
+      "sujets": [
+        {
+          "theme_id": "chim-alcools-oxydation",
+          "format": "Questions",
+          "enonce": "Oxydation ménagée caractérisant le squelette moléculaire d'un alcool primaire face à un alcool de type secondaire."
+        },
+        {
+          "theme_id": "chim-gaz-stoechiometrie",
+          "format": "Problème",
+          "enonce": "Réaction entre $5\\text{ L}$ d'acétylène et $20\\text{ L}$ de dichlore à TPN : calcul de la quantité en moles et de l'avancement maximal final $x_{\\max}$."
+        },
+        {
+          "theme_id": "chim-liaisons-carbone",
+          "format": "Questions à compléter",
+          "enonce": "Éléments composants électroniques constitutifs d'une triple liaison covalente plane linéraire."
+        },
+        {
+          "theme_id": "chim-hydrocarbures-nomenclature",
+          "format": "Nomenclature",
+          "enonce": "Réactions complètes d'addition successives de diazote, de dichlore ou de dihydrogène sur l'acétylène."
+        }
+      ]
+    },
+    {
+      "annee": "2015",
+      "sujets": [
+        {
+          "theme_id": "chim-alcools-oxydation",
+          "format": "Nomenclature",
+          "enonce": "Système IUPAC classique de désignation des alcools saturés acycliques et ramifiés."
+        },
+        {
+          "theme_id": "chim-gaz-stoechiometrie",
+          "format": "Exercice",
+          "enonce": "Combustion complète à TPN de $5\\text{ L}$ de méthane ($CH_4$). Volume d'oxygène théorique assimilé et calcul du volume d'air nécessaire."
+        },
+        {
+          "theme_id": "chim-liaisons-carbone",
+          "format": "Questions à compléter",
+          "enonce": "État d'hybridation physique $sp^3$ de l'atome de carbone tétraédrique au sein des alcanes acycliques."
+        },
+        {
+          "theme_id": "chim-solutions-ph",
+          "format": "Questions à compléter",
+          "enonce": "Équation mathématique logarithmique fondamentale reliant la valeur finale mesurée du pH et de $[H_3O^+]$."
+        },
+        {
+          "theme_id": "chim-redox-fondamentaux",
+          "format": "Questions",
+          "enonce": "Définition simplifiée de l'agent oxydant dans un échange chimique d'électrons."
+        },
+        {
+          "theme_id": "chim-hydrocarbures-nomenclature",
+          "format": "Nomenclature",
+          "enonce": "Nomenclature d'alcanes fins et écriture de l'équation d'hydratation du propène d'après la loi de Markovnikov."
+        }
+      ]
+    }
+  ]
+}

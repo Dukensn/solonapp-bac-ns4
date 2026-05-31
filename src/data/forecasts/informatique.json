@@ -1,0 +1,197 @@
+{
+  "matiere": "Informatique",
+  "filiere": "SMP",
+  "corpus": {
+    "annee_debut": 2015,
+    "annee_fin": 2018,
+    "nb_annees": 4
+  },
+  "themes": [
+    {
+      "id": "algorithmique",
+      "nom": "Algorithmique Fondamentale",
+      "description": "Logique, boucles et structures de contrôle",
+      "nb_apparitions": 4,
+      "annees": [2015, 2016, 2017, 2018],
+      "formats": ["Écriture d'algorithme", "Analyse d'algorithme"],
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "summaryPoints": [
+        "Structure : Variables, Début, Fin",
+        "Boucles : Pour, Tant que",
+        "Conditions : Si... Alors... Sinon",
+        "Opérations de base : Affectation (←), Affichage (Ecrire)"
+      ],
+      "conseil_solon": "C'est le cœur de l'épreuve. On te demandera presque toujours d'écrire un petit algorithme (calculer un carré, une somme, ou afficher une table). Maîtrise la syntaxe pseudo-code !",
+      "sujets_passes": [
+        {
+          "annee": 2018,
+          "format": "ecriture_algorithme",
+          "enonce": "Écrire un algorithme qui calcule et affiche la somme des carrés de N valeurs lues par l'utilisateur.",
+          "sous_themes": ["boucles", "somme", "carré"]
+        },
+        {
+          "annee": 2017,
+          "format": "analyse_algorithme",
+          "enonce": "Que produit l'algorithme suivant ? (A=5, B=A+4, A=A+1, C=A+B, B=8, C=B-A)",
+          "sous_themes": ["variables", "affectation"]
+        },
+        {
+          "annee": 2016,
+          "format": "ecriture_algorithme",
+          "enonce": "Écrire un algorithme qui demande l'âge de l'utilisateur et affiche s'il est majeur ou mineur.",
+          "sous_themes": ["conditions"]
+        }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Boucles de répétition", "nb": 3 },
+        { "nom": "Calculs arithmétiques", "nb": 4 }
+      ]
+    },
+    {
+      "id": "reseaux_internet",
+      "nom": "Réseaux & Internet",
+      "description": "Modes d'accès et protocoles",
+      "nb_apparitions": 3,
+      "annees": [2015, 2016, 2018],
+      "formats": ["QCM", "Définitions"],
+      "tendance": "en_hausse",
+      "difficulty": "facile",
+      "summaryPoints": [
+        "Modes d'accès : Modem, RNIS, ADSL, WiMax",
+        "Protocoles : IP (Protocole de communication)",
+        "Web : Site web vs Page web, Hyperliens",
+        "Exigences : Modem + Service + Liaison"
+      ],
+      "conseil_solon": "Ne confonds pas les types d'accès (Matériel) avec les protocoles (Logiciel). Apprends bien la différence entre un site web et un serveur web.",
+      "sujets_passes": [
+        {
+          "annee": 2018,
+          "format": "definitions",
+          "enonce": "Expliquer les concepts : Babillage et Forums de discussion.",
+          "sous_themes": ["communication", "web"]
+        },
+        {
+          "annee": 2016,
+          "format": "qcm",
+          "enonce": "Pour se connecter à l'Internet il faut avoir : Un modem / Un Webcam / Le service.",
+          "sous_themes": ["accès internet"]
+        }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Modes d'accès", "nb": 2 },
+        { "nom": "Concepts Web", "nb": 2 }
+      ]
+    },
+    {
+      "id": "architecture_materiel",
+      "nom": "Matériel & Architecture",
+      "description": "Composants internes et périphériques",
+      "nb_apparitions": 2,
+      "annees": [2016, 2018],
+      "formats": ["QCM", "Classification"],
+      "tendance": "stable",
+      "difficulty": "facile",
+      "summaryPoints": [
+        "Mémoires : ROM (contient le BIOS), RAM (mémoire vive)",
+        "Périphériques d'entrée : Microphone, Souris, Clavier",
+        "Périphériques de sortie : Haut-parleurs, Écran",
+        "Unités : Bit, Octet, Mégabit"
+      ],
+      "conseil_solon": "Rappelle-toi que le BIOS est stocké dans la ROM, car c'est une mémoire permanente non volatile.",
+      "sujets_passes": [
+        {
+          "annee": 2018,
+          "format": "qcm",
+          "enonce": "Parmi ces périphériques d'entrée, il y a un intrus : Caméras vidéo / Microphone / Haut-parleurs / Manettes de jeux.",
+          "sous_themes": ["périphériques"]
+        },
+        {
+          "annee": 2016,
+          "format": "qcm",
+          "enonce": "Le programme Bios est enregistré dans : Le processeur / La ROM / La RAM.",
+          "sous_themes": ["mémoires"]
+        }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Mémoires", "nb": 2 },
+        { "nom": "Périphériques", "nb": 1 }
+      ]
+    }
+  ],
+  "angles_morts": [
+    {
+      "id": "systemes_numeration",
+      "nom": "Systèmes de Numération",
+      "nb_apparitions": 1,
+      "annees": [2018],
+      "derniere_apparition": 2018,
+      "risque": "eleve",
+      "difficulty": "moyen",
+      "summaryPoints": [
+        "Base 10 : Décimal",
+        "Base 2 : Binaire",
+        "Base 16 : Hexadécimal",
+        "Conversions d'unités (bit en mégabit)"
+      ],
+      "conseil_solon": "Les calculs de conversion d'unités (comme 2^20 bits = 1 Mb) sont rares mais font perdre beaucoup de points si on ne connaît pas les puissances de 2.",
+      "justification": "Apparition ponctuelle mais sur un sujet technique qui demande de la précision.",
+      "sujets_passes": [
+        {
+          "annee": 2018,
+          "format": "calcul",
+          "enonce": "La base du système hexadécimal est : 8 / 2 / 16 / 10.",
+          "sous_themes": ["hexadécimal"]
+        }
+      ]
+    },
+    {
+      "id": "html_balises",
+      "nom": "HTML & Balises Web",
+      "nb_apparitions": 1,
+      "annees": [2016],
+      "derniere_apparition": 2016,
+      "risque": "modere",
+      "difficulty": "moyen",
+      "summaryPoints": [
+        "Structure d'une balise : <balise> </balise>",
+        "Balise de titre de page : <title>",
+        "Syntaxe correcte des hyperliens"
+      ],
+      "conseil_solon": "Fais attention à la syntaxe des balises HTML. Une balise fermante a toujours un slash '/' devant le nom.",
+      "justification": "Absent depuis 2016, pourrait revenir dans un volet Web.",
+      "sujets_passes": [
+        {
+          "annee": 2016,
+          "format": "qcm",
+          "enonce": "Laquelle de ces balises est correctement écrite ? </title><title> / <title><title/> / <title></title>.",
+          "sous_themes": ["HTML"]
+        }
+      ]
+    }
+  ],
+  "archive_complete": [
+    {
+      "annee": 2018,
+      "sujets": [
+        { "theme_id": "algorithmique", "format": "ecriture_algorithme", "enonce": "Somme des carrés de N valeurs." },
+        { "theme_id": "systemes_numeration", "format": "calcul", "enonce": "Base du système hexadécimal." },
+        { "theme_id": "architecture_materiel", "format": "qcm", "enonce": "Identification de l'intrus parmi les périphériques d'entrée." }
+      ]
+    },
+    {
+      "annee": 2017,
+      "sujets": [
+        { "theme_id": "algorithmique", "format": "analyse_algorithme", "enonce": "Calcul de la valeur finale de la variable C après affectations successives." }
+      ]
+    },
+    {
+      "annee": 2016,
+      "sujets": [
+        { "theme_id": "algorithmique", "format": "ecriture_algorithme", "enonce": "Test de majorité pour un utilisateur." },
+        { "theme_id": "architecture_materiel", "format": "qcm", "enonce": "Emplacement du programme BIOS." },
+        { "theme_id": "html_balises", "format": "qcm", "enonce": "Correction de balises HTML." }
+      ]
+    }
+  ]
+}

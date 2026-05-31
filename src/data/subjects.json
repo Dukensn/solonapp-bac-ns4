@@ -1,0 +1,3213 @@
+[
+  {
+    "id": "philo-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "L'existence et le temps",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Étude des concepts de temporalité chez Heidegger et Bergson. Analyse de la condition humaine face à la finitude."
+  },
+  {
+    "id": "philo-2",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Désir et Bonheur",
+    "duree": "18 min",
+    "statut": "aider",
+    "description": "La recherche de la vie bonne et les limites du désir selon les stoïciens."
+  },
+  {
+    "id": "maths-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Calcul Intégral",
+    "duree": "25 min",
+    "statut": "en-cours",
+    "description": "Calcul d'aires, primitives usuelles et intégration par parties. Applications aux sciences physiques."
+  },
+  {
+    "id": "maths-2",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Nombres Complexes",
+    "duree": "30 min",
+    "statut": "aider",
+    "description": "Forme algébrique, exponentielle et applications géométriques des complexes."
+  },
+  {
+    "id": "svt-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "La Photosynthèse",
+    "duree": "18 min",
+    "statut": "aider",
+    "description": "Compréhension de la conversion de l'énergie lumineuse en énergie chimique au sein des chloroplastes."
+  },
+  {
+    "id": "geog-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "SES"
+    ],
+    "matiere": "Géographie",
+    "title": "La Mondialisation en Haïti",
+    "duree": "15 min",
+    "statut": "aider",
+    "description": "Impact des flux migratoires et économiques sur le territoire national."
+  },
+  {
+    "id": "hist-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "SES"
+    ],
+    "matiere": "Histoire",
+    "title": "L'Occupation Américaine (1915-1934)",
+    "duree": "15 min",
+    "statut": "valide",
+    "description": "Analyse des causes, du déroulement et des conséquences de l'occupation d'Haïti par les États-Unis."
+  },
+  {
+    "id": "phys-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Physique",
+    "title": "Mécanique de Newton",
+    "duree": "22 min",
+    "statut": "aider",
+    "description": "Les trois lois de Newton et leurs applications dans les mouvements rectilignes et circulaires."
+  },
+  {
+    "id": "chim-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Équilibres Acido-Basiques",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Calcul de pH, constante d'acidité Ka et comportement des solutions tampons."
+  },
+  {
+    "id": "creole-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Créole",
+    "title": "Gramè ak Literati",
+    "duree": "12 min",
+    "statut": "aider",
+    "description": "Règ prensipal òtograf kreyòl la ak analiz zèv literè lokal yo."
+  },
+  {
+    "id": "fra-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Français",
+    "title": "Le Romantisme Haïtien",
+    "duree": "15 min",
+    "statut": "aider",
+    "description": "Étude des poètes de la Ronde et l'expression du sentiment national au XIXe siècle."
+  },
+  {
+    "id": "ang-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Anglais",
+    "title": "Modern Society Issues",
+    "duree": "15 min",
+    "statut": "aider",
+    "description": "Discussion and vocabulary on technology, social media and the future."
+  },
+  {
+    "id": "info-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "SMP"
+    ],
+    "matiere": "Informatique",
+    "title": "Algorithmique & Structures de Contrôle",
+    "duree": "25 min",
+    "statut": "aider",
+    "description": "Apprentissage des variables, boucles (Pour/Tant que) et conditions. Rédaction de pseudo-code pour résoudre des problèmes mathématiques simples."
+  },
+  {
+    "id": "info-2",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "SMP"
+    ],
+    "matiere": "Informatique",
+    "title": "Architecture & Matériel",
+    "duree": "18 min",
+    "statut": "aider",
+    "description": "Composants d'un ordinateur (CPU, ROM, RAM, BIOS) et périphériques d'entrée/sortie. Rôle des mémoires volatiles et permanentes."
+  },
+  {
+    "id": "chim-2",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Chimie Organique - Alcanes et Alcènes",
+    "duree": "25 min",
+    "statut": "aider",
+    "description": "Étude des hydrocarbures saturés et insaturés. Formules générales, nomenclature IUPAC et réactions caractéristiques d'addition et de combustion.",
+    "exam_context": "Souvent donné en Partie A: Recopier et compléter. Exemple: 'Le caractère insaturé d'une molécule est dû à la présence d'une liaison...' (Bac 2025)."
+  },
+  {
+    "id": "chim-3",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Alcools et Composés Carbonylés",
+    "duree": "30 min",
+    "statut": "aider",
+    "description": "Identification des alcools (primaires, secondaires, tertiaires) et différenciation des aldéhydes et cétones (tests liqueur de Fehling, Tollens, DNPH).",
+    "exam_context": "Questions fréquentes sur les tests d'identification. Exemple: 'L'hydrolyse du propanoate de méthyle produit un alcool de formule brute...' (Partie A, II)."
+  },
+  {
+    "id": "exam-angla-2024-1",
+    "filiere": [
+      "SVT",
+      "SES",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Anglais",
+    "title": "She (study) since this morning, and they (play) tennis when it started to rain. Put the verbs in correct tenses.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2024.\n\n- **Format :** Grammaire\n- **Thème associé :** #ang-tense-past-perfect\n\nRévise cette notion pour exceller dans l'épreuve de Anglais !",
+    "exam_context": "Bac 2024"
+  },
+  {
+    "id": "exam-angla-2024-2",
+    "filiere": [
+      "SVT",
+      "SES",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Anglais",
+    "title": "Use 'so that' to express purpose and change with conditional clauses starting with 'If'.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2024.\n\n- **Format :** Sentence transformation\n- **Thème associé :** #ang-purpose-conditionals\n\nRévise cette notion pour exceller dans l'épreuve de Anglais !",
+    "exam_context": "Bac 2024"
+  },
+  {
+    "id": "exam-angla-2024-3",
+    "filiere": [
+      "SVT",
+      "SES",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Anglais",
+    "title": "Jenna has received a prestigious scholarship to study for an MA program, but her parents want her to work in the family business. Write a paragraph advising her.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2024.\n\n- **Format :** Pragmatique\n- **Thème associé :** #ang-problem-solving-future\n\nRévise cette notion pour exceller dans l'épreuve de Anglais !",
+    "exam_context": "Bac 2024"
+  },
+  {
+    "id": "exam-angla-2024-4",
+    "filiere": [
+      "SVT",
+      "SES",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Anglais",
+    "title": "Write on the importance of protecting the environment with supporting details (approx 12 lines).",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2024.\n\n- **Format :** Rédaction\n- **Thème associé :** #ang-essay-environment\n\nRévise cette notion pour exceller dans l'épreuve de Anglais !",
+    "exam_context": "Bac 2024"
+  },
+  {
+    "id": "exam-angla-2024-5",
+    "filiere": [
+      "SVT",
+      "SES",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Anglais",
+    "title": "Write on the pros and cons of increasing workers' wages to raise motivation and consumption power.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2024.\n\n- **Format :** Rédaction\n- **Thème associé :** #ang-essay-economy-pay\n\nRévise cette notion pour exceller dans l'épreuve de Anglais !",
+    "exam_context": "Bac 2024"
+  },
+  {
+    "id": "exam-angla-2016-1",
+    "filiere": [
+      "SVT",
+      "SES",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Anglais",
+    "title": "Transform sentences from Active voice into Passive voice utilizing the appropriate form of auxiliary BE.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Réécriture\n- **Thème associé :** #ang-am-passive-voice\n\nRévise cette notion pour exceller dans l'épreuve de Anglais !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-angla-2016-2",
+    "filiere": [
+      "SVT",
+      "SES",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Anglais",
+    "title": "Identify modal verbs of ability, requirement and authorization (can, must, should, may) in custom contexts.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Grammaire\n- **Thème associé :** #ang-am-modals\n\nRévise cette notion pour exceller dans l'épreuve de Anglais !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-angla-2016-3",
+    "filiere": [
+      "SVT",
+      "SES",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Anglais",
+    "title": "Complete grammar fields using Present Perfect associated with time indicators 'since' or 'for'.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Grammaire\n- **Thème associé :** #ang-tense-past-perfect\n\nRévise cette notion pour exceller dans l'épreuve de Anglais !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-angla-2016-4",
+    "filiere": [
+      "SVT",
+      "SES",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Anglais",
+    "title": "A candidate must decide between follow passion (arts, music) or pragmatic study fields like medicine. Write an advice letter.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Lettre amicale\n- **Thème associé :** #ang-problem-solving-future\n\nRévise cette notion pour exceller dans l'épreuve de Anglais !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-angla-2015-1",
+    "filiere": [
+      "SVT",
+      "SES",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Anglais",
+    "title": "Differentiate simple past vs past continuous and apply future simple references.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Conjugaison\n- **Thème associé :** #ang-tense-past-perfect\n\nRévise cette notion pour exceller dans l'épreuve de Anglais !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-angla-2015-2",
+    "filiere": [
+      "SVT",
+      "SES",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Anglais",
+    "title": "Incorporate expressions of purpose (so that, in order to) and parse conditional sentences Type 1 & Type 2.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Réécriture\n- **Thème associé :** #ang-purpose-conditionals\n\nRévise cette notion pour exceller dans l'épreuve de Anglais !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-angla-2015-3",
+    "filiere": [
+      "SVT",
+      "SES",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Anglais",
+    "title": "Parents disagree on Jenna's academic scholarship. Create an advice response summarizing her situation.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Pragmatique\n- **Thème associé :** #ang-problem-solving-future\n\nRévise cette notion pour exceller dans l'épreuve de Anglais !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-angla-2015-4",
+    "filiere": [
+      "SVT",
+      "SES",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Anglais",
+    "title": "Argue and explain why it is important to preserve our natural environment.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Essay\n- **Thème associé :** #ang-essay-environment\n\nRévise cette notion pour exceller dans l'épreuve de Anglais !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-angla-2015-5",
+    "filiere": [
+      "SVT",
+      "SES",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Anglais",
+    "title": "Provide the advantages and disadvantages (pros and cons) of increasing salaries for employees motivation.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Essay\n- **Thème associé :** #ang-essay-economy-pay\n\nRévise cette notion pour exceller dans l'épreuve de Anglais !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-chimi-2025-1",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Caractériser le groupement fonctionnel des composés du cours de chimie organique carbonylée et des alcools isomères.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2025.\n\n- **Format :** Identification\n- **Thème associé :** #chim-alcools-oxydation\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2025"
+  },
+  {
+    "id": "exam-chimi-2021-1",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Calcul de la masse d'éthanol d'une fermentation ($\\rho = 0,8\\text{ g/cm}^3$, rendement $90\\%$) pour synthétiser de l'acide acétique et un vinaigre titrant à $6^\\circ$.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Problème\n- **Thème associé :** #chim-alcools-oxydation\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-chimi-2021-2",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Écriture de l'équation $C_2H_2 + Cl_2 \\rightarrow 2C + 2HCl$ de destruction finale de $5\\text{ L}$ d'acétylène dans $20\\text{ L}$ de dichlore à TPN, tableau d'avancement, d'espèce limitante et masse de noir de carbone formé.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Problème\n- **Thème associé :** #chim-gaz-stoechiometrie\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-chimi-2021-3",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "L'atome de carbone dans le méthanal ($CH_2O$) présente une hybridation $sp^2$. Une triple liaison possède de son côté $1$ liaison $\\sigma$ et $2$ liaisons $\\pi$.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Questions à compléter\n- **Thème associé :** #chim-liaisons-carbone\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-chimi-2021-4",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Variation de la concentration molaire en ions hydroxydes $[OH^-]$ proportionnellement à la hausse de la valeur globale du pH.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Questions à compléter\n- **Thème associé :** #chim-solutions-ph\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-chimi-2021-5",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Définition structurelle d'une réduction correspondant à la capture et le gain d'électrons par l'espèce oxydante d'un couple redox.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Questions à compléter\n- **Thème associé :** #chim-redox-fondamentaux\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-chimi-2021-6",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Titrage d'un volume $V_a$ d'acide chlorhydrique par une solution de soude de titre connu $C_b = 0,1\\text{ mol/L}$.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Dosage\n- **Thème associé :** #chim-am-dosages\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-chimi-2021-7",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Recherche d'ester produit par mélange stœchiométrique d'un acide carboxylique de formule connue et d'un alcool.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Estérification\n- **Thème associé :** #chim-am-esterification\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-chimi-2016-1",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Oxydation ménagée caractérisant le squelette moléculaire d'un alcool primaire face à un alcool de type secondaire.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Questions\n- **Thème associé :** #chim-alcools-oxydation\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-chimi-2016-2",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Réaction entre $5\\text{ L}$ d'acétylène et $20\\text{ L}$ de dichlore à TPN : calcul de la quantité en moles et de l'avancement maximal final $x_{\\max}$.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Problème\n- **Thème associé :** #chim-gaz-stoechiometrie\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-chimi-2016-3",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Éléments composants électroniques constitutifs d'une triple liaison covalente plane linéraire.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Questions à compléter\n- **Thème associé :** #chim-liaisons-carbone\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-chimi-2016-4",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Réactions complètes d'addition successives de diazote, de dichlore ou de dihydrogène sur l'acétylène.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Nomenclature\n- **Thème associé :** #chim-hydrocarbures-nomenclature\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-chimi-2015-1",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Système IUPAC classique de désignation des alcools saturés acycliques et ramifiés.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Nomenclature\n- **Thème associé :** #chim-alcools-oxydation\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-chimi-2015-2",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Combustion complète à TPN de $5\\text{ L}$ de méthane ($CH_4$). Volume d'oxygène théorique assimilé et calcul du volume d'air nécessaire.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Exercice\n- **Thème associé :** #chim-gaz-stoechiometrie\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-chimi-2015-3",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "État d'hybridation physique $sp^3$ de l'atome de carbone tétraédrique au sein des alcanes acycliques.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Questions à compléter\n- **Thème associé :** #chim-liaisons-carbone\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-chimi-2015-4",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Équation mathématique logarithmique fondamentale reliant la valeur finale mesurée du pH et de $[H_3O^+]$.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Questions à compléter\n- **Thème associé :** #chim-solutions-ph\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-chimi-2015-5",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Définition simplifiée de l'agent oxydant dans un échange chimique d'électrons.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Questions\n- **Thème associé :** #chim-redox-fondamentaux\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-chimi-2015-6",
+    "filiere": [
+      "SVT",
+      "SMP"
+    ],
+    "major_in": [
+      "SVT",
+      "SMP"
+    ],
+    "matiere": "Chimie",
+    "title": "Nomenclature d'alcanes fins et écriture de l'équation d'hydratation du propène d'après la loi de Markovnikov.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Nomenclature\n- **Thème associé :** #chim-hydrocarbures-nomenclature\n\nRévise cette notion pour exceller dans l'épreuve de Chimie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-creol-2021-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Créole",
+    "title": "Analiz tèks 'Se kreyòl nou ye : Vwayaj'. Idantifye vwayèl bouch ak vwayèl nasaj, separe mo sa yo an silab, epi bay bon detèminan defini pou chak mo.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Questions\n- **Thème associé :** #creole-lotograf-deteminan\n\nRévise cette notion pour exceller dans l'épreuve de Créole !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-creol-2021-2",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Créole",
+    "title": "Ki figi de stil ki kache dèyè ekspresyon sa a : 'Ti gason tant Elsi a se yon sèvo' ? Jistifye repons ou.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Questions\n- **Thème associé :** #creole-figi-estil\n\nRévise cette notion pour exceller dans l'épreuve de Créole !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-creol-2021-3",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Créole",
+    "title": "Bay definisyon nèt pou kat gwo pati modèl aktansyèl la : sa yo rele Objè, Adjivan, Destinatè ak Benefisyè.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Définition\n- **Thème associé :** #creole-model-aktansyel\n\nRévise cette notion pour exceller dans l'épreuve de Créole !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-creol-2021-4",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Créole",
+    "title": "Bay de karakteristik fondamantal ki detèmine fòmasyon ak lekti yon nouvèl fantastik.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Questions\n- **Thème associé :** #creole-am-nouvel-fantastik\n\nRévise cette notion pour exceller dans l'épreuve de Créole !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-creol-2021-5",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Créole",
+    "title": "Kolekte epi asosye otè lye ak zèv sa yo : Nannan solèy, Nan karès Lawouze, Zig lavi, Sèt powèm ki sot nan mòn.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Association\n- **Thème associé :** #creole-am-literati-grann-ote\n\nRévise cette notion pour exceller dans l'épreuve de Créole !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-creol-2016-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Créole",
+    "title": "Sèvi ak prefiks oswa sifiks pou dérive kèk fraz mo nan lang kreyòl la, epi idantifye diferans ant grafèm on/on-n ak en/en-m.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Exercices\n- **Thème associé :** #creole-lotograf-deteminan\n\nRévise cette notion pour exceller dans l'épreuve de Créole !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-creol-2016-2",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Créole",
+    "title": "Montre diferans nèt ant yon naratè omnisyan ki wè tout bagay ak yon naratè personaj ki patisipe nan aksyon yo.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Questions\n- **Thème associé :** #creole-model-aktansyel\n\nRévise cette notion pour exceller dans l'épreuve de Créole !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-creol-2016-3",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Créole",
+    "title": "Dekri fenomèn personnifikasyon lanati jan ekriven yo sèvi avè l nan pwezi kontanporen yo.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Questions\n- **Thème associé :** #creole-figi-estil\n\nRévise cette notion pour exceller dans l'épreuve de Créole !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-creol-2015-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Créole",
+    "title": "Detèmine kòrèk detèminan defini yo daprè son final chak mo.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Nomenclature\n- **Thème associé :** #creole-lotograf-deteminan\n\nRévise cette notion pour exceller dans l'épreuve de Créole !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-creol-2015-2",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Créole",
+    "title": "Soti nan tèks 'Kilti', idantifye de fraz kote otè a sèvi ak metafò oubyen konparizon.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Repérage\n- **Thème associé :** #creole-figi-estil\n\nRévise cette notion pour exceller dans l'épreuve de Créole !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-econo-2022-1",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES"
+    ],
+    "matiere": "Économie",
+    "title": "Calculer le PIB par l'approche Revenu (Salaires + Excédent Brut d'Exploitation + Impôts sur la production).",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** Calcul\n- **Thème associé :** #eco-pib-aggregats\n\nRévise cette notion pour exceller dans l'épreuve de Économie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-econo-2022-2",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES"
+    ],
+    "matiere": "Économie",
+    "title": "Analyse d'un texte décrivant la récession économique d'Haïti (croissance, limites du PIB, différence croissance et développement économique).",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** Texte\n- **Thème associé :** #eco-croissance-haiti\n\nRévise cette notion pour exceller dans l'épreuve de Économie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-econo-2022-3",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES"
+    ],
+    "matiere": "Économie",
+    "title": "Analyse graphique de l'effet d'un choc technologique ou d'une hausse de qualification sur la fonction de production globale.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** Graphique\n- **Thème associé :** #eco-fonction-production\n\nRévise cette notion pour exceller dans l'épreuve de Économie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-econo-2021-1",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES"
+    ],
+    "matiere": "Économie",
+    "title": "Analyse graphique de l'évolution de la productivité moyenne et marginale d'un facteur modélisant la loi des rendements décroissants.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Graphique\n- **Thème associé :** #eco-fonction-production\n\nRévise cette notion pour exceller dans l'épreuve de Économie !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-econo-2021-2",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES"
+    ],
+    "matiere": "Économie",
+    "title": "Énumérer les trois fonctions fondamentales de la monnaie et définir les types d'inflation.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Cours\n- **Thème associé :** #eco-am-monnaie\n\nRévise cette notion pour exceller dans l'épreuve de Économie !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-econo-2021-3",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES"
+    ],
+    "matiere": "Économie",
+    "title": "Calcul et équilibre macroéconomique de l'Identité Épargne-Investissement à partir d'agrégats de comptabilité nationale.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Calcul\n- **Thème associé :** #eco-pib-aggregats\n\nRévise cette notion pour exceller dans l'épreuve de Économie !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-econo-2016-1",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES"
+    ],
+    "matiere": "Économie",
+    "title": "Graphique d'équilibre offre-demande sur le marché du travail selon le salaire réel. Chômage classique vs keynésien.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Graphique\n- **Thème associé :** #eco-marche-travail\n\nRévise cette notion pour exceller dans l'épreuve de Économie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-econo-2016-2",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES"
+    ],
+    "matiere": "Économie",
+    "title": "Calculer la croissance du PIB nominal et le convertir en PIB réel à l'aide d'un indice des prix ou déflateur du PIB.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Calcul\n- **Thème associé :** #eco-pib-aggregats\n\nRévise cette notion pour exceller dans l'épreuve de Économie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-econo-2016-3",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES"
+    ],
+    "matiere": "Économie",
+    "title": "Tableau d'association opposant la pensée Néoclassique et keynésienne concernant la rigidité ou flexibilité de l'économie.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** QCM\n- **Thème associé :** #eco-courants-pensee\n\nRévise cette notion pour exceller dans l'épreuve de Économie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-econo-2015-1",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES"
+    ],
+    "matiere": "Économie",
+    "title": "Analyse graphique de la courbe de production macroéconomique Y = F(K, N) et forme de la courbe face aux tangentes de pente.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Graphique\n- **Thème associé :** #eco-fonction-production\n\nRévise cette notion pour exceller dans l'épreuve de Économie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-econo-2015-2",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES"
+    ],
+    "matiere": "Économie",
+    "title": "Calculer le PIB par l'approche demande/dépenses, la balance commerciale et le revenu national brut (RNB) d'une économie.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Calcul\n- **Thème associé :** #eco-pib-aggregats\n\nRévise cette notion pour exceller dans l'épreuve de Économie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-econo-2015-3",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES"
+    ],
+    "matiere": "Économie",
+    "title": "Définir les barrières tarifaires et non tarifaires, le chômage frictionnel ainsi que l'asymétrie d'information.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Cours\n- **Thème associé :** #eco-marche-travail\n\nRévise cette notion pour exceller dans l'épreuve de Économie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-histo-2022-1",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "L'avènement au pouvoir de François Duvalier en 1957 et l'établissement des Volontaires de la Sécurité Nationale (VSN).",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** Cours\n- **Thème associé :** #hg-crises-haiti-xx\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-histo-2022-2",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "Analyse comparative des crises politiques haïtiennes du XXe siècle de 1915 et de 1986.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** Cours\n- **Thème associé :** #hg-occupation-americaine\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-histo-2022-3",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "Les grandes étapes de l'Union Européenne, du traité de Rome (1957) au traité de Maastricht (1992).",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** Cours\n- **Thème associé :** #hg-am-construction-europeenne\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-histo-2022-4",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "L'impact du changement climatique sur les pays insulaires en développement (cas d'Haïti).",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** Cours\n- **Thème associé :** #hg-am-changement-climatique\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-histo-2022-5",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "La chute de l'URSS (1991), fin du monde bipolaire, de l'hyperpuissance américaine vers la multipolarité (BRICS).",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** Analyse\n- **Thème associé :** #hg-seconde-guerre\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-histo-2021-1",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "Les causes politiques et structurelles de la chute du président Lysius Salomon en 1888.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Cours\n- **Thème associé :** #hg-crises-revolutions-xix\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-histo-2021-2",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "Analyse de l'occupation d'Haïti et le contrôle des douanes par la Convention signée en 1915 avec les États-Unis.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Cours\n- **Thème associé :** #hg-occupation-americaine\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-histo-2021-3",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "Les facteurs internes et externes ayant conduit à la décolonisation de l'Afrique noire après 1945.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Cours\n- **Thème associé :** #hg-am-decolonisation\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-histo-2021-4",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "Définition du concept de 'village global' et le rôle de la révolution des transports et du numérique.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Cours\n- **Thème associé :** #hg-mondialisation\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-histo-2021-5",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "Étude de la révolution de 1946, essor du mouvement noirisme et accession de Dumarsais Estimé avec bilan de ses réalisations.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Analyse\n- **Thème associé :** #hg-crises-haiti-xx\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-histo-2016-1",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "Les causes politiques de la chute de Jean-Pierre Boyer en 1843 (Praslin) et l'avènement constitutionnel des doublures.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Cours\n- **Thème associé :** #hg-crises-revolutions-xix\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-histo-2016-2",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "La résistance armée et nationaliste des Cacos face aux troupes d'occupation américaines entre 1915 et 1918.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Cours\n- **Thème associé :** #hg-occupation-americaine\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-histo-2016-3",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "Guerre Froide, définition du monde bipolaire, doctrine Truman de l'endiguement et construction du plan Marshall.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Cours\n- **Thème associé :** #hg-seconde-guerre\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-histo-2016-4",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "Géographie des inégalités : délimitation conceptuelle entre Pays du Nord (développés) et Pays du Sud (en développement).",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Cours\n- **Thème associé :** #hg-mondialisation\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-histo-2016-5",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "L'effondrement géopolitique de l'Empire Ottoman après 1918 et prémisses des conflits nationaux au Moyen-Orient.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Analyse\n- **Thème associé :** #hg-am-empire-ottoman\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-histo-2016-6",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "Analyse de la puissance chinoise comme nouvelle usine du monde et son rôle commercial transnational.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Analyse\n- **Thème associé :** #hg-mondialisation\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-histo-2015-1",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "Identification des événements de la crise de 1946 ayant entraîné la chute du président haïtien Élie Lescot.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Cours/QCM\n- **Thème associé :** #hg-crises-haiti-xx\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-histo-2015-2",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "Rôle de la Gendarmerie d'Haïti de 1916 réprimant le mouvement insurrectionnel populaire de Charlemagne Péralte.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Cours\n- **Thème associé :** #hg-occupation-americaine\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-histo-2015-3",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "Identification et contextualisation des mesures économiques sous le gouvernement présidentiel de Fabre Geffrard.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Cours\n- **Thème associé :** #hg-crises-revolutions-xix\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-histo-2015-4",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "Définition de l'ONU et contexte diplomatique global de la création de la Société des Nations (SDN) en 1919.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Cours\n- **Thème associé :** #hg-seconde-guerre\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-histo-2015-5",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "Définition de la Triade économique et identification des trois grandes puissances décisionnelles mondiales.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Cours\n- **Thème associé :** #hg-mondialisation\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-histo-2015-6",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "Traumatismes du conflit mondial de 1939-1945, émergence des deux blocs d'influence idéologique et reconstruction.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Analyse\n- **Thème associé :** #hg-seconde-guerre\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-histo-2015-7",
+    "filiere": [
+      "SES",
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SES",
+      "LLA"
+    ],
+    "matiere": "Histoire-Géographie",
+    "title": "L'accélération des flux de la mondialisation économique, rôle des firmes multinationales (FMN) et dépendances.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Analyse\n- **Thème associé :** #hg-mondialisation\n\nRévise cette notion pour exceller dans l'épreuve de Histoire-Géographie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-infor-2018-1",
+    "filiere": [
+      "SMP"
+    ],
+    "major_in": [
+      "SMP"
+    ],
+    "matiere": "Informatique",
+    "title": "Somme des carrés de N valeurs.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2018.\n\n- **Format :** ecriture algorithme\n- **Thème associé :** #algorithmique\n\nRévise cette notion pour exceller dans l'épreuve de Informatique !",
+    "exam_context": "Bac 2018"
+  },
+  {
+    "id": "exam-infor-2018-2",
+    "filiere": [
+      "SMP"
+    ],
+    "major_in": [
+      "SMP"
+    ],
+    "matiere": "Informatique",
+    "title": "Base du système hexadécimal.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2018.\n\n- **Format :** calcul\n- **Thème associé :** #systemes_numeration\n\nRévise cette notion pour exceller dans l'épreuve de Informatique !",
+    "exam_context": "Bac 2018"
+  },
+  {
+    "id": "exam-infor-2018-3",
+    "filiere": [
+      "SMP"
+    ],
+    "major_in": [
+      "SMP"
+    ],
+    "matiere": "Informatique",
+    "title": "Identification de l'intrus parmi les périphériques d'entrée.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2018.\n\n- **Format :** qcm\n- **Thème associé :** #architecture_materiel\n\nRévise cette notion pour exceller dans l'épreuve de Informatique !",
+    "exam_context": "Bac 2018"
+  },
+  {
+    "id": "exam-infor-2017-1",
+    "filiere": [
+      "SMP"
+    ],
+    "major_in": [
+      "SMP"
+    ],
+    "matiere": "Informatique",
+    "title": "Calcul de la valeur finale de la variable C après affectations successives.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2017.\n\n- **Format :** analyse algorithme\n- **Thème associé :** #algorithmique\n\nRévise cette notion pour exceller dans l'épreuve de Informatique !",
+    "exam_context": "Bac 2017"
+  },
+  {
+    "id": "exam-infor-2016-1",
+    "filiere": [
+      "SMP"
+    ],
+    "major_in": [
+      "SMP"
+    ],
+    "matiere": "Informatique",
+    "title": "Test de majorité pour un utilisateur.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** ecriture algorithme\n- **Thème associé :** #algorithmique\n\nRévise cette notion pour exceller dans l'épreuve de Informatique !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-infor-2016-2",
+    "filiere": [
+      "SMP"
+    ],
+    "major_in": [
+      "SMP"
+    ],
+    "matiere": "Informatique",
+    "title": "Emplacement du programme BIOS.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** qcm\n- **Thème associé :** #architecture_materiel\n\nRévise cette notion pour exceller dans l'épreuve de Informatique !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-infor-2016-3",
+    "filiere": [
+      "SMP"
+    ],
+    "major_in": [
+      "SMP"
+    ],
+    "matiere": "Informatique",
+    "title": "Correction de balises HTML.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** qcm\n- **Thème associé :** #html_balises\n\nRévise cette notion pour exceller dans l'épreuve de Informatique !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-mathe-2025-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Trouver le domaine de définition de $f(x) = \\frac{x+3}{1-\\ln(x)}$ et calculer la limite en $+\\infty$ de $f(x) = \\frac{\\ln(x) - 2}{2\\ln(x) + 1}$.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2025.\n\n- **Format :** Questions\n- **Thème associé :** #math-analyse-fonctions\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2025"
+  },
+  {
+    "id": "exam-mathe-2025-2",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Déterminer la raison de la suite arithmétique $U_n = 2n + 5$.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2025.\n\n- **Format :** Questions\n- **Thème associé :** #math-suites-numeriques\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2025"
+  },
+  {
+    "id": "exam-mathe-2025-3",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Soient $z_1$ et $z_2$ deux nombres complexes. Calculer le rapport $z = \\frac{z_1}{z_2}$, la forme exponentielle de $z_1$, trigonométrique de $z_2$, et exponentielle de $z$.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2025.\n\n- **Format :** Rapport\n- **Thème associé :** #math-nombres-complexes\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2025"
+  },
+  {
+    "id": "exam-mathe-2025-4",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Dés $D_1$ et $D_2$, somme des faces supérieure égale à $X$. Loi de probabilité, variance et fonction de répartition $F(x)$.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2025.\n\n- **Format :** Lancers\n- **Thème associé :** #math-probabilites-variables\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2025"
+  },
+  {
+    "id": "exam-mathe-2025-5",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Série statistique de 5 fossiles (longueur humérus $x$ et fémur $y$). Point moyen $G(\\bar{x}, \\bar{y})$, variance $V(x)$ et covariance $\\text{Cov}(x,y)$.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2025.\n\n- **Format :** Exercice\n- **Thème associé :** #math-statistique-double\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2025"
+  },
+  {
+    "id": "exam-mathe-2021-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Continuité en un point $x_0$, et calculs de dérivées d'exponentielles composées.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Questions\n- **Thème associé :** #math-analyse-fonctions\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-mathe-2021-2",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Calculer la valeur exacte de formules combinatoires ou arrangements $A_n^p$ / $C_n^p$.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Calcul\n- **Thème associé :** #math-am-denombrement\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-mathe-2021-3",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Suite $U_{n+1} = aU_n+b$, démonstration par récurrence, suite auxiliaire géométrique $V_n$ et limite générale de $U_n$.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Exercice\n- **Thème associé :** #math-suites-numeriques\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-mathe-2021-4",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Gain de dés jetés. Loi de probabilité, formule d'espérance, de variance et fonction de répartition $F(x)$ sous forme d'escalier.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Loi\n- **Thème associé :** #math-probabilites-variables\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-mathe-2016-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Recherche d'asymptotes d'une fonction rationnelle complexe et formule générale de limites.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Exercice\n- **Thème associé :** #math-analyse-fonctions\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-mathe-2016-2",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Étude $f(x) = (ax+b)e^{-x}$ avec conditions initiales, dérivées et primitive par IPP.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Exercice\n- **Thème associé :** #math-analyse-fonctions\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-mathe-2016-3",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Tableau statistique de corrélation, moyenne, covariance, calcul de droite par moindres carrés et corrélation linéaire $r$.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Exercice\n- **Thème associé :** #math-statistique-double\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-mathe-2016-4",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Résoudre un système linéaire de trois équations à trois inconnues à l'aide du pivot de Gauss ou de Cramer.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Résolution\n- **Thème associé :** #math-am-systemes-lineaires\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-mathe-2015-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Calcul de limite en $+\\infty$ de $\\frac{\\ln(x) - 2}{2\\ln(x) + 1}$, domaine de définition et dérivée d'exponentielle composée.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Questions\n- **Thème associé :** #math-analyse-fonctions\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-mathe-2015-2",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Déterminer la raison arithmétique de la suite $U_n = 2n + 5$.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Questions\n- **Thème associé :** #math-suites-numeriques\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-mathe-2015-3",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Calcul du module et de l'argument principal d'un nombre complexe $z$.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Complexes\n- **Thème associé :** #math-nombres-complexes\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-mathe-2015-4",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Étude complète de $f(x) = x^2 - 2x + \\ln(x)$. Limites, dérivée, variations, tangente en $x=1$ et courbe.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Exercice\n- **Thème associé :** #math-analyse-fonctions\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-mathe-2015-5",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Résolution de $z^2 - 4z + 8 = 0$. Formes algébrique, trigonométrique et exponentielle.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Équations\n- **Thème associé :** #math-nombres-complexes\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-mathe-2015-6",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "SES"
+    ],
+    "major_in": [
+      "SMP",
+      "SVT"
+    ],
+    "matiere": "Mathématiques",
+    "title": "Tirages simultanés de boules de couleurs. Loi de probabilité de gains, espérance $E(X)$ et variance $V(X)$.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Espérance\n- **Thème associé :** #math-probabilites-variables\n\nRévise cette notion pour exceller dans l'épreuve de Mathématiques !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-philo-2022-1",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "La Politique est-elle l'affaire de tous ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #politique_loi_etat\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-2",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Expliquez : « La philosophie n'est pas seulement une théorie, mais aussi un mode de vie, un art de vivre ».",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #philosophie_condition\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-3",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Est-il possible de se connaître soi-même ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #inconscient_connaissance_soi\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-4",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Le doute est-il un obstacle à la recherche de la vérité ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #epistemologie\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-5",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "La mémoire et l'oubli s'opposent-ils ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #memoire_oublis\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-6",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Est-il possible pour l'homme de vivre sans jamais philosopher ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #philosophie_condition\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-7",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Peut-on envisager une science contemporaine totalement désintéressée ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #epistemologie\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-8",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "La connaissance commune est-elle un point d'appui pour la connaissance scientifique ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #epistemologie\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-9",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "La diversité culturelle est-elle un obstacle à l'entente des peuples ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #diversite_culturelle_alterite\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-10",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Suffit-il de respecter les règles sociales pour être moral ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #morale_et_societe\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-11",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Peut-il être raisonnable de désobéir à la loi ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #politique_loi_etat\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-12",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Doit-on, aujourd'hui, considérer la philosophie comme une activité secondaire ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #philosophie_condition\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-13",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Le développement technique est-il capable de faire le bonheur de l'homme ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #technique_bonheur\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-14",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Suffit-il de voir pour savoir ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #epistemologie\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-15",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Les lois garantissent-elles effectivement la liberté humaine ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #politique_loi_etat\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-16",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Quelle est la part de la nature et de celle de la culture dans l'explication du comportement de l'homme ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #nature_culture_humain\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-17",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Peut-on être homme sans être citoyen ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #politique_loi_etat\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-18",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Les empiristes ont-ils raison de considérer la connaissance vulgaire comme la base de la connaissance scientifique ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #epistemologie\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2022-19",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "A quoi sert l'État ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** dissertation\n- **Thème associé :** #politique_loi_etat\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-philo-2021-1",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "La course au développement des technologies est-elle forcément porteuse de bonheur pour l'homme ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** dissertation\n- **Thème associé :** #technique_bonheur\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-philo-2021-2",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "La philosophie se réduit-elle à une réflexion sur l'homme ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** dissertation\n- **Thème associé :** #philosophie_condition\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-philo-2016-1",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Le déterminisme constitue-t-il un obstacle à la liberté ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** dissertation\n- **Thème associé :** #liberte_raison_determinisme\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-philo-2016-2",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Les progrès techniques sont-ils capables de rendre l'homme heureux ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** dissertation\n- **Thème associé :** #technique_bonheur\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-philo-2016-3",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Faut-il considérer la philosophie comme une activité secondaire ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** dissertation\n- **Thème associé :** #philosophie_condition\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-philo-2016-4",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Peut-on dire de l'homme qu'il est un être inachevé ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** dissertation\n- **Thème associé :** #nature_culture_humain\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-philo-2016-5",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Les sciences de l'homme doivent-elles s'inspirer des méthodes utilisées dans les sciences de la nature ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** dissertation\n- **Thème associé :** #epistemologie\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-philo-2016-6",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Les inégalités entre les hommes viennent-elles uniquement de la nature ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** dissertation\n- **Thème associé :** #nature_culture_humain\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-philo-2016-8",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "L'expérience immédiate peut-elle être à l'origine de la science ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** dissertation\n- **Thème associé :** #epistemologie\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-philo-2016-9",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Doit-on opposer la parole aux actes ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** dissertation\n- **Thème associé :** #langage_la_parole\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-philo-2016-10",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "Suffit-il d'obéir à la raison pour être libre ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** dissertation\n- **Thème associé :** #liberte_raison_determinisme\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-philo-2016-11",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "La philosophie nous détache-t-elle du monde ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** dissertation\n- **Thème associé :** #philosophie_condition\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-philo-2016-12",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "SPINOZA, Traité politique (Thématique : L'autorité, l'État et la paix véritable).",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** etude texte\n- **Thème associé :** #politique_etude\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-philo-2016-13",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "ROUSSEAU, Émile ou De l'éducation (Thématique : L'Histoire et l'observation des actions humaines).",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** etude texte\n- **Thème associé :** #education_etude\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-philo-2016-14",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "KANT, Qu'est-ce que s'orienter dans la pensée ? (Thématique : La liberté de penser et la raison).",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** etude texte\n- **Thème associé :** #raison_etude\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-philo-2016-15",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "KANT, Logique (Thématique : L'ignorance savante vs l'ignorance vulgaire).",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** etude texte\n- **Thème associé :** #ignorance_etude\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-philo-2015-1",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "L'homme doit-il seulement travailler par nécessité ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** dissertation\n- **Thème associé :** #travail_necessite\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-philo-2015-2",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "La connaissance de l'inconscient est-elle nécessaire à la connaissance de l'homme ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** dissertation\n- **Thème associé :** #inconscient_connaissance_soi\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-philo-2015-3",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "L'expérience courante nous met-elle sur le chemin de la science ?",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** dissertation\n- **Thème associé :** #epistemologie\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-philo-2015-4",
+    "filiere": [
+      "SMP",
+      "SVT",
+      "SES",
+      "LLA"
+    ],
+    "major_in": [
+      "LLA"
+    ],
+    "matiere": "Philosophie",
+    "title": "PASCAL, Pensées (Thématique : La vérité face à la violence).",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** etude texte\n- **Thème associé :** #verite_violence_etude\n\nRévise cette notion pour exceller dans l'épreuve de Philosophie !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-svt-2022-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Analyser un caryotype anormal pour diagnostiquer une aberration (Syndromes de Down, Klinefelter, Turner) et formules associées.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** Caryotype\n- **Thème associé :** #svt-genetique-complete\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-svt-2022-2",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Étudier un arbre généalogique pour déterminer si une maladie (ex : daltonisme) est récessive/dominante et autosomale/liée au chromosome X.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** Généalogie\n- **Thème associé :** #svt-genetique-complete\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-svt-2022-3",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Analyser le concept de crise biologique majeure et comparer les crises Permien-Trias et Crétacée-Tertiaire.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** Texte\n- **Thème associé :** #svt-crises-evolution\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-svt-2022-4",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Appliquer le principe d'identité paléontologique en stratigraphie.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2022.\n\n- **Format :** Cours\n- **Thème associé :** #svt-paleontologie-faciis\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2022"
+  },
+  {
+    "id": "exam-svt-2021-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Tableau comparatif détaillé des étapes et des résultats de la mitose et de la méiose.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Tableau\n- **Thème associé :** #svt-cytologie-divisions\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-svt-2021-2",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Schématiser le dogme central de la biologie moléculaire : Transcription (ADN -> ARNm) et Traduction cytoplasmique.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Schéma\n- **Thème associé :** #svt-genetique-complete\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-svt-2021-3",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Définir foyer et épicentre d'un séisme. Différencier les ondes sismiques P, S et L et fonctionnement d'un sismographe.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Cours\n- **Thème associé :** #svt-tectonique-dynamique\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-svt-2021-4",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Expliquer l'utilité des fossiles de faciès pour reconstituer les paléoenvironnements.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2021.\n\n- **Format :** Cours\n- **Thème associé :** #svt-paleontologie-faciis\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2021"
+  },
+  {
+    "id": "exam-svt-2016-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Exercice de monohybridisme et de dihybridisme selon Mendel sur drosophiles.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Exercice\n- **Thème associé :** #svt-genetique-complete\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-svt-2016-2",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Définir antigène, anticorps, immunité innée et acquise.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Définition\n- **Thème associé :** #svt-am-immunologie\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-svt-2016-3",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Classer les roches selon leur origine sédimentaire, magmatique et métamorphique.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Cours\n- **Thème associé :** #svt-am-petrologie\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-svt-2016-4",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Ordonner chronologiquement les quatre grandes ères géologiques et citer un événement biologique.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2016.\n\n- **Format :** Chronologie\n- **Thème associé :** #svt-stratigraphie-echelles\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2016"
+  },
+  {
+    "id": "exam-svt-2015-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Appariement de vocabulaire microbiologique (bactériophage, capside, bacille, anaérobie).",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Appariement\n- **Thème associé :** #svt-am-microbiologie\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-svt-2015-2",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Dessiner et annoter le schéma d'un arc réflexe médullaire à deux neurones.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Schéma\n- **Thème associé :** #svt-am-neurologie\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-svt-2015-3",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Expliquer la réplication semi-conservative de l'ADN et les bases azotées complémentaires.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Questions\n- **Thème associé :** #svt-genetique-complete\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-svt-2015-4",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Décrire les méthodes de datation relative et datation absolue par radioactivité.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Cours\n- **Thème associé :** #svt-paleontologie-faciis\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-svt-2015-5",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Définir zones de subduction et divergence, et origine de la Tectonique des plaques.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2015.\n\n- **Format :** Cours\n- **Thème associé :** #svt-tectonique-dynamique\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2015"
+  },
+  {
+    "id": "exam-svt-2014-1",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Définir les allèles, les chromosomes sexuels (XX/XY), et le crossing-over en méiose.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2014.\n\n- **Format :** Cours\n- **Thème associé :** #svt-genetique-complete\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2014"
+  },
+  {
+    "id": "exam-svt-2014-2",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Analyse médicale de l'avitaminose : vitamines liposolubles/hydrosolubles, maladie du Béribéri et rôle de la vitamine A.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2014.\n\n- **Format :** Questions\n- **Thème associé :** #svt-am-avitaminose\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2014"
+  },
+  {
+    "id": "exam-svt-2014-3",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Définition d'un microfossile, différence fossile stratigraphique et fossile de faciès.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2014.\n\n- **Format :** Définition\n- **Thème associé :** #svt-paleontologie-faciis\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2014"
+  },
+  {
+    "id": "exam-svt-2014-4",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Présenter les arguments d'évolution de Charles Darwin, et deux critères de la lignée humaine.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2014.\n\n- **Format :** Cours\n- **Thème associé :** #svt-crises-evolution\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2014"
+  },
+  {
+    "id": "exam-svt-2014-5",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Énoncer les principes de superposition et continuité, et subdiviser l'ère primaire.",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2014.\n\n- **Format :** Cours\n- **Thème associé :** #svt-stratigraphie-echelles\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2014"
+  },
+  {
+    "id": "exam-svt-2014-6",
+    "filiere": [
+      "SVT",
+      "SMP",
+      "LLA"
+    ],
+    "major_in": [
+      "SVT"
+    ],
+    "matiere": "SVT",
+    "title": "Dissertation rédigée sur l'extinction des dinosaures lors de la crise Crétacé-Tertiaire (KT).",
+    "duree": "20 min",
+    "statut": "aider",
+    "description": "Ce sujet est tombé à l'examen d'état (Baccalauréat) en 2014.\n\n- **Format :** Dissertation\n- **Thème associé :** #svt-crises-evolution\n\nRévise cette notion pour exceller dans l'épreuve de SVT !",
+    "exam_context": "Bac 2014"
+  }
+]

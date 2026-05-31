@@ -1,0 +1,11 @@
+{
+  "name": "SolonApp",
+  "description": "Application éducative pour les élèves haïtiens (Bac NS4). Révision par sujets, tests oraux IA, podcasts et pronostics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

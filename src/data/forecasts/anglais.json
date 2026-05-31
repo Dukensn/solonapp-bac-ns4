@@ -1,0 +1,275 @@
+{
+  "matiere": "Anglais",
+  "filiere": "SVT/SES/SMP/LLA",
+  "corpus": {
+    "annee_debut": 2015,
+    "annee_fin": 2024,
+    "nb_annees": 10
+  },
+  "themes": [
+    {
+      "id": "ang-tense-past-perfect",
+      "nom": "Les Temps du Passé et le Présent Parfait (Present Perfect)",
+      "description": "L'opposition entre le Simple Past (action courte et terminée) et le Past Continuous (action en cours de réalisation), ainsi que le Present Perfect simple ou continu coordonné avec Since ou For.",
+      "nb_apparitions": 3,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2016", "2024"],
+      "formats": ["Grammaire", "Conjugaison", "Exercices à trous"],
+      "conseil_solon": "Membre, pa bliye règ sa a: lè yon aksyon kòmanse nan tan lontan epi l ap kontinye jodi a oubyen li gen makè tankou **since** oubyen **for**, pito w sèvi ak **Present Perfect** (*She has studied* oubyen *She has been studying*). Pou yon aksyon k ap fèt lè yon lòt vin kase l, sèvi ak **Past Continuous** ak **Simple Past** ansanm (ex: *They were playing tennis when it started to rain*) !",
+      "summaryPoints": [
+        "Maîtrise de l'opposition entre Past Simple (action brève et achevée) et Past Continuous (action de fond progressive)",
+        "Utilisation correcte du Present Perfect avec les marqueurs temporels exclusifs 'since' (point de départ de l'action) et 'for' (durée écoulée de l'action)",
+        "Application du Present Perfect Continuous pour insister sur l'activité ou le mécontentement prolongé (*She has been studying since this morning*)",
+        "Conjugaison dynamique du Future Simple pour exprimer une prédiction ou un fait à venir dans le texte"
+      ],
+      "sujets_passes": [
+        {
+          "annee": "2024",
+          "format": "Questions",
+          "enonce": "She (study) since this morning, and they (play) tennis when it started to rain. Mettre les verbes entre parenthèses aux temps convenables.",
+          "sous_themes": ["Present Perfect continuous", "Past Continuous", "opposition de temps"]
+        },
+        {
+          "annee": "2016",
+          "format": "Grammaire",
+          "enonce": "Exercices à trous exploitant le Present Perfect avec les préfixes adverbiaux de durée 'since' et 'for'.",
+          "sous_themes": ["Present Perfect", "since/for"]
+        },
+        {
+          "annee": "2015",
+          "format": "Exercice",
+          "enonce": "Compléter les phrases avec l'opposition Simple Past / Past Continuous et l'utilisation du futur simple.",
+          "sous_themes": ["past continuous", "future simple"]
+        }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Simple Past vs Past Continuous", "nb": 2 },
+        { "nom": "Present Perfect (Since / For)", "nb": 2 }
+      ]
+    },
+    {
+      "id": "ang-purpose-conditionals",
+      "nom": "L'Expression du But et les Propositions Conditionnelles (If Clauses)",
+      "description": "Synthèse d'énoncés à l'aide de connecteurs de but (so that, in order to) et contrôle des types de clauses conditionnelles conditionnant un événement.",
+      "nb_apparitions": 3,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "difficile",
+      "annees": ["2015", "2016", "2024"],
+      "formats": ["Sentence transformation", "Réécriture de phrases", "Structure de clauses"],
+      "conseil_solon": "Atansyon! Apre yon connecteur de but tankou **in order to** oubyen apre yon modal like **should**, ou dwe met **base verbale** la (atensyon pou w pa mete 's', 'ed' oubyen 'ing'!). Lè w ap trete **If-clauses**, sonje fòmil sa yo: *If + Present -> Will + Base Verbale* (Type 1) epi *If + Past -> Would + Base Verbale* (Type 2) !",
+      "summaryPoints": [
+        "Synthèse d'énoncés pour exprimer le but en insérant les structures 'so that', 'in order to' ou 'to' + Base Verbale",
+        "Structure du Conditionnel Type 1 : clause de condition au présent simple projetant une conséquence au futur simple (will)",
+        "Structure du Conditionnel Type 2 : clause de condition au prétérit simple (Past) projetant un imaginaire ou un conseil au présent du conditionnel (would)",
+        "Respect rigoureux de la base verbale nue (verb-root) après 'to' ou après les modaux d'accompagnement"
+      ],
+      "sujets_passes": [
+        {
+          "annee": "2024",
+          "format": "Sentence transformation",
+          "enonce": "Rewrite the sentence using 'so that' to express purpose and change the clause utilizing a condition indicator 'If'.",
+          "sous_themes": ["so that", "if-clause"]
+        },
+        {
+          "annee": "2015",
+          "format": "Réécriture",
+          "enonce": "Manipuler les propositions conditionnelles autonomes (If-clause de types 1 et 2) et exprimer le but en reliant deux phrases d'action.",
+          "sous_themes": ["if-clause", "expression du but"]
+        }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Conditionnels Type 1 et 2", "nb": 2 },
+        { "nom": "Expression du but (so that / in order to)", "nb": 2 }
+      ]
+    },
+    {
+      "id": "ang-problem-solving-future",
+      "nom": "La Résolution de Problème : Conflit Familial et Avenir (Problem-Solving)",
+      "description": "Recommander des choix de carrières d'avenir, conseiller un élève ou proposer des directions face à une opposition parentale ou sociétale.",
+      "nb_apparitions": 3,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2016", "2024"],
+      "formats": ["Pragmatique", "Lettre amicale", "Rédaction de paragraphe de conseil"],
+      "conseil_solon": "Pou w gen tout pwen nan pati sa a, sèvi ak fòmil politès ak konsèy ki trè dous yo: *‘If I were in your shoes, I would...’*, *‘In my opinion, you should...’*, oubyen *‘You ought to talk to...’*. Kòmanse paragraf ou a pa yon ti fraz ankourajan tankou *‘Dear Jenna, I understand your situation, and it is a tough choice.’* Correcteur yo renmen sa anpil !",
+      "summaryPoints": [
+        "Mise en situation concrète et rédaction d'avis/conseils constructifs face à un choix académique ou de carrière",
+        "Articulation fluide de recommandations grâce à l'anglais fonctionnel ('you should', 'you'd better', 'ought to', 'I advise you to')",
+        "Adoption d'une posture épistolaire amicale, polie et équilibrée visant à apaiser le conflit et orienter le choix",
+        "Exploitation d'une structure argumentative solide en 10-12 lignes claire et sans digression"
+      ],
+      "sujets_passes": [
+        {
+          "annee": "2024",
+          "format": "Pragmatique",
+          "enonce": "Jenna has received a prestigious scholarship for an MA program, but her parents want her to work in the family business. Write a paragraph advising her on what she should do.",
+          "sous_themes": ["advisor", "scholarship", "conflict"]
+        },
+        {
+          "annee": "2016",
+          "format": "Lettre amicale",
+          "enonce": "A candidate has to choose between art & music (passion) and medicine/engineering (family pressure). Write a friendly advice letter.",
+          "sous_themes": ["career option", "passion vs duty"]
+        },
+        {
+          "annee": "2015",
+          "format": "Pragmatique",
+          "enonce": "Jenna's parents oppose her scholarship to post-grad studies. Draft a advice reply to Jenna considering parent issues.",
+          "sous_themes": ["advice", "scholarship"]
+        }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Conseils d'orientation (scholarship)", "nb": 2 },
+        { "nom": "Négation de passion vs étude pragmatique", "nb": 1 }
+      ]
+    },
+    {
+      "id": "ang-essay-environment",
+      "nom": "L'Environnement et sa Protection (Essay)",
+      "description": "Rédaction d'un paragraphe argumentatif explorant la nécessité d'implémenter des gestes écologiques pour préserver l'équilibre de l'écosystème.",
+      "nb_apparitions": 2,
+      "frequence": "fréquent",
+      "tendance": "en_hausse",
+      "difficulty": "moyen",
+      "annees": ["2015", "2024"],
+      "formats": ["Rédaction", "Essai argumentatif"],
+      "conseil_solon": "Sèvi ak mo teknik yo tankou **global warming**, **deforestation**, oubyen **renewable energy**. Pa ekri ti fraz senp sèlman; sèvi ak connecteurs logiques pou w ajoute fòs nan lide w yo (*First of all*, *Moreover*, *In conclusion*) !",
+      "summaryPoints": [
+        "Expression structurée en une douzaine de lignes sur l'importance vitale d'implémenter la protection environnementale",
+        "Utilisation d'un référentiel linguistique écologique : global warming, pollution, deforestation, ecosystems, waste management",
+        "Utilisation de connecteurs argumentatifs fluides pour articuler distinctement les points de vue"
+      ],
+      "sujets_passes": [
+        {
+          "annee": "2024",
+          "format": "Rédaction",
+          "enonce": "The importance of protecting the environment with supporting details.",
+          "sous_themes": ["environment protection", "supporting details"]
+        },
+        {
+          "annee": "2015",
+          "format": "Essai",
+          "enonce": "Why is it important to protect our environment? Give clear arguments and examples.",
+          "sous_themes": ["nature", "arguments"]
+        }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Protection et arguments écologiques", "nb": 2 }
+      ]
+    },
+    {
+      "id": "ang-essay-economy-pay",
+      "nom": "L'Économie, le Monde du Travail et les Salaires (Essay)",
+      "description": "Analyse critique des avantages et des inconvénients liés à l'augmentation des salaires pour accroître la motivation des employés et stimuler la consommation.",
+      "nb_apparitions": 2,
+      "frequence": "fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2024"],
+      "formats": ["Rédaction", "Essai argumentatif", "Pros and Cons argument"],
+      "conseil_solon": "Pou sujet sa a, ou dwe separe ide w yo an de pati: **pros** (avantages tankou plis motivation, plis konsomasyon) ak **cons** (inconvénients tankou ogmantasyon depans pou konpayi yo). Sèvi ak fòmil contrast sa yo: *On the one hand... On the other hand...* oubyen *However* !",
+      "summaryPoints": [
+        "Structuration d'une argumentation bivalente opposant les avantages (pros) et inconvénients (cons) managériaux",
+        "Exploration de notions économiques : worker motivation, high production cost, consuming power, business profits, inflation",
+        "Formules de contraste et d'articulation logique (On the one hand, On the other hand, Conversely, However)"
+      ],
+      "sujets_passes": [
+        {
+          "annee": "2024",
+          "format": "Rédaction",
+          "enonce": "Debate on raising workers' salaries to boost motivation and consumption (pros and cons).",
+          "sous_themes": ["workers' salary", "pros & cons", "consumption"]
+        },
+        {
+          "annee": "2015",
+          "format": "Essai",
+          "enonce": "Advantages and disadvantages of increasing workers' wages to motivate them as better consumers and workers.",
+          "sous_themes": ["wage increase", "pros and cons"]
+        }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Pros & Cons de l'ajustement des salaires", "nb": 2 }
+      ]
+    }
+  ],
+  "angles_morts": [
+    {
+      "id": "ang-am-passive-voice",
+      "nom": "La Voix Passive (Passive Voice)",
+      "risque": "moyen",
+      "difficulty": "moyen",
+      "derniere_apparition": "2016",
+      "summaryPoints": [
+        "Inversion syntaxique complète de l'énoncé mettant en relief le complément d'objet direct de départ",
+        "Utilisation rigoureuse de l'auxiliaire 'BE' conjugué au même temps que le verbe principal de la voix active, suivi du Participe Passé",
+        "Maintien de l'agent précédé de la préposition 'by' seulement si son identification est pertinente pour le sens de la phrase"
+      ],
+      "conseil_solon": "Sonje byen, fòmil Passive Voice la se **BE + Participe Passé**. BE a dwe pran tan vèb ki te nan voix active la (ex: *The technician fixed the computer -> The computer WAS fixed by the technician*). Sa trè senp lè w konprann li !",
+      "justification": "Bien que fondamentale, la voix passive n'est apparue directement dans les questions de réécriture de la série générale qu'en 2016, ce qui en fait un piège potentiel pour les bacheliers.",
+      "sujets_passes": [
+        {
+          "annee": "2016",
+          "format": "Réécriture",
+          "enonce": "Transformation directly to Passive Voice applied to various compound the simple tenses.",
+          "sous_themes": ["Active to Passive", "Verb agreement"]
+        }
+      ]
+    },
+    {
+      "id": "ang-am-modals",
+      "nom": "Les Verbes Modaux (Modals)",
+      "risque": "moyen",
+      "difficulty": "moyen",
+      "derniere_apparition": "2016",
+      "summaryPoints": [
+        "Choix du bon auxiliaire de modalité selon l'intention : obligation ('must'), conseil/recommandation ('should'), capacité/aptitude ('can'), permission/probabilité ('may')",
+        "Exclusion totale de la préposition 'to' et des terminaisons flexionnelles ('s', 'ed', 'ing') sur le verbe d'action qui succède"
+      ],
+      "conseil_solon": "Pou konsèy se **should**, pou obligasyon trè fò se **must**, pou kapasite se **can**, epi pou pèmisyon/pwobabilite se **may**. Yo tout pran Base Verbale sèlman dèyè yo, pa mete anyen lòt !",
+      "justification": "Les modaux apparaissent généralement fusionnés dans les exercices de pragmatique ou de réécriture libres.",
+      "sujets_passes": [
+        {
+          "annee": "2016",
+          "format": "Grammaire",
+          "enonce": "Utilisation of modals to establish capacity, permission, obligation and recommendation.",
+          "sous_themes": ["modals usage", "can/must/should"]
+        }
+      ]
+    }
+  ],
+  "archive_complete": [
+    {
+      "annee": "2024",
+      "sujets": [
+        { "theme_id": "ang-tense-past-perfect", "format": "Grammaire", "enonce": "She (study) since this morning, and they (play) tennis when it started to rain. Put the verbs in correct tenses." },
+        { "theme_id": "ang-purpose-conditionals", "format": "Sentence_transformation", "enonce": "Use 'so that' to express purpose and change with conditional clauses starting with 'If'." },
+        { "theme_id": "ang-problem-solving-future", "format": "Pragmatique", "enonce": "Jenna has received a prestigious scholarship to study for an MA program, but her parents want her to work in the family business. Write a paragraph advising her." },
+        { "theme_id": "ang-essay-environment", "format": "Rédaction", "enonce": "Write on the importance of protecting the environment with supporting details (approx 12 lines)." },
+        { "theme_id": "ang-essay-economy-pay", "format": "Rédaction", "enonce": "Write on the pros and cons of increasing workers' wages to raise motivation and consumption power." }
+      ]
+    },
+    {
+      "annee": "2016",
+      "sujets": [
+        { "theme_id": "ang-am-passive-voice", "format": "Réécriture", "enonce": "Transform sentences from Active voice into Passive voice utilizing the appropriate form of auxiliary BE." },
+        { "theme_id": "ang-am-modals", "format": "Grammaire", "enonce": "Identify modal verbs of ability, requirement and authorization (can, must, should, may) in custom contexts." },
+        { "theme_id": "ang-tense-past-perfect", "format": "Grammaire", "enonce": "Complete grammar fields using Present Perfect associated with time indicators 'since' or 'for'." },
+        { "theme_id": "ang-problem-solving-future", "format": "Lettre_amicale", "enonce": "A candidate must decide between follow passion (arts, music) or pragmatic study fields like medicine. Write an advice letter." }
+      ]
+    },
+    {
+      "annee": "2015",
+      "sujets": [
+        { "theme_id": "ang-tense-past-perfect", "format": "Conjugaison", "enonce": "Differentiate simple past vs past continuous and apply future simple references." },
+        { "theme_id": "ang-purpose-conditionals", "format": "Réécriture", "enonce": "Incorporate expressions of purpose (so that, in order to) and parse conditional sentences Type 1 & Type 2." },
+        { "theme_id": "ang-problem-solving-future", "format": "Pragmatique", "enonce": "Parents disagree on Jenna's academic scholarship. Create an advice response summarizing her situation." },
+        { "theme_id": "ang-essay-environment", "format": "Essay", "enonce": "Argue and explain why it is important to preserve our natural environment." },
+        { "theme_id": "ang-essay-economy-pay", "format": "Essay", "enonce": "Provide the advantages and disadvantages (pros and cons) of increasing salaries for employees motivation." }
+      ]
+    }
+  ]
+}

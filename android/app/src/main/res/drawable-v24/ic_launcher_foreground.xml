@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Ambient glow -->
+    <path android:pathData="M38,91 C16,78 14,56 28,41 C42,27 70,23 82,27"
+          android:strokeWidth="26" android:fillColor="#00000000"
+          android:strokeAlpha="0.12" android:strokeLineCap="round"
+          android:strokeColor="#F0B830"/>
+
+    <!-- Lower S barbs — left (dominant) -->
+    <path android:pathData="M25,75 L12,71" android:strokeColor="#B87818" android:strokeWidth="2.0" android:strokeLineCap="round" android:fillColor="#00000000" android:strokeAlpha="0.72"/>
+    <path android:pathData="M19,62 L9,60"  android:strokeColor="#B87818" android:strokeWidth="1.8" android:strokeLineCap="round" android:fillColor="#00000000" android:strokeAlpha="0.70"/>
+    <path android:pathData="M16,53 L8,52"  android:strokeColor="#A86E14" android:strokeWidth="1.6" android:strokeLineCap="round" android:fillColor="#00000000" android:strokeAlpha="0.68"/>
+    <path android:pathData="M19,44 L10,43" android:strokeColor="#A06412" android:strokeWidth="1.5" android:strokeLineCap="round" android:fillColor="#00000000" android:strokeAlpha="0.65"/>
+
+    <!-- Lower S barbs — right (inner) -->
+    <path android:pathData="M25,75 L35,77" android:strokeColor="#806010" android:strokeWidth="1.5" android:strokeLineCap="round" android:fillColor="#00000000" android:strokeAlpha="0.50"/>
+    <path android:pathData="M19,62 L27,63" android:strokeColor="#806010" android:strokeWidth="1.4" android:strokeLineCap="round" android:fillColor="#00000000" android:strokeAlpha="0.48"/>
+    <path android:pathData="M16,53 L23,54" android:strokeColor="#786010" android:strokeWidth="1.3" android:strokeLineCap="round" android:fillColor="#00000000" android:strokeAlpha="0.45"/>
+
+    <!-- Upper S barbs — right (dominant) -->
+    <path android:pathData="M44,34 L57,29" android:strokeColor="#C08820" android:strokeWidth="2.0" android:strokeLineCap="round" android:fillColor="#00000000" android:strokeAlpha="0.72"/>
+    <path android:pathData="M60,27 L73,21" android:strokeColor="#C89028" android:strokeWidth="2.0" android:strokeLineCap="round" android:fillColor="#00000000" android:strokeAlpha="0.72"/>
+    <path android:pathData="M71,24 L84,18" android:strokeColor="#C89028" android:strokeWidth="1.8" android:strokeLineCap="round" android:fillColor="#00000000" android:strokeAlpha="0.70"/>
+    <path android:pathData="M79,25 L91,21" android:strokeColor="#B88020" android:strokeWidth="1.6" android:strokeLineCap="round" android:fillColor="#00000000" android:strokeAlpha="0.68"/>
+
+    <!-- Upper S barbs — left (inner) -->
+    <path android:pathData="M44,34 L35,37" android:strokeColor="#806010" android:strokeWidth="1.5" android:strokeLineCap="round" android:fillColor="#00000000" android:strokeAlpha="0.50"/>
+    <path android:pathData="M60,27 L51,30" android:strokeColor="#786010" android:strokeWidth="1.4" android:strokeLineCap="round" android:fillColor="#00000000" android:strokeAlpha="0.48"/>
+    <path android:pathData="M71,24 L62,27" android:strokeColor="#706010" android:strokeWidth="1.3" android:strokeLineCap="round" android:fillColor="#00000000" android:strokeAlpha="0.45"/>
+
+    <!-- Main S-spine with gradient -->
+    <path android:pathData="M38,91 C16,78 14,56 28,41 C42,27 70,23 82,27"
+          android:strokeWidth="5.5" android:fillColor="#00000000"
+          android:strokeLineCap="round" android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="linear"
+                android:startX="38" android:startY="91"
+                android:endX="82"   android:endY="27">
+                <item android:color="#C4780A" android:offset="0.0"/>
+                <item android:color="#F0B830" android:offset="0.35"/>
+                <item android:color="#F8D050" android:offset="0.70"/>
+                <item android:color="#FFF0A8" android:offset="1.0"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Spine highlight -->
+    <path android:pathData="M38,91 C16,78 14,56 28,41 C42,27 70,23 82,27"
+          android:strokeColor="#FFFDE8" android:strokeWidth="1.8"
+          android:strokeAlpha="0.42" android:fillColor="#00000000"
+          android:strokeLineCap="round"/>
+
+    <!-- Nib tip -->
+    <path android:pathData="M38,91 L33,99 L40,94 Z" android:fillColor="#F0B830"/>
+    <path android:pathData="M38,91 L33,99 L40,94 Z" android:fillColor="#FFFDE0" android:fillAlpha="0.28"/>
+
+    <!-- Feather fork -->
+    <path android:pathData="M82,27 C79,22 75,20 73,23"
+          android:strokeColor="#F8D050" android:strokeWidth="3.2"
+          android:fillColor="#00000000" android:strokeLineCap="round"/>
+    <path android:pathData="M82,27 C85,22 88,21 87,25"
+          android:strokeColor="#F8D050" android:strokeWidth="3.2"
+          android:fillColor="#00000000" android:strokeLineCap="round"/>
+
+</vector>

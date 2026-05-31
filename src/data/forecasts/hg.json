@@ -1,0 +1,259 @@
+{
+  "matiere": "Histoire-Géographie",
+  "filiere": "SES/SVT/SMP/LLA",
+  "corpus": {
+    "annee_debut": 2015,
+    "annee_fin": 2022,
+    "nb_annees": 8
+  },
+  "themes": [
+    {
+      "id": "hg-occupation-americaine",
+      "nom": "L'Occupation Américaine d'Haïti (1915-1934) et ses suites",
+      "description": "Analyse de la résistance nationale (Cacos / Péralte), les aspects économiques de la convention de 1915, la désoccupation, et les causes de l'intervention américaine.",
+      "nb_apparitions": 4,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2016", "2021", "2022"],
+      "formats": ["Questions de cours", "Analyse de document", "Dissertation"],
+      "conseil_solon": "Pran tan w pou w byen konprann Kontra 1915 lan (Convention) kote Ameriken te pran kontwòl kès leta ak Ladwann nou. Sonje tou gwo rezistans Charlemagne Péralte ak Cacos yo te fè kont okipasyon an, ak wòl Sténio Vincent nan désoccupation an 1934!",
+      "summaryPoints": [
+        "L'Occupation Américaine (1915-1934) et la perte de la souveraineté douanière et financière par la Convention de 1915",
+        "La résistance nationaliste et armée des Cacos menée par Charlemagne Péralte face aux troupes d'occupation américaines",
+        "Le rôle répressif de la Gendarmerie d'Haïti initiée en 1916 pour mater l'insurrection populaire",
+        "Analyse de la crise politique d'instabilité extrême pré-1915 comme facteur déclencheur direct de l'intervention étrangère",
+        "La désoccupation du territoire national et les démarches menées sous le gouvernement de Sténio Vincent"
+      ],
+      "sujets_passes": [
+        { "annee": "2022", "format": "Dissertation", "enonce": "Bilan politique et économique de l'occupation américaine.", "sous_themes": ["bilan", "résistance"] },
+        { "annee": "2021", "format": "Questions", "enonce": "Analyse de la perte de la souveraineté douanière nationale au profit des USA.", "sous_themes": ["Convention de 1915", "douanes"] },
+        { "annee": "2016", "format": "Cours", "enonce": "La résistance armée des Cacos face aux troupes d'occupation américaines (1915-1918).", "sous_themes": ["Cacos", "nationalisme"] },
+        { "annee": "2015", "format": "Questions", "enonce": "Rôle de la Gendarmerie d'Haïti dans la répression du mouvement insurrectionnel des Cacos.", "sous_themes": ["Gendarmerie", "Cacos"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "La résistance des Cacos (Péralte)", "nb": 2 },
+        { "nom": "La Convention douanière de 1915", "nb": 2 }
+      ]
+    },
+    {
+      "id": "hg-seconde-guerre",
+      "nom": "La Seconde Guerre Mondiale (1939-1945) et l'Ordre Géopolitique",
+      "description": "Analyse des traumatismes, du bilan matériel, de la reconstruction européenne (Plan Marshall) et du passage géopolitique de la Guerre Froide à la multipolarité après 1991.",
+      "nb_apparitions": 4,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2016", "2021", "2022"],
+      "formats": ["Questions de cours", "Analyse de document", "Étude de cas"],
+      "conseil_solon": "Dezyèm Gè a make kòmansman Gè Fwad la ant de gwo blòk yo (USA ak URSS). Toujou konn wòl Plan Marshall lan pou reconstruction Ewòp la, ak kijan destriksyon WWI te diferan ak WWII (koze bra a, Shoah, zam nikleyè).",
+      "summaryPoints": [
+        "Traumatismes dévastateurs et conséquences démographiques, économiques, morales et matérielles de la guerre (dont la Shoah)",
+        "La reconstruction de l'Europe d'après-guerre et les objectifs stratégiques des USA à travers le Plan Marshall (1947)",
+        "L'instauration d'un monde bipolaire d'après-guerre (URSS vs États-Unis / Guerre Froide), la doctrine Truman de l'endiguement et la création de l'ONU",
+        "L'effondrement de l'URSS en 1991 et la transition du monde bipolaire vers l'affirmation temporaire américaine puis la multipolarité contemporaine (BRICS)"
+      ],
+      "sujets_passes": [
+         { "annee": "2022", "format": "Analyse", "enonce": "La chute de l'URSS (1991), fin du monde bipolaire, transition de l'hyperpuissance américaine vers un monde multipolaire.", "sous_themes": ["URSS", "multipolarité"] },
+         { "annee": "2021", "format": "Cours", "enonce": "La transition immédiate vers la Guerre Froide (Monde bipolaire, Plan Marshall, Rideau de fer).", "sous_themes": ["Guerre Froide", "Plan Marshall"] },
+         { "annee": "2016", "format": "Questions", "enonce": "En quoi la seconde guerre mondiale a-t-elle dépassé la première ? (horreurs, bilan social)", "sous_themes": ["WWII vs WWI"] },
+         { "annee": "2015", "format": "Analyse", "enonce": "Analyse du traumatisme de la guerre, de la reconstruction européenne et de l'émergence des deux blocs économiques et idéologiques.", "sous_themes": ["traumatismes", "deux blocs"] }
+      ],
+      "sous_themes_frequents": [
+         { "nom": "La Guerre Froide & le monde bipolaire", "nb": 2 },
+         { "nom": "Conséquences globales de WWII", "nb": 2 }
+      ]
+    },
+    {
+      "id": "hg-mondialisation",
+      "nom": "La Mondialisation : Flux, Réseaux et Inégalités de Développement",
+      "description": "Processus d'intégration mondiale, acteurs clés (FMN, Triade), division mondiale du travail, fracture Nord/Sud, et la montée en puissance de nouvelles économies comme la Chine.",
+      "nb_apparitions": 3,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2016", "2021"],
+      "formats": ["Analyse de document", "Calculs/Questions", "Dissertation"],
+      "conseil_solon": "Mondyalizasyon an se koneksyon mond lan ansanm, men li pa fèt menm jan pou tout moun. Toujou konn definisyon La Triade la (USA, Ewòp, Azi de Lès) kote prensipal sant desizyon yo ye, ak relasyon depandans peyi nan Sid yo vis-à-vis nasyon Rich yo!",
+      "summaryPoints": [
+        "Définition de la mondialisation comme accélération des flux mondiaux (matériels, financiers, humains) et des réseaux",
+        "Rôle crucial des Firmes Multinationales (FMN) et leur influence économique via les investissements directs",
+        "La Triade économique mondiale et ses trois centres d'impulsion stratégiques (Amérique du Nord, Europe occidentale, Asie orientale/Japon)",
+        "La fracture Nord/Sud, la délimitation théorique des inégalités de développement et l'émergence de la Chine comme 'usine du monde'",
+        "Le concept de 'village global' favorisé par la révolution technologique des télécommunications et d'Internet"
+      ],
+      "sujets_passes": [
+        { "annee": "2021", "format": "Cours", "enonce": "Définition du concept de 'village global' et rôle de la révolution numérique.", "sous_themes": ["village global", "technologies"] },
+        { "annee": "2016", "format": "Analyse", "enonce": "Le rôle grandissant de la Chine comme 'usine du monde' et son insertion fulgurante dans le commerce mondial.", "sous_themes": ["Chine", "commerce transnational"] },
+        { "annee": "2015", "format": "Analyse", "enonce": "Analyse de l'accélération des flux mondiaux, la montée des FMN et la dépendance des pays du Sud.", "sous_themes": ["flux", "FMN", "pays du Sud"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "FMN & Triade", "nb": 2 },
+        { "nom": "Village Global & Technologies", "nb": 2 }
+      ]
+    },
+    {
+      "id": "hg-crises-haiti-xx",
+      "nom": "Les Crises Politiques Haïtiennes du XXe siècle (1946 et 1957)",
+      "description": "Mouvements de contestation populaire contre Lescot, essor du noirisme, réalisations d'Estimé et émergence du duvaliérisme en 1957.",
+      "nb_apparitions": 2,
+      "frequence": "fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2021", "2022"],
+      "formats": ["QCM", "Analyse de document", "Dissertation"],
+      "conseil_solon": "Reyalizasyon Dumarsais Estimé yo trè enpòtan (Exposition de 1949, refòm sosyal yo, kès leta). Toujou analize kijan kriz 1946 la te rann posib monte mouvman 'noiriste' la pou batay kont oligachi mulâtre lan, jiskaske sa rive sou Duvalier an 1957 ak VSN (Tontons Macoutes).",
+      "summaryPoints": [
+        "La crise de 1946, la contestation des 'Cinq Glorieuses' et la chute du président Élie Lescot sous la pression populaire et militaire",
+        "L'essor doctrinal du mouvement noiriste et l'accession au pouvoir de Dumarsais Estimé (1946-1950)",
+        "Les réformes progressistes majeures d'Estimé : Exposition internationale de Port-au-Prince (1949), réformes sociales et budgétaires",
+        "L'avènement de François Duvalier en 1957 et l'établissement stratégique des Volontaires de la Sécurité Nationale (VSN / Tontons Macoutes)"
+      ],
+      "sujets_passes": [
+        { "annee": "2022", "format": "Cours", "enonce": "L'avènement au pouvoir de François Duvalier en 1957, le duvaliérisme et l'établissement des Volontaires de la Sécurité Nationale.", "sous_themes": ["Duvalier", "VSN"] },
+        { "annee": "2021", "format": "Analyse", "enonce": "La révolution de 1946, l'essor du mouvement noiriste et l'accession au pouvoir de Dumarsais Estimé (réformisme, Exposition).", "sous_themes": ["Estimé", "1946"] },
+        { "annee": "2015", "format": "QCM", "enonce": "Identification des événements de la crise de 1946 ayant entraîné la chute du président Élie Lescot.", "sous_themes": ["Lescot", "crise de 1946"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Le gouvernement de Dumarsais Estimé", "nb": 2 },
+        { "nom": "La chute d'Élie Lescot (1946)", "nb": 2 }
+      ]
+    },
+    {
+      "id": "hg-crises-revolutions-xix",
+      "nom": "Les Crises Révolutionnaires du XIXe Siècle en Haïti (1843, 1888)",
+      "description": "Contestations et causes de la chute de Jean-Pierre Boyer en 1843, crise constitutionnelle, rôle des doublures et la chute de Lysius Salomon en 1888.",
+      "nb_apparitions": 2,
+      "frequence": "fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2016", "2021"],
+      "formats": ["Questions de cours", "Analyse de document"],
+      "conseil_solon": "Gade byen kòz kriz 1843 la. Se apre Boyer choute kont mouvman Praslin an ke yo mete politik 'président doublure' la sou pye pou eseye gouvène san gwo fòs popilè. Konn sikatris istwa sa yo!",
+      "summaryPoints": [
+        "Les causes politiques de la chute de Jean-Pierre Boyer en 1843 initiée par le Manifeste et mouvement de Praslin",
+        "L'avènement néfastes de la politique constitutionnelle et institutionnelle des 'présidents doublures'",
+        "L'instabilité politique et financière récurrente ayant conduit à l'écroulement du pouvoir du président Lysius Salomon en 1888"
+      ],
+      "sujets_passes": [
+        { "annee": "2021", "format": "Cours", "enonce": "Les causes directes et structurelles de la chute du président Lysius Salomon en 1888.", "sous_themes": ["Salomon", "instabilité"] },
+        { "annee": "2016", "format": "Cours", "enonce": "Les causes politiques de la chute de Jean-Pierre Boyer en 1843 et l'avènement des présidents doublures.", "sous_themes": ["Boyer", "Praslin", "doublures"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "La Révolution de 1843 contre Boyer", "nb": 1 },
+        { "nom": "Chute de Salomon", "nb": 1 }
+      ]
+    }
+  ],
+  "angles_morts": [
+    {
+      "id": "hg-am-empire-ottoman",
+      "nom": "L'Empire Ottoman et le Moyen-Orient d'après-guerre",
+      "risque": "moyen",
+      "difficulty": "difficile",
+      "derniere_apparition": "2016",
+      "summaryPoints": [
+        "L'effondrement et le démantèlement géopolitique complet de l'Empire Ottoman à la suite de la Première Guerre Mondiale",
+        "Le redécoupage cartographique des territoires et les prémisses historiques des conflits moyen-orientaux contemporains"
+      ],
+      "conseil_solon": "Sijè sa a ra anpil, men li enteresan paske li montre orijin konfli jodi a nan Mwayen-Oryan depi apre premye gè mondyal la ak demanbreman anpi Ottoman an.",
+      "justification": "Sujet de géopolitique historique universelle spécifique, tombé uniquement sous forme d'étude documentaire de niveau difficile en 2016.",
+      "sujets_passes": [
+        { "annee": "2016", "format": "Dossier documentaire", "enonce": "L'effondrement de l'Empire Ottoman après la Première Guerre Mondiale et les prémisses des conflits géopolitiques contemporains au Moyen-Orient." }
+      ]
+    },
+    {
+      "id": "hg-am-decolonisation",
+      "nom": "La Décolonisation de l'Afrique noire d'après-guerre",
+      "risque": "moyen",
+      "difficulty": "moyen",
+      "derniere_apparition": "2021",
+      "summaryPoints": [
+        "Facteurs internes (émancipation des élites africaines, appauvrissement des structures métropolitaines, guerres nationalistes)",
+        "Facteurs externes (soutien des deux superpuissances anticolonialistes USA/URSS durant la Guerre Froide, rôle de l'ONU) ayant conduit à l'affranchissement après 1945"
+      ],
+      "conseil_solon": "Dekolonizasyon Afrik la se yon gwo virewon nan istwa a. Sonje ke degran pwisans yo (USA/URSS) ak ONU te kore dekolonizasyon sa pou yo te ka febli ansyen pwisans Ewopeyen yo tankou Lafrans ak Grann Bretay.",
+      "justification": "Thème d'histoire universelle récent, ciblé ponctuellement en mars 2021 pour évaluer la compréhension de l'émancipation post-WWII.",
+      "sujets_passes": [
+        { "annee": "2021", "format": "Cours", "enonce": "Les facteurs internes et externes ayant conduit à la décolonisation de l'Afrique noire après 1945." }
+      ]
+    },
+    {
+      "id": "hg-am-construction-europeenne",
+      "nom": "La Construction Européenne : Traités et Intégration",
+      "risque": "moyen",
+      "difficulty": "moyen",
+      "derniere_apparition": "2022",
+      "summaryPoints": [
+        "Les grandes étapes de l'Union Européenne du Traité de Rome (1957) créant la Communauté Économique Européenne",
+        "L'évolution majeure actée par le Traité de Maastricht (1992) instituant l'Union politique et le projet de monnaie unique (Euro)"
+      ],
+      "conseil_solon": "Ewòp konstwi tèt li pa etab. Konnen dat kle yo tankou Traité de Rome (1957) ak Traité de Maastricht (1992) ki kreye pyès Lajan inik la (Euro).",
+      "justification": "Notion de géopolitique économique institutionnelle, testée sous forme de question courte en 2022.",
+      "sujets_passes": [
+        { "annee": "2022", "format": "Cours", "enonce": "Les étapes majeures de l'Union Européenne, du traité de Rome (1957) au traité de Maastricht (1992)." }
+      ]
+    },
+    {
+      "id": "hg-am-changement-climatique",
+      "nom": "Le Changement Climatique et les Pays Vulnérables",
+      "risque": "moyen",
+      "difficulty": "moyen",
+      "derniere_apparition": "2022",
+      "summaryPoints": [
+        "La vulnérabilité accrue des écosystèmes et des économies fragiles insulaires en développement face au dérèglement climatique",
+        "Le cas d'étude national d'Haïti confronté aux dégradations forestières, aux risques d'érosion et aux aléas hydrométéorologiques récurrents"
+      ],
+      "conseil_solon": "Kòm nasyon ki gen ti mwayen, chanjman klimatik la frape nou pi rèd nan Karayib la (espesyalman Ayiti ak pwoblèm ewozyon, siklòn, eksetera). Konn fason sa afekte devlopman ak agrikilti nou.",
+      "justification": "Question contemporaine de géographie environnementale transversale, parue au bac en 2012 / 2022.",
+      "sujets_passes": [
+        { "annee": "2022", "format": "Cours", "enonce": "L'impact du changement climatique sur les pays insulaires en développement (cas d'Haïti)." }
+      ]
+    }
+  ],
+  "archive_complete": [
+    {
+      "annee": "2022",
+      "sujets": [
+        { "theme_id": "hg-crises-haiti-xx", "format": "Cours", "enonce": "L'avènement au pouvoir de François Duvalier en 1957 et l'établissement des Volontaires de la Sécurité Nationale (VSN)." },
+        { "theme_id": "hg-occupation-americaine", "format": "Cours", "enonce": "Analyse comparative des crises politiques haïtiennes du XXe siècle de 1915 et de 1986." },
+        { "theme_id": "hg-am-construction-europeenne", "format": "Cours", "enonce": "Les grandes étapes de l'Union Européenne, du traité de Rome (1957) au traité de Maastricht (1992)." },
+        { "theme_id": "hg-am-changement-climatique", "format": "Cours", "enonce": "L'impact du changement climatique sur les pays insulaires en développement (cas d'Haïti)." },
+        { "theme_id": "hg-seconde-guerre", "format": "Analyse", "enonce": "La chute de l'URSS (1991), fin du monde bipolaire, de l'hyperpuissance américaine vers la multipolarité (BRICS)." }
+      ]
+    },
+    {
+      "annee": "2021",
+      "sujets": [
+        { "theme_id": "hg-crises-revolutions-xix", "format": "Cours", "enonce": "Les causes politiques et structurelles de la chute du président Lysius Salomon en 1888." },
+        { "theme_id": "hg-occupation-americaine", "format": "Cours", "enonce": "Analyse de l'occupation d'Haïti et le contrôle des douanes par la Convention signée en 1915 avec les États-Unis." },
+        { "theme_id": "hg-am-decolonisation", "format": "Cours", "enonce": "Les facteurs internes et externes ayant conduit à la décolonisation de l'Afrique noire après 1945." },
+        { "theme_id": "hg-mondialisation", "format": "Cours", "enonce": "Définition du concept de 'village global' et le rôle de la révolution des transports et du numérique." },
+        { "theme_id": "hg-crises-haiti-xx", "format": "Analyse", "enonce": "Étude de la révolution de 1946, essor du mouvement noirisme et accession de Dumarsais Estimé avec bilan de ses réalisations." }
+      ]
+    },
+    {
+      "annee": "2016",
+      "sujets": [
+        { "theme_id": "hg-crises-revolutions-xix", "format": "Cours", "enonce": "Les causes politiques de la chute de Jean-Pierre Boyer en 1843 (Praslin) et l'avènement constitutionnel des doublures." },
+        { "theme_id": "hg-occupation-americaine", "format": "Cours", "enonce": "La résistance armée et nationaliste des Cacos face aux troupes d'occupation américaines entre 1915 et 1918." },
+        { "theme_id": "hg-seconde-guerre", "format": "Cours", "enonce": "Guerre Froide, définition du monde bipolaire, doctrine Truman de l'endiguement et construction du plan Marshall." },
+        { "theme_id": "hg-mondialisation", "format": "Cours", "enonce": "Géographie des inégalités : délimitation conceptuelle entre Pays du Nord (développés) et Pays du Sud (en développement)." },
+        { "theme_id": "hg-am-empire-ottoman", "format": "Analyse", "enonce": "L'effondrement géopolitique de l'Empire Ottoman après 1918 et prémisses des conflits nationaux au Moyen-Orient." },
+        { "theme_id": "hg-mondialisation", "format": "Analyse", "enonce": "Analyse de la puissance chinoise comme nouvelle usine du monde et son rôle commercial transnational." }
+      ]
+    },
+    {
+      "annee": "2015",
+      "sujets": [
+        { "theme_id": "hg-crises-haiti-xx", "format": "Cours/QCM", "enonce": "Identification des événements de la crise de 1946 ayant entraîné la chute du président haïtien Élie Lescot." },
+        { "theme_id": "hg-occupation-americaine", "format": "Cours", "enonce": "Rôle de la Gendarmerie d'Haïti de 1916 réprimant le mouvement insurrectionnel populaire de Charlemagne Péralte." },
+        { "theme_id": "hg-crises-revolutions-xix", "format": "Cours", "enonce": "Identification et contextualisation des mesures économiques sous le gouvernement présidentiel de Fabre Geffrard." },
+        { "theme_id": "hg-seconde-guerre", "format": "Cours", "enonce": "Définition de l'ONU et contexte diplomatique global de la création de la Société des Nations (SDN) en 1919." },
+        { "theme_id": "hg-mondialisation", "format": "Cours", "enonce": "Définition de la Triade économique et identification des trois grandes puissances décisionnelles mondiales." },
+        { "theme_id": "hg-seconde-guerre", "format": "Analyse", "enonce": "Traumatismes du conflit mondial de 1939-1945, émergence des deux blocs d'influence idéologique et reconstruction." },
+        { "theme_id": "hg-mondialisation", "format": "Analyse", "enonce": "L'accélération des flux de la mondialisation économique, rôle des firmes multinationales (FMN) et dépendances." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "svt-1",
+    "title": "La Photosynthèse",
+    "matiere": "Biologie",
+    "duree": "15 min",
+    "statut": "aider",
+    "description": "Étude détaillée du mécanisme de la photosynthèse, phase claire et phase sombre."
+  },
+  {
+    "id": "svt-2",
+    "title": "Génétique Mendélienne",
+    "matiere": "Biologie",
+    "duree": "20 min",
+    "statut": "en-cours",
+    "description": "Lois de Mendel, monohybridisme et dihybridisme."
+  },
+  {
+    "id": "svt-3",
+    "title": "Tectonique des Plaques",
+    "matiere": "Géologie",
+    "duree": "12 min",
+    "statut": "valide",
+    "description": "Dérive des continents et dynamique interne de la Terre."
+  }
+]

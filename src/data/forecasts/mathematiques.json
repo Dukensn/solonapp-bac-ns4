@@ -1,0 +1,237 @@
+{
+  "matiere": "Mathématiques",
+  "filiere": "SVT/SMP/SES",
+  "corpus": {
+    "annee_debut": 2015,
+    "annee_fin": 2025,
+    "nb_annees": 11
+  },
+  "themes": [
+    {
+      "id": "math-analyse-fonctions",
+      "nom": "Analyse de Fonctions (Logarithmes, Exponentielles)",
+      "description": "Calculs de limites complexes, formes indéterminées avec $\\ln(x)$ et $e^x$, recherche de domaines de définition, étude des dérivées et des asymptotes.",
+      "nb_apparitions": 4,
+      "frequence": "très fréquent",
+      "tendance": "en_hausse",
+      "difficulty": "difficile",
+      "annees": ["2015", "2016", "2021", "2025"],
+      "formats": ["Problème complet", "Étude de fonction", "Calcul de limites", "Asymptotes"],
+      "conseil_solon": "Révise absolument les limites de référence à l'infini (ex: $\\lim_{x \\to +\\infty} \\frac{\\ln(x)}{x} = 0$) et en $0^+$ (ex: $\\lim_{x \\to 0^+} x \\ln(x) = 0$). Pour le tableau de variations, dérive proprement $f(x)$ et dresse le tableau sans sauter d'étapes, c'est ce qui rapporte le plus de points !",
+      "summaryPoints": [
+        "Résolution rapide des limites fondamentales avec $\\ln(x)$ et $e^x$ pour éviter les formes indéterminées",
+        "Modélisation et détermination méticuleuse des domaines de définition avec conditions restrictives",
+        "Régularité de calcul de la dérivée $f'(x)$, recherche de son signe, et construction du tableau de variations",
+        "Équation de tangente : $y = f'(x_0)(x - x_0) + f(x_0)$ et asymptotes horizontales et verticales"
+      ],
+      "sujets_passes": [
+        { "annee": "2025", "format": "Questions", "enonce": "Trouver le domaine de définition de $f(x) = \\frac{x+3}{1-\\ln(x)}$ et calculer la limite en $+\\infty$ de $f(x) = \\frac{\\ln(x) - 2}{2\\ln(x) + 1}$.", "sous_themes": ["limite", "domaine de définition"] },
+        { "annee": "2021", "format": "Questions", "enonce": "Calculer la dérivée $f'(x)$ d'une fonction exponentielle composée et énoncer la condition de continuité en un point $x_0$.", "sous_themes": ["dérivée", "continuité"] },
+        { "annee": "2016", "format": "Exercice", "enonce": "Étudier $f(x) = (ax+b)e^{-x}$ à partir de conditions initiales de points de passage et de tangente.", "sous_themes": ["exponentielle", "paramètres"] },
+        { "annee": "2015", "format": "Exercice", "enonce": "Étude complète d'une fonction $f(x) = x^2 - 2x + \\ln(x)$. Limites en $0^+$ et $+\\infty$, dérivée, tableau de variations et tangente en $x=1$.", "sous_themes": ["logarithme", "tangente", "variations"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Limites de référence & Composées", "nb": 3 },
+        { "nom": "Calcul de Dérivée & Signe", "nb": 2 },
+        { "nom": "Logarithme vs Exponentielle", "nb": 2 }
+      ]
+    },
+    {
+      "id": "math-probabilites-variables",
+      "nom": "Probabilités et Variables Aléatoires Discrètes",
+      "description": "Calculs de probabilités par combinaison ou lancers, lois de probabilité, espérance et variance, et fonction de répartition.",
+      "nb_apparitions": 4,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2016", "2021", "2025"],
+      "formats": ["Problème d'urne", "Lancers de dés", "Loi de probabilité"],
+      "conseil_solon": "Sonje byen: pou de dés, ou ka fè yon tablo de double entrée pou w pa bliye okenn possibilité. Rédige proprement, pose fòmil Combinatoire yo $C_n^p = \\binom{n}{p} = \\frac{n!}{p!(n-p)!}$ anvan ou bay fraksyon yo, correcteurs yo renmen sa anpil !",
+      "summaryPoints": [
+        "Calcul du cardinal de l'univers $\\Omega$ à l'aide de combinaisons $C_n^p$ (simultanées) ou arrangements $A_n^p$ (successifs)",
+        "Construction exacte de la loi de probabilité de $X$ sous-forme de tableau de valeurs",
+        "Formules de l'Espérance $E(X) = \\sum x_i p_i$ et de la Variance $V(X) = \\sum x_i^2 p_i - [E(X)]^2$",
+        "Détermination rigoureuse et dessin par paliers de la fonction de répartition $F(x) = P(X \\leq x)$"
+      ],
+      "sujets_passes": [
+        { "annee": "2025", "format": "Lancers", "enonce": "Lancer de deux dés $D_1$ et $D_2$ truqués ou équilibrés, variable $X$ somme des faces. Loi de probabilité, variance et fonction de répartition $F(x)$.", "sous_themes": ["dés", "loi de probabilité", "fonction de répartition"] },
+        { "annee": "2021", "format": "Calcul", "enonce": "Calculer l'espérance $E(X)$ et la variance $V(X)$ d'une variable aléatoire sur un gain de dés et tracer sa fonction en escalier $F(x)$.", "sous_themes": ["espérance", "variance", "fonction en escalier"] },
+        { "annee": "2015", "format": "Urne", "enonce": "Urne contenant des boules de couleurs et numéros différents. Tirage simultané, loi de probabilité de $X$, espérance et variance.", "sous_themes": ["urne", "combinaisons", "variable discrète"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Loi de probabilité d'une variable X", "nb": 3 },
+        { "nom": "Espérance, Variance, Écart-type", "nb": 3 },
+        { "nom": "Fonction de répartition", "nb": 2 }
+      ]
+    },
+    {
+      "id": "math-nombres-complexes",
+      "nom": "Les Nombres Complexes",
+      "description": "Formes algébrique, trigonométrique et exponentielle, résolution d'équations quadratiques dans $\\mathbb{C}$, calcul de modules et d'arguments.",
+      "nb_apparitions": 4,
+      "frequence": "très fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2016", "2021", "2025"],
+      "formats": ["Questions de cours", "Résolution d'équation", "Calcul de rapport"],
+      "conseil_solon": "Atansyon ak angle $\\theta$! Toujou verifye siy pati réelle ($a$) ak pati imaginaire ($b$) pou w konnen nan ki quadrant complexes la ye (si $a < 0$, aprann ajoute $\\pi$ nan $\\arctan(b/a)$). Fòm exponentielle la $r e^{i \\theta}$ trè pratik pou kalkile division $z_1 / z_2$ !",
+      "summaryPoints": [
+        "Maîtrise absolue du passage entre $z = a + ib$, $z = r(\\cos \\theta + i \\sin \\theta)$ et $z = r e^{i \\theta}$",
+        "Méthode rigoureuse de résolution d'équations du second degré $az^2 + bz + c = 0$ à coefficients réels",
+        "Calculs de rapports divisionnaires : calcul du module $\\left|\\frac{z_1}{z_2}\\right| = \\frac{|z_1|}{|z_2|}$ et de l'argument $\\arg\\left(\\frac{z_1}{z_2}\\right) = \\arg(z_1) - \\arg(z_2) ~ [2\\pi]$",
+        "Interprétation géométrique dans le plan complexe (distance, colinéarité, vecteurs)"
+      ],
+      "sujets_passes": [
+        { "annee": "2025", "format": "Rapport", "enonce": "Soient $z_1$ et $z_2$. Calculer $z = \\frac{z_1}{z_2}$, donner la forme exponentielle ou trigonométrique de $z_1$, $z_2$ puis en déduire celle de $z$.", "sous_themes": ["division", "forme exponentielle"] },
+        { "annee": "2015", "format": "Équation", "enonce": "Résoudre dans $\\mathbb{C}$ l'équation $z^2 - 4z + 8 = 0$. Exprimer les solutions sous forme algébrique et exponentielle.", "sous_themes": ["second degré", "solutions complexes"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Conversion de formes (algébrique, trigo, exp)", "nb": 3 },
+        { "nom": "Résolution d'équations quadratiques", "nb": 2 }
+      ]
+    },
+    {
+      "id": "math-statistique-double",
+      "nom": "Statistique à deux variables (Ajustement Linéaire)",
+      "description": "Ajustement linéaire par les moindres carrés, point moyen $G$, variance, covariance et coefficient de corrélation.",
+      "nb_apparitions": 2,
+      "frequence": "fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2016", "2025"],
+      "formats": ["Calculs complets", "Tableau double"],
+      "conseil_solon": "Pou fòmil covariance la, pran tan w pou w kalkile $x_i y_i$ ak mwayen yo san fè erè. Si coefficient de corrélation $r$ la trè pròch $1$ oswa $-1$, sa vle di ajustement linéaire lan gen sans anpil !",
+      "summaryPoints": [
+        "Calcul exact des coordonnées du point moyen $G(\\bar{x}; \\bar{y})$ du nuage",
+        "Utilisation de la formule de covariance : $\\text{Cov}(x,y) = \\frac{1}{N} \\sum_{i=1}^{N} (x_i - \\bar{x})(y_i - \\bar{y}) = \\left(\\frac{1}{N} \\sum_{i=1}^{N} x_i y_i\\right) - \\bar{x} \\bar{y}$",
+        "Méthode des moindres carrés pour obtenir la droite de régression $y = ax + b$ avec $a = \\frac{\\text{Cov}(x,y)}{V(x)}$ et $b = \\bar{y} - a \\bar{x}$",
+        "Élection du coefficient de corrélation linéaire $r = \\frac{\\text{Cov}(x,y)}{\\sigma_x \\sigma_y}$ pour justifier de l'ajustement"
+      ],
+      "sujets_passes": [
+        { "annee": "2025", "format": "Exercice", "enonce": "Série statistique de 5 fossiles (longueur d'humérus $x$, fémur $y$). Calculer les moyennes, la variance $V(x)$, la covariance $\\text{Cov}(x,y)$.", "sous_themes": ["point moyen", "covariance", "variance"] },
+        { "annee": "2016", "format": "Exercice", "enonce": "Trouver la droite de régression par les moindres carrés $y = ax + b$, calculer la covariance et le coefficient de corrélation $r$.", "sous_themes": ["moindres carrés", "corrélation"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Moindres carrés & Droite y = ax + b", "nb": 2 },
+        { "nom": "Covariance & Point G", "nb": 2 }
+      ]
+    },
+    {
+      "id": "math-suites-numeriques",
+      "nom": "Les Suites Numériques",
+      "description": "Suites arithmétiques et géométriques, formules de sommes, raison, expression du terme général et récurrence.",
+      "nb_apparitions": 3,
+      "frequence": "fréquent",
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "annees": ["2015", "2021", "2025"],
+      "formats": ["Suite récurrente", "Questions de cours"],
+      "conseil_solon": "Sonje fòmil somme yo! Pou suite arithmétique: $S_n = N \\times \\frac{\\text{premier terme} + \\text{dernier terme}}{2}$. Pou géométrique: $S_n = \\text{premier terme} \\times \\frac{1 - q^N}{1 - q}$. Sa toujou tonbe nan premye pati éprèv la !",
+      "summaryPoints": [
+        "Calcul rapide de la raison et du premier terme pour l'expression générale d'une suite (ex: $U_n = U_0 + n \\times r$)",
+        "Démonstration par récurrence (initialisation, hérédité, conclusion) pour valider une majoration",
+        "Analyse de suites géométriques associées pour déceler la convergence d'une suite récurrente"
+      ],
+      "sujets_passes": [
+        { "annee": "2025", "format": "Questions", "enonce": "Déterminer la raison de la suite arithmétique $U_n = 2n + 5$.", "sous_themes": ["suite arithmétique", "raison"] },
+        { "annee": "2021", "format": "Exercice", "enonce": "Étude d'une suite définie par récurrence $U_{n+1} = aU_n + b$. Démonstration par récurrence, suite auxiliaire géométrique $V_n$ et limites.", "sous_themes": ["récurrence", "suite auxiliaire", "limites"] },
+        { "annee": "2015", "format": "Questions", "enonce": "Calculer la somme de $n$ termes d'une suite géométrique.", "sous_themes": ["somme", "suite géométrique"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Terme général & raison", "nb": 2 },
+        { "nom": "Démonstration par récurrence", "nb": 1 }
+      ]
+    }
+  ],
+  "angles_morts": [
+    {
+      "id": "math-am-calcul-integral",
+      "nom": "Calcul Intégral et Intégration par parties",
+      "risque": "moyen",
+      "difficulty": "difficile",
+      "derniere_apparition": "2016",
+      "summaryPoints": [
+        "Technique incontournable d'intégration par parties : $\\int_{a}^{b} u(x)v'(x) \\, dx = [u(x)v(x)]_{a}^{b} - \\int_{a}^{b} u'(x)v(x) \\, dx$",
+        "Modélisation et recherche de primitives sous formes polynomiales-exponentielles complexes"
+      ],
+      "conseil_solon": "Pou choisit $u$ ak $v'$, sonje règle ALPES (Arctan, Logarithme, Polynôme, Exponentielle, Sin/Cos). Polynôme toujou gen priorité pou vin $u$ devan Exponentielle !",
+      "justification": "Thématique d'analyse avancée qui n'est pas réapparue récemment dans la série générale mais constitue un classique d'évaluation rigoureuse.",
+      "sujets_passes": [
+        { "annee": "2016", "format": "Calcul", "enonce": "Rechercher une primitive complexe à l'aide d'une intégration par parties (IPP) sur la fonction $f(x) = (ax+b)e^{-x}$.", "sous_themes": ["intégration par parties", "primitive"] }
+      ]
+    },
+    {
+      "id": "math-am-systemes-lineaires",
+      "nom": "Systèmes Linéaires de 3 équations",
+      "risk": "moyen",
+      "difficulty": "difficile",
+      "derniere_apparition": "2016",
+      "summaryPoints": [
+        "Résolution d'un système à 3 inconnues $x$, $y$, $z$ par méthode du pivot de Gauss",
+        "Application des formules de Cramer par calcul des déterminants de matrices ($D, D_x, D_y, D_z$)"
+      ],
+      "conseil_solon": "Pa prese nan ligne pivot yo, yon ti erè calcul ka gate tout rès solisyon yo. Verifye toujou valè yo nan twa équations originelles yo nan fen calcul w !",
+      "justification": "L'algèbre linéaire élémentaire et résolution matricielle, apparu uniquement en 2016.",
+      "sujets_passes": [
+         { "annee": "2016", "format": "Résolution", "enonce": "Résoudre un système linéaire de trois équations à trois inconnues à l'aide de Cramer ou de Gauss.", "sous_themes": ["systèmes", "Cramer", "Gauss"] }
+      ]
+    },
+    {
+      "id": "math-am-denombrement",
+      "nom": "Dénombrement pur (Arrangements/Combinaisons)",
+      "risk": "faible",
+      "difficulty": "facile",
+      "derniere_apparition": "2021",
+      "summaryPoints": [
+        "Différence sémantique entre arrangement $A_n^p = \\frac{n!}{(n-p)!}$ (ordre important) et combinaisons $C_n^p = \\frac{n!}{p!(n-p)!}$ (groupe sans ordre)",
+        "Calculs exacts des arrangements factoriels et application de cardinalité"
+      ],
+      "conseil_solon": "Sonje ke si lòd la enpòtan (tankou fòme yon kòd osway yon biwo), se arrangement $A_n^p$. Si lòd la pa enpòtan (tankou tiraj boul an menm tan), se combinaisons $C_n^p$ !",
+      "justification": "Dénombrement pur souvent fusionné dans l'exercice de probabilités classiques.",
+      "sujets_passes": [
+         { "annee": "2021", "format": "Calcul", "enonce": "Calcul de la valeur exacte de $A_n^p$ ou $C_n^p$ pour des valeurs numériques ou combinatoire pure.", "sous_themes": ["dénombrement", "combinaisons", "arrangements"] }
+      ]
+    }
+  ],
+  "archive_complete": [
+    {
+      "annee": "2025",
+      "sujets": [
+        { "theme_id": "math-analyse-fonctions", "format": "Questions", "enonce": "Trouver le domaine de définition de $f(x) = \\frac{x+3}{1-\\ln(x)}$ et calculer la limite en $+\\infty$ de $f(x) = \\frac{\\ln(x) - 2}{2\\ln(x) + 1}$." },
+        { "theme_id": "math-suites-numeriques", "format": "Questions", "enonce": "Déterminer la raison de la suite arithmétique $U_n = 2n + 5$." },
+        { "theme_id": "math-nombres-complexes", "format": "Rapport", "enonce": "Soient $z_1$ et $z_2$ deux nombres complexes. Calculer le rapport $z = \\frac{z_1}{z_2}$, la forme exponentielle de $z_1$, trigonométrique de $z_2$, et exponentielle de $z$." },
+        { "theme_id": "math-probabilites-variables", "format": "Lancers", "enonce": "Dés $D_1$ et $D_2$, somme des faces supérieure égale à $X$. Loi de probabilité, variance et fonction de répartition $F(x)$." },
+        { "theme_id": "math-statistique-double", "format": "Exercice", "enonce": "Série statistique de 5 fossiles (longueur humérus $x$ et fémur $y$). Point moyen $G(\\bar{x}, \\bar{y})$, variance $V(x)$ et covariance $\\text{Cov}(x,y)$." }
+      ]
+    },
+    {
+      "annee": "2021",
+      "sujets": [
+        { "theme_id": "math-analyse-fonctions", "format": "Questions", "enonce": "Continuité en un point $x_0$, et calculs de dérivées d'exponentielles composées." },
+        { "theme_id": "math-am-denombrement", "format": "Calcul", "enonce": "Calculer la valeur exacte de formules combinatoires ou arrangements $A_n^p$ / $C_n^p$." },
+        { "theme_id": "math-suites-numeriques", "format": "Exercice", "enonce": "Suite $U_{n+1} = aU_n+b$, démonstration par récurrence, suite auxiliaire géométrique $V_n$ et limite générale de $U_n$." },
+        { "theme_id": "math-probabilites-variables", "format": "Loi", "enonce": "Gain de dés jetés. Loi de probabilité, formule d'espérance, de variance et fonction de répartition $F(x)$ sous forme d'escalier." }
+      ]
+    },
+    {
+      "annee": "2016",
+      "sujets": [
+        { "theme_id": "math-analyse-fonctions", "format": "Exercice", "enonce": "Recherche d'asymptotes d'une fonction rationnelle complexe et formule générale de limites." },
+        { "theme_id": "math-analyse-fonctions", "format": "Exercice", "enonce": "Étude $f(x) = (ax+b)e^{-x}$ avec conditions initiales, dérivées et primitive par IPP." },
+        { "theme_id": "math-statistique-double", "format": "Exercice", "enonce": "Tableau statistique de corrélation, moyenne, covariance, calcul de droite par moindres carrés et corrélation linéaire $r$." },
+        { "theme_id": "math-am-systemes-lineaires", "format": "Résolution", "enonce": "Résoudre un système linéaire de trois équations à trois inconnues à l'aide du pivot de Gauss ou de Cramer." }
+      ]
+    },
+    {
+      "annee": "2015",
+      "sujets": [
+        { "theme_id": "math-analyse-fonctions", "format": "Questions", "enonce": "Calcul de limite en $+\\infty$ de $\\frac{\\ln(x) - 2}{2\\ln(x) + 1}$, domaine de définition et dérivée d'exponentielle composée." },
+        { "theme_id": "math-suites-numeriques", "format": "Questions", "enonce": "Déterminer la raison arithmétique de la suite $U_n = 2n + 5$." },
+        { "theme_id": "math-nombres-complexes", "format": "Complexes", "enonce": "Calcul du module et de l'argument principal d'un nombre complexe $z$." },
+        { "theme_id": "math-analyse-fonctions", "format": "Exercice", "enonce": "Étude complète de $f(x) = x^2 - 2x + \\ln(x)$. Limites, dérivée, variations, tangente en $x=1$ et courbe." },
+        { "theme_id": "math-nombres-complexes", "format": "Équations", "enonce": "Résolution de $z^2 - 4z + 8 = 0$. Formes algébrique, trigonométrique et exponentielle." },
+        { "theme_id": "math-probabilites-variables", "format": "Espérance", "enonce": "Tirages simultanés de boules de couleurs. Loi de probabilité de gains, espérance $E(X)$ et variance $V(X)$." }
+      ]
+    }
+  ]
+}

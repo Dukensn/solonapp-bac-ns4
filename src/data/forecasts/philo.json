@@ -1,0 +1,332 @@
+{
+  "matiere": "Philosophie",
+  "filiere": "SMP/SVT/SES/LLA",
+  "corpus": {
+    "annee_debut": 2015,
+    "annee_fin": 2022,
+    "nb_annees": 8
+  },
+  "themes": [
+    {
+      "id": "epistemologie",
+      "nom": "L'Épistémologie (Science, Vérité, Expérience et Doute)",
+      "description": "L'expérience commune face à la rigueur de la méthode scientifique, le doute et la vérité.",
+      "nb_apparitions": 7,
+      "frequence": "très fréquent",
+      "annees": [2015, 2016, 2022],
+      "tendance": "en_hausse",
+      "difficulty": "difficile",
+      "summaryPoints": [
+        "Obstacle épistémologique et rupture (Gaston Bachelard : l'opinion a toujours tort)",
+        "Expérience immédiate vs Expérimentation scientifique (la science se construit contre le bon sens)",
+        "Rôle du doute méthodique et de la recherche de certitude absolue (Descartes, Popper)",
+        "La pureté désintéressée de la science moderne face aux impératifs utilitaires"
+      ],
+      "conseil_solon": "Sijè sa a se yon gwo klasik nan BACC! Toujou montre kijan konesans syantifik la fèt gras ak yon 'rupture' (kraze brize) ak sa nou wè ak je nou toulejou. Bachelard ak Descartes se de otè kle pou sipòte agiman w yo.",
+      "sujets_passes": [
+        { "annee": 2015, "format": "dissertation", "enonce": "L'expérience courante nous met-elle sur le chemin de la science ?", "sous_themes": ["expérience", "science"] },
+        { "annee": 2016, "format": "dissertation", "enonce": "L'expérience immédiate peut-elle être à l'origine de la science ?", "sous_themes": ["expérience", "origine"] },
+        { "annee": 2016, "format": "dissertation", "enonce": "Les sciences de l'homme doivent-elles s'inspirer des méthodes utilisées dans les sciences de la nature ?", "sous_themes": ["sciences humaines", "méthode"] },
+        { "annee": 2022, "format": "dissertation", "enonce": "La connaissance commune est-elle un point d'appui pour la connaissance scientifique ?", "sous_themes": ["connaissance commune", "science"] },
+        { "annee": 2022, "format": "dissertation", "enonce": "Le doute est-il un obstacle à la recherche de la vérité ?", "sous_themes": ["doute", "vérité"] },
+        { "annee": 2022, "format": "dissertation", "enonce": "Peut-on envisager une science contemporaine totalement désintéressée ?", "sous_themes": ["science", "intérêt"] },
+        { "annee": 2022, "format": "dissertation", "enonce": "Suffit-il de voir pour savoir ?", "sous_themes": ["voir", "savoir"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Rupture épistémologique", "nb": 4 },
+        { "nom": "Expérience commune vs Vérité syantifik", "nb": 3 }
+      ]
+    },
+    {
+      "id": "philosophie_condition",
+      "nom": "La Philosophie (Rôle, utilité, statut, art de vivre)",
+      "description": "La réflexion philosophique comme exigence de liberté, questionnement existentiel ou art de vivre.",
+      "nb_apparitions": 6,
+      "frequence": "très fréquent",
+      "annees": [2016, 2021, 2022],
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "summaryPoints": [
+        "La philosophie comme théorie critique vs Pratique d'existence (Socrate, Hadot)",
+        "Le statut de la philosophie dans le monde technique contemporain (activité secondaire ou essentielle ?)",
+        "La libération des préjugés et l'ouverture d'esprit (allégorie de la caverne de Platon)",
+        "La possibilité ou non de mener une existence pleinement humaine sans le philosopher"
+      ],
+      "conseil_solon": "Pa janm defini Filozofi kòm yon senp matyè lekòl. Montre li kòm yon chwa lavi, yon fason pou moun viv pi byen epi panse pa yo menm. Sèvi ak egzanp Socrate ki te mouri pou lide l.",
+      "sujets_passes": [
+        { "annee": 2016, "format": "dissertation", "enonce": "Faut-il considérer la philosophie comme une activité secondaire ?", "sous_themes": ["utilité", "philosophie"] },
+        { "annee": 2016, "format": "dissertation", "enonce": "La philosophie nous détache-t-elle du monde ?", "sous_themes": ["monde", "philosophie"] },
+        { "annee": 2021, "format": "dissertation", "enonce": "La philosophie se réduit-elle à une réflexion sur l'homme ?", "sous_themes": ["homme", "réflexion"] },
+        { "annee": 2022, "format": "dissertation", "enonce": "Expliquez : « La philosophie n'est pas seulement une théorie, mais aussi un mode de vie, un art de vivre ».", "sous_themes": ["art de vivre", "pratique"] },
+        { "annee": 2022, "format": "dissertation", "enonce": "Est-il possible pour l'homme de vivre sans jamais philosopher ?", "sous_themes": ["vie", "philosophie"] },
+        { "annee": 2022, "format": "dissertation", "enonce": "Doit-on, aujourd'hui, considérer la philosophie comme une activité secondaire ?", "sous_themes": ["philosophie", "modernité"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Art de vivre & Sagesse", "nb": 3 },
+        { "nom": "Utilité sociale et existentielle", "nb": 3 }
+      ]
+    },
+    {
+      "id": "technique_bonheur",
+      "nom": "La Technique, le Progrès et le Bonheur",
+      "description": "Le développement technologique, l'émancipation par les machines et la quête du bonheur ou de l'aliénation.",
+      "nb_apparitions": 4,
+      "frequence": "très fréquent",
+      "annees": [2016, 2021, 2022],
+      "tendance": "en_hausse",
+      "difficulty": "moyen",
+      "summaryPoints": [
+        "La technique comme maîtrise et possession de la nature (Descartes)",
+        "La promesse de libération de la fatigue humaine par les machines",
+        "L'illusion du bonheur technologique et l'aliénation contemporaine (progrès matériel vs progrès moral)",
+        "La course effrénée au développement et les crises éthiques associées"
+      ],
+      "conseil_solon": "Fè atansyon pou w pa jis di teknik lan bon oswa li move. Diskite wout 'progrès technique' la pran, epi gade si li vrèman bay moun kè kontan oswa si se yon kous pou lajan ak pouvwa ki kreye lòt fòm esklavaj.",
+      "sujets_passes": [
+        { "annee": 2016, "format": "dissertation", "enonce": "Les progrès techniques sont-ils capables de rendre l'homme heureux ?", "sous_themes": ["quantité", "bonheur"] },
+        { "annee": 2021, "format": "dissertation", "enonce": "La course au développement des technologies est-elle forcément porteuse de bonheur pour l'homme ?", "sous_themes": ["développement", "bonheur"] },
+        { "annee": 2022, "format": "dissertation", "enonce": "Le développement technique est-il capable de faire le bonheur de l'homme ?", "sous_themes": ["technique", "bonheur"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Machine et Libération", "nb": 2 },
+        { "nom": "Bonheur vs Consommation", "nb": 2 }
+      ]
+    },
+    {
+      "id": "nature_culture_humain",
+      "nom": "La Nature et la Culture / La condition humaine",
+      "description": "Ce qui relève de l'instinct ou de l'acquis social, l'homme comme être inachevé ou façonné par l'éducation.",
+      "nb_apparitions": 4,
+      "frequence": "très fréquent",
+      "annees": [2016, 2022],
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "summaryPoints": [
+        "La distinction innée/acquis ou le biologique face au social",
+        "L'inachèvement biologique originel de l'homme nécessitant la culture pour devenir homme (Kant : l'éducation fait l'homme)",
+        "L'origine naturelle ou culturelle des inégalités entre les êtres humains (Rousseau : Discours sur l'origine des inégalités)"
+      ],
+      "conseil_solon": "Konprann ke nou pa fèt tou fè, se edikasyon ak kilti ki bati nou. Se sa ki fè nou se moun. Pou ede tèt ou, etidye panse Rousseau sou eta natirèl 'état de nature' vs lavi an sosyete 'état social'.",
+      "sujets_passes": [
+        { "annee": 2016, "format": "dissertation", "enonce": "Peut-on dire de l'homme qu'il est un être inachevé ?", "sous_themes": ["inachèvement", "humanité"] },
+        { "annee": 2016, "format": "dissertation", "enonce": "Les inégalités entre les hommes viennent-elles uniquement de la nature ?", "sous_themes": ["inégalités", "nature"] },
+        { "annee": 2022, "format": "dissertation", "enonce": "Quelle est la part de la nature et de celle de la culture dans l'explication du comportement de l'homme ?", "sous_themes": ["part", "comportement"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Éducation et Humanisation", "nb": 2 },
+        { "nom": "Inégalités sociales vs différences naturelles", "nb": 2 }
+      ]
+    },
+    {
+      "id": "politique_loi_etat",
+      "nom": "Le Politique, la Loi et l'État",
+      "description": "L'organisation de la cité, la nécessité de l'autorité politique, le rôle des lois et l'obéissance du citoyen.",
+      "nb_apparitions": 3,
+      "frequence": "fréquent",
+      "annees": [2022],
+      "tendance": "stable",
+      "difficulty": "difficile",
+      "summaryPoints": [
+        "Utilité collective de l'État : garantir la paix, la liberté ou simplement imposer la force ? (Hobbes vs Spinoza)",
+        "Le citoyen face à l'injustice : légitimité de la désobéissance civile et du devoir moral (Thoreau, Antigone)",
+        "Le rapport fondamental entre lois écrites et liberté collective ou individuelle"
+      ],
+      "conseil_solon": "Nan tèm sa, gwo pwen an se montre si Leta la pou pwoteje sitwayen oswa si li se yon zam opresyon. Pa bliye rapòte sa ak konsèp 'Contrat Social' (Rousseau, Hobbes) ak wòl lalwa nan lavi nou.",
+      "sujets_passes": [
+        { "annee": 2022, "format": "dissertation", "enonce": "La Politique est-elle l'affaire de tous ?", "sous_themes": ["politique", "participation"] },
+        { "annee": 2022, "format": "dissertation", "enonce": "Peut-il être raisonnable de désobéir à la loi ?", "sous_themes": ["raison", "désobéissance"] },
+        { "annee": 2022, "format": "dissertation", "enonce": "A quoi sert l'État ?", "sous_themes": ["utilité", "État"] },
+        { "annee": 2022, "format": "dissertation", "enonce": "Les lois garantissent-elles effectivement la liberté humaine ?", "sous_themes": ["lois", "liberté"] },
+        { "annee": 2022, "format": "dissertation", "enonce": "Peut-on être homme sans être citoyen ?", "sous_themes": ["homme", "citoyen"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Légitimité des lois", "nb": 2 },
+        { "nom": "Contrat Social & Sécurité", "nb": 2 }
+      ]
+    },
+    {
+      "id": "liberte_raison_determinisme",
+      "nom": "La Liberté et le Déterminisme / La Raison",
+      "description": "Le pouvoir de choisir volontairement et de s'autodéterminer face aux déterminismes physiques, psychologiques ou sociaux.",
+      "nb_apparitions": 3,
+      "frequence": "fréquent",
+      "annees": [2016, 2022],
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "summaryPoints": [
+        "Le déterminisme scientifique comme obstacle ou comme condition de la liberté d'action (Spinoza, Sartre)",
+        "La raison comme repère d'autonomie et de libération de toutes nos passions déchaînées",
+        "La différence conceptuelle essentielle entre licence (faire tout ce qu'on veut) et liberté éclairée (obéir à la raison)"
+      ],
+      "conseil_solon": "Toujou eksplike ke libète pa vle di fè nenpòt sa ou pito. Libète se lè w aji anba kontwòl rezon w. Distenge byen 'libre-arbitre' ak 'déterminisme' (Spinoza di nou kwè nou lib paske nou inore sa k fè nou aji a).",
+      "sujets_passes": [
+        { "annee": 2016, "format": "dissertation", "enonce": "Le déterminisme constitue-t-il un obstacle à la liberté ?", "sous_themes": ["déterminisme", "liberté"] },
+        { "annee": 2016, "format": "dissertation", "enonce": "Suffit-il d'obéir à la raison pour être libre ?", "sous_themes": ["raison", "libre"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Raison contre Passions", "nb": 2 },
+        { "nom": "Libre Arbitre", "nb": 1 }
+      ]
+    },
+    {
+      "id": "diversite_culturelle_alterite",
+      "nom": "La Diversité Culturelle et l'Altérité",
+      "description": "Le pluralisme des modes de vie, les risques d'ethnocentrisme et la recherche d'une entente universelle.",
+      "nb_apparitions": 2,
+      "frequence": "fréquent",
+      "annees": [2016, 2022],
+      "tendance": "stable",
+      "difficulty": "moyen",
+      "summaryPoints": [
+        "L'ethnocentrisme naturel de l'homme : rejeter la culture d'autrui comme barbarie (Lévi-Strauss)",
+        "La diversité culturelle : richesse pour l'esprit humain ou source de conflits inévitables ?",
+        "L'humanité une et plurielle à la fois : concilier les particularités locales avec les valeurs universelles"
+      ],
+      "conseil_solon": "Lévi-Strauss se otè ki pi enpòtan isit la. Li montre ke 'barbare c'est celui qui croit à la barbarie'. Sèvi ak sa pou pale de rekonesans lòt kilti ak bati tolerans.",
+      "sujets_passes": [
+        { "annee": 2016, "format": "dissertation", "enonce": "La diversité culturelle est-elle un obstacle à l'entente des peuples ?", "sous_themes": ["diversité", "peuples"] },
+        { "annee": 2022, "format": "dissertation", "enonce": "La diversité culturelle est-elle un obstacle à l'entente des peuples ? (Sujet répété)", "sous_themes": ["reprise", "diversité"] }
+      ],
+      "sous_themes_frequents": [
+        { "nom": "Ethnocentrisme & Racisme", "nb": 2 }
+      ]
+    }
+  ],
+  "angles_morts": [
+    {
+      "id": "travail_necessite",
+      "nom": "Le Travail comme dimension de stricte nécessité",
+      "nb_apparitions": 1,
+      "derniere_apparition": 2015,
+      "risque": "moyen",
+      "difficulty": "moyen",
+      "summaryPoints": [
+        "Le travail comme contrainte naturelle de survie face au besoin",
+        "La libération humaine hors des besoins purement animaux",
+        "La différence entre travail créateur et travail aliéné répétitif"
+      ],
+      "conseil_solon": "Èske travay la se sèl fason pou moun siviv kòporèlman, oubyen èske se li k pèmèt moun reyalize valè espirityèl ak moral li nan mond lan ? Panse ak Marx sou sa.",
+      "justification": "Bien que le thème soit central, la question de sa stricte nécessité matérielle n'est plus sortie explicitement depuis 2015.",
+      "sujets_passes": [
+        { "annee": 2015, "format": "dissertation", "enonce": "L'homme doit-il seulement travailler par nécessité ?" }
+      ]
+    },
+    {
+      "id": "inconscient_connaissance_soi",
+      "nom": "L'Inconscient, la Psychanalyse et la Connaissance de Soi",
+      "nb_apparitions": 1,
+      "derniere_apparition": 2015,
+      "risque": "élevé",
+      "difficulty": "difficile",
+      "summaryPoints": [
+        "L'hypothèse freudienne de l'inconscient comme blessure narcissique (le moi n'est pas maître de sa propre maison)",
+        "Les limites du précepte socratique 'Connais-toi toi-même' face à la complexité psychique",
+        "La conscience morale face aux forces inconscientes motrices"
+      ],
+      "conseil_solon": "Sijè sou konsyan ak enkonsyan gen anpil chans parèt! Toujou konnen agiman Freud sou lide ke gen pati nan tèt nou nou pa konnen fasil, ak kritik Jean-Paul Sartre ki di enkonsyan se manti nou fè bay tèt nou (mauvaise foi).",
+      "justification": "Un thème fondamental qui n'a pas été proposé au grand public sous l'angle de la psychanalyse depuis 2015, excepté des variantes de conscience de soi en 2022.",
+      "sujets_passes": [
+        { "annee": 2015, "format": "dissertation", "enonce": "La connaissance de l'inconscient est-elle nécessaire à la connaissance de l'homme ?" },
+        { "annee": 2022, "format": "dissertation", "enonce": "Est-il possible de se connaître soi-même ?" }
+      ]
+    },
+    {
+      "id": "morale_et_societe",
+      "nom": "La Morale et la Société",
+      "nb_apparitions": 1,
+      "derniere_apparition": 2022,
+      "risque": "moyen",
+      "difficulty": "moyen",
+      "summaryPoints": [
+        "La distinction essentielle entre simple conformité aux lois sociales et véritable action morale par devoir (Kant)",
+        "La relativité des mœurs sociétales face à l'exigence d'une règle d'or universelle",
+        "La question de l'autonomie du sujet moral autonome"
+      ],
+      "conseil_solon": "Piga nou konfond 'moral' ak senp obeyisans ak sosyete a. Yon moun ka ap respekte tout lwa yo epi li pa yon moun debyen nan fon kè l. Kant rele sa aji 'par devoir' (pa devwa) olye 'conformément au devoir'.",
+      "justification": "Apparition ponctuelle sous forme de dissertation en 2022. Thème à forte portée réflexive.",
+      "sujets_passes": [
+        { "annee": 2022, "format": "dissertation", "enonce": "Suffit-il de respecter les règles sociales pour être moral ?" }
+      ]
+    },
+    {
+      "id": "memoire_oublis",
+      "nom": "La Mémoire et l'Oubli",
+      "nb_apparitions": 1,
+      "derniere_apparition": 2022,
+      "risque": "moyen",
+      "difficulty": "facile",
+      "summaryPoints": [
+        "L'oubli nécessaire comme condition d'équilibre psychologique (Nietzsche : la capacité d'oubli indispensable au bonheur)",
+        "La mémoire passive vs la reconstruction créatrice active du passé (Bergson)",
+        "Le devoir de mémoire historique et l'éthique de la fidélité"
+      ],
+      "conseil_solon": "Sonje ke oubli a se pa toujou yon feblès. Nietzsche fè nou wè ke san oubli lavi t ap tounen yon kofrefò ki chaje ak vye souvni lou. Oubli a pèmèt nou kontinye viv ak kè kontan.",
+      "justification": "Proposé de manière inattendue en 2022. Se prête très bien à des discussions sur le temps et la conscience.",
+      "sujets_passes": [
+        { "annee": 2022, "format": "dissertation", "enonce": "La mémoire et l'oubli s'opposent-ils ?" }
+      ]
+    }
+  ],
+  "archive_complete": [
+    {
+      "annee": 2022,
+      "sujets": [
+        { "theme_id": "politique_loi_etat", "format": "dissertation", "enonce": "La Politique est-elle l'affaire de tous ?" },
+        { "theme_id": "philosophie_condition", "format": "dissertation", "enonce": "Expliquez : « La philosophie n'est pas seulement une théorie, mais aussi un mode de vie, un art de vivre »." },
+        { "theme_id": "inconscient_connaissance_soi", "format": "dissertation", "enonce": "Est-il possible de se connaître soi-même ?" },
+        { "theme_id": "epistemologie", "format": "dissertation", "enonce": "Le doute est-il un obstacle à la recherche de la vérité ?" },
+        { "theme_id": "memoire_oublis", "format": "dissertation", "enonce": "La mémoire et l'oubli s'opposent-ils ?" },
+        { "theme_id": "philosophie_condition", "format": "dissertation", "enonce": "Est-il possible pour l'homme de vivre sans jamais philosopher ?" },
+        { "theme_id": "epistemologie", "format": "dissertation", "enonce": "Peut-on envisager une science contemporaine totalement désintéressée ?" },
+        { "theme_id": "epistemologie", "format": "dissertation", "enonce": "La connaissance commune est-elle un point d'appui pour la connaissance scientifique ?" },
+        { "theme_id": "diversite_culturelle_alterite", "format": "dissertation", "enonce": "La diversité culturelle est-elle un obstacle à l'entente des peuples ?" },
+        { "theme_id": "morale_et_societe", "format": "dissertation", "enonce": "Suffit-il de respecter les règles sociales pour être moral ?" },
+        { "theme_id": "politique_loi_etat", "format": "dissertation", "enonce": "Peut-il être raisonnable de désobéir à la loi ?" },
+        { "theme_id": "philosophie_condition", "format": "dissertation", "enonce": "Doit-on, aujourd'hui, considérer la philosophie comme une activité secondaire ?" },
+        { "theme_id": "technique_bonheur", "format": "dissertation", "enonce": "Le développement technique est-il capable de faire le bonheur de l'homme ?" },
+        { "theme_id": "epistemologie", "format": "dissertation", "enonce": "Suffit-il de voir pour savoir ?" },
+        { "theme_id": "politique_loi_etat", "format": "dissertation", "enonce": "Les lois garantissent-elles effectivement la liberté humaine ?" },
+        { "theme_id": "nature_culture_humain", "format": "dissertation", "enonce": "Quelle est la part de la nature et de celle de la culture dans l'explication du comportement de l'homme ?" },
+        { "theme_id": "politique_loi_etat", "format": "dissertation", "enonce": "Peut-on être homme sans être citoyen ?" },
+        { "theme_id": "epistemologie", "format": "dissertation", "enonce": "Les empiristes ont-ils raison de considérer la connaissance vulgaire comme la base de la connaissance scientifique ?" },
+        { "theme_id": "politique_loi_etat", "format": "dissertation", "enonce": "A quoi sert l'État ?" }
+      ]
+    },
+    {
+      "annee": 2021,
+      "sujets": [
+        { "theme_id": "technique_bonheur", "format": "dissertation", "enonce": "La course au développement des technologies est-elle forcément porteuse de bonheur pour l'homme ?" },
+        { "theme_id": "philosophie_condition", "format": "dissertation", "enonce": "La philosophie se réduit-elle à une réflexion sur l'homme ?" }
+      ]
+    },
+    {
+      "annee": 2016,
+      "sujets": [
+        { "theme_id": "liberte_raison_determinisme", "format": "dissertation", "enonce": "Le déterminisme constitue-t-il un obstacle à la liberté ?" },
+        { "theme_id": "technique_bonheur", "format": "dissertation", "enonce": "Les progrès techniques sont-ils capables de rendre l'homme heureux ?" },
+        { "theme_id": "philosophie_condition", "format": "dissertation", "enonce": "Faut-il considérer la philosophie comme une activité secondaire ?" },
+        { "theme_id": "nature_culture_humain", "format": "dissertation", "enonce": "Peut-on dire de l'homme qu'il est un être inachevé ?" },
+        { "theme_id": "epistemologie", "format": "dissertation", "enonce": "Les sciences de l'homme doivent-elles s'inspirer des méthodes utilisées dans les sciences de la nature ?" },
+        { "theme_id": "nature_culture_humain", "format": "dissertation", "enonce": "Les inégalités entre les hommes viennent-elles uniquement de la nature ?" },
+        { "theme_id": "diversite_culturelle_alterite", "format": "dissertation", "enonce": "La diversité culturelle est-elle un obstacle à l'entente des peuples ?" },
+        { "theme_id": "epistemologie", "format": "dissertation", "enonce": "L'expérience immédiate peut-elle être à l'origine de la science ?" },
+        { "theme_id": "langage_la_parole", "format": "dissertation", "enonce": "Doit-on opposer la parole aux actes ?" },
+        { "theme_id": "liberte_raison_determinisme", "format": "dissertation", "enonce": "Suffit-il d'obéir à la raison pour être libre ?" },
+        { "theme_id": "philosophie_condition", "format": "dissertation", "enonce": "La philosophie nous détache-t-elle du monde ?" },
+        { "theme_id": "politique_etude", "format": "etude_texte", "enonce": "SPINOZA, Traité politique (Thématique : L'autorité, l'État et la paix véritable)." },
+        { "theme_id": "education_etude", "format": "etude_texte", "enonce": "ROUSSEAU, Émile ou De l'éducation (Thématique : L'Histoire et l'observation des actions humaines)." },
+        { "theme_id": "raison_etude", "format": "etude_texte", "enonce": "KANT, Qu'est-ce que s'orienter dans la pensée ? (Thématique : La liberté de penser et la raison)." },
+        { "theme_id": "ignorance_etude", "format": "etude_texte", "enonce": "KANT, Logique (Thématique : L'ignorance savante vs l'ignorance vulgaire)." }
+      ]
+    },
+    {
+      "annee": 2015,
+      "sujets": [
+        { "theme_id": "travail_necessite", "format": "dissertation", "enonce": "L'homme doit-il seulement travailler par nécessité ?" },
+        { "theme_id": "inconscient_connaissance_soi", "format": "dissertation", "enonce": "La connaissance de l'inconscient est-elle nécessaire à la connaissance de l'homme ?" },
+        { "theme_id": "epistemologie", "format": "dissertation", "enonce": "L'expérience courante nous met-elle sur le chemin de la science ?" },
+        { "theme_id": "verite_violence_etude", "format": "etude_texte", "enonce": "PASCAL, Pensées (Thématique : La vérité face à la violence)." }
+      ]
+    }
+  ]
+}

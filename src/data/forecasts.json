@@ -1,0 +1,76 @@
+{
+  "frequents": [
+    {
+      "id": "f1",
+      "theme": "Photosynthèse",
+      "matiere": "SVT",
+      "frequence_pct": 85,
+      "tendance": "hausse",
+      "format": "Schéma annoté · Dissertation",
+      "difficulty": "moyen",
+      "summaryPoints": [
+        "Schéma du chloroplaste indispensable",
+        "Phase claire vs Phase sombre (Calvin)",
+        "Équation bilan et photolyse de l'eau"
+      ]
+    },
+    {
+      "id": "f2",
+      "theme": "Mendélisme",
+      "matiere": "SVT",
+      "frequence_pct": 72,
+      "tendance": "stable",
+      "format": "Exercices croisement · QCM",
+      "difficulty": "difficile",
+      "summaryPoints": [
+        "Différence entre monohybridisme et dihybridisme",
+        "Échiquier de croisement : ratios 3:1 et 9:3:3:1",
+        "Notion de gènes liés vs gènes indépendants"
+      ]
+    },
+    {
+      "id": "f3",
+      "theme": "Cycle de l'eau",
+      "matiere": "SVT",
+      "frequence_pct": 65,
+      "tendance": "baisse",
+      "format": "Explication cycle · Schéma",
+      "difficulty": "facile",
+      "summaryPoints": [
+        "Étapes : Évaporation, Condensation, Précipitation",
+        "Rôle de l'énergie solaire dans le cycle",
+        "Infiltration et nappes phréatiques"
+      ]
+    }
+  ],
+  "angles_morts": [
+    {
+      "id": "am1",
+      "theme": "Immunologie",
+      "matiere": "SVT",
+      "risque": "élevé",
+      "derniere_apparition": "2018",
+      "justification": "Sujet majeur absent depuis 5 sessions consécutives. Risque de retour sous forme de dissertation.",
+      "difficulty": "difficile",
+      "summaryPoints": [
+        "Réponse immunitaire innée vs acquise",
+        "Rôle des lymphocytes T4 et T8",
+        "Principe de la vaccination et mémoire immunitaire"
+      ]
+    },
+    {
+      "id": "am2",
+      "theme": "Système nerveux",
+      "matiere": "SVT",
+      "risque": "modéré",
+      "derniere_apparition": "2021",
+      "justification": "Thème classique souvent couplé à l'immunologie dans les anciennes épreuves.",
+      "difficulty": "moyen",
+      "summaryPoints": [
+        "Arc réflexe et transmission synaptique",
+        "Potentiel de repos vs potentiel d'action",
+        "Rôle des neurotransmetteurs (ex: Acétylcholine)"
+      ]
+    }
+  ]
+}
